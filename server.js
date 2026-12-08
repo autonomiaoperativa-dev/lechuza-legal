@@ -13,6 +13,7 @@ import { generarResumenPdf } from './pdf.js';
 import * as alertas from './alertas.js';
 import * as sat from './sat.js';
 import * as usuarios from './usuarios.js';
+import * as jalisco from './jalisco.js';
 
 // Archivo local (data/lechuza.db). Si no existe, todo funciona como antes (descargando).
 let DB = null;
@@ -79,7 +80,7 @@ async function buscar(req, res) {
 
 async function buscarSeguro(req, res) {
   const q = await leerCuerpo(req);
-  const juzgados = (q.juzgados || []).filter((c) => /^[A-Z0-9]{1,6}$/.test(c));
+  const juzgados = (q.juzgados || []).filter((c) => /^(JAL-)?[A-Z0-9]{1,6}$/.test(c));
   const desde = q.desde, hasta = q.hasta || q.desde;
   if (!juzgados.length || !/^\d{4}-\d{2}-\d{2}$/.test(desde || '') || !/^\d{4}-\d{2}-\d{2}$/.test(hasta)) {
     return json(res, 400, { error: 'Elige al menos un juzgado y un rango de fechas válido.' });
@@ -129,9 +130,9 @@ async function buscarSeguro(req, res) {
   const trabajador = async () => {
     while (!cerrado && siguiente < faltantes.length) {
       const [codigo, fecha] = faltantes[siguiente++];
-      const lista = await slp.obtenerLista(codigo, fecha, { incognito });
+      const lista = jalisco.esJalisco(codigo) ? await jalisco.obtenerLista(codigo, fecha) : await slp.obtenerLista(codigo, fecha, { incognito });
       // lo recién descargado también queda en el archivo local (salvo en incógnito y la lista de hoy sin publicar)
-      if (db && !incognito && (lista.estado === 'ok' || lista.estado === 'danado' || (lista.estado === 'sin_lista' && fecha < hoy))) {
+      if (db && !incognito && !lista.noGuardar && (lista.estado === 'ok' || lista.estado === 'danado' || (lista.estado === 'sin_lista' && fecha < hoy))) {
         try { indice.guardar(db, lista); } catch {}
       }
       if (cerrado) break;
@@ -388,7 +389,7 @@ const server = http.createServer(async (req, res) => {
     if (ctx.usuario && ctx.usuario.debe_cambiar && u.pathname.startsWith('/api/') && !['/api/estado', '/api/juzgados'].includes(u.pathname)) {
       return json(res, 403, { error: 'Cambia tu contraseña temporal en la pestaña Cuenta para continuar.', debe_cambiar: true });
     }
-    if (u.pathname === '/api/juzgados') return json(res, 200, await slp.catalogo());
+    if (u.pathname === '/api/juzgados') return json(res, 200, [...await slp.catalogo(), ...await jalisco.catalogo()]);
     if (u.pathname === '/api/fuentes') return json(res, 200, await fuentes());
     if (u.pathname === '/api/estado') return json(res, 200, { hoy: slp.hoyMexico(), version: '1.0', max_listas: MAX_LISTAS, descargas_a_la_vez: slp.MAX_DESCARGAS, archivo: await estadoArchivo() });
     if (u.pathname === '/api/buscar' && req.method === 'POST') { if (ctx.db) usuarios.registrarUso(ctx.db, ctx.usuario?.id, 'busqueda'); return await buscar(req, res); }

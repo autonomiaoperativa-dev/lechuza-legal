@@ -1,0 +1,206 @@
+[
+ {
+  "codigo": "C01",
+  "juzgado": "JUZGADO PRIMERO DE LO CIVIL"
+ },
+ {
+  "codigo": "C02",
+  "juzgado": "JUZGADO SEGUNDO DE LO CIVIL"
+ },
+ {
+  "codigo": "C03",
+  "juzgado": "JUZGADO TERCERO DE LO CIVIL"
+ },
+ {
+  "codigo": "C04",
+  "juzgado": "JUZGADO CUARTO DE LO CIVIL"
+ },
+ {
+  "codigo": "C05",
+  "juzgado": "JUZGADO QUINTO DE LO CIVIL"
+ },
+ {
+  "codigo": "C06",
+  "juzgado": "JUZGADO SEXTO DE LO CIVIL"
+ },
+ {
+  "codigo": "C07",
+  "juzgado": "JUZGADO SEPTIMO DE LO CIVIL"
+ },
+ {
+  "codigo": "C08",
+  "juzgado": "JUZGADO OCTAVO DE LO CIVIL"
+ },
+ {
+  "codigo": "C09",
+  "juzgado": "JUZGADO NOVENO DE LO CIVIL"
+ },
+ {
+  "codigo": "C10",
+  "juzgado": "JUZGADO DECIMO DE LO CIVIL"
+ },
+ {
+  "codigo": "C11",
+  "juzgado": "JUZGADO DECIMO PRIMERO DE LO CIVIL"
+ },
+ {
+  "codigo": "C12",
+  "juzgado": "JUZGADO DECIMO SEGUNDO DE LO CIVIL"
+ },
+ {
+  "codigo": "C13",
+  "juzgado": "JUZGADO DECIMO TERCERO DE LO CIVIL"
+ },
+ {
+  "codigo": "F01",
+  "juzgado": "JUZGADO PRIMERO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F02",
+  "juzgado": "JUZGADO SEGUNDO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F03",
+  "juzgado": "JUZGADO TERCERO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F04",
+  "juzgado": "JUZGADO CUARTO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F05",
+  "juzgado": "JUZGADO QUINTO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F06",
+  "juzgado": "JUZGADO SEXTO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F07",
+  "juzgado": "JUZGADO SEPTIMO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F08",
+  "juzgado": "JUZGADO OCTAVO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F09",
+  "juzgado": "JUZGADO NOVENO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F10",
+  "juzgado": "JUZGADO DECIMO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F12",
+  "juzgado": "JUZGADO DECIMO SEGUNDO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F13",
+  "juzgado": "JUZGADO DECIMO TERCERO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F14",
+  "juzgado": "JUZGADO DECIMO CUARTO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F15",
+  "juzgado": "JUZGADO DECIMO QUINTO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F16",
+  "juzgado": "JUZGADO DECIMO SEXTO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "F17",
+  "juzgado": "JUZGADO DECIMO SEPTIMO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "FNI",
+  "juzgado": "JUZGADO FAMILIAR ESPECIALIZADO EN NIÑAS, NIÑOS Y ADOLESCENTES"
+ },
+ {
+  "codigo": "M01",
+  "juzgado": "JUZGADO PRIMERO DE LO MERCANTIL"
+ },
+ {
+  "codigo": "M02",
+  "juzgado": "JUZGADO SEGUNDO DE LO MERCANTIL"
+ },
+ {
+  "codigo": "M03",
+  "juzgado": "JUZGADO TERCERO DE LO MERCANTIL"
+ },
+ {
+  "codigo": "M04",
+  "juzgado": "JUZGADO CUARTO DE LO MERCANTIL"
+ },
+ {
+  "codigo": "M05",
+  "juzgado": "JUZGADO QUINTO DE LO MERCANTIL"
+ },
+ {
+  "codigo": "M06",
+  "juzgado": "JUZGADO SEXTO DE LO MERCANTIL"
+ },
+ {
+  "codigo": "M07",
+  "juzgado": "JUZGADO SEPTIMO DE LO MERCANTIL"
+ },
+ {
+  "codigo": "M08",
+  "juzgado": "JUZGADO OCTAVO DE LO MERCATIL"
+ },
+ {
+  "codigo": "M09",
+  "juzgado": "JUZGADO NOVENO DE LO MERCANTIL"
+ },
+ {
+  "codigo": "M10",
+  "juzgado": "JUZGADO DECIMO DE LO MERCANTIL"
+ },
+ {
+  "codigo": "OM01",
+  "juzgado": "JUZGADO DECIMO  PRIMERO MERCANTIL"
+ },
+ {
+  "codigo": "OM02",
+  "juzgado": "JUZGADO DECIMO  SEGUNDO MERCANTIL"
+ },
+ {
+  "codigo": "OM03",
+  "juzgado": "JUZGADO DECIMO  TERCERO MERCANTIL"
+ },
+ {
+  "codigo": "OM04",
+  "juzgado": "JUZGADO DECIMO  CUARTO MERCANTIL"
+ },
+ {
+  "codigo": "OM05",
+  "juzgado": "JUZGADO DECIMO QUINTO MERCANTIL"
+ },
+ {
+  "codigo": "OM06",
+  "juzgado": "JUZGADO DECIMO  SEXTO MERCANTIL"
+ },
+ {
+  "codigo": "OM07",
+  "juzgado": "JUZGADO DECIMO SEPTIMO MERCANTIL"
+ },
+ {
+  "codigo": "OM08",
+  "juzgado": "JUZGADO DECIMO  OCTAVO MERCANTIL"
+ },
+ {
+  "codigo": "OM09",
+  "juzgado": "JUZGADO DECIMO NOVENO MERCANTIL"
+ },
+ {
+  "codigo": "TQ4",
+  "juzgado": "JUZGADO FAMILIAR ESPECIALIZADO EN VIOLENCIA CONTRA LAS MUJERES  EN TLAQUEPAQUE"
+ },
+ {
+  "codigo": "XF1",
+  "juzgado": "JUZGADO DECIMO PRIMERO ESPECIALIZADO DE LO FAMILIAR"
+ }
+]
