@@ -12,7 +12,12 @@ const fmtF = (f) => (f ? f.split('-').reverse().join('/') : '');
 
 // bloques (opcional, para reportes como el de antecedentes): [{ titulo, texto, filas: [[etiqueta, valor]],
 //   tabla: { columnas: [...], filas: [[...]] } }] se dibujan antes de los expedientes.
-export function generarResumenPdf(res, { grupos = [], incluirTexto = false, criterios = '', titulo, bloques = [], nombreArchivo }) {
+export function generarResumenPdf(res, { grupos = [], incluirTexto = false, criterios = '', titulo, bloques = [], nombreArchivo, estado }) {
+  // De qué poder judicial vienen las listas: lo dice el reporte (estado) o se deduce de los códigos (JAL… = Jalisco)
+  const conJal = estado ? estado !== 'SLP' : grupos.some((g) => String(g.codigo || '').startsWith('JAL'));
+  const conSlp = estado ? estado !== 'Jalisco' : !grupos.length || grupos.some((g) => !String(g.codigo || '').startsWith('JAL'));
+  const origen = conJal && conSlp ? 'de los Poderes Judiciales de San Luis Potosí y Jalisco'
+    : conJal ? 'del Poder Judicial del Estado de Jalisco' : 'del Poder Judicial del Estado de San Luis Potosí';
   const doc = new PDFDocument({ size: 'LETTER', margins: { top: 54, bottom: 60, left: 54, right: 54 }, bufferPages: true,
     info: { Title: (titulo || 'Resumen de expedientes') + ' - Lechuza Legal', Author: 'Lechuza Legal', Creator: 'Lechuza Legal' } });
   const nombre = nombreArchivo ? (nombreArchivo.endsWith('.pdf') ? nombreArchivo : nombreArchivo + '.pdf')
@@ -27,7 +32,7 @@ export function generarResumenPdf(res, { grupos = [], incluirTexto = false, crit
   doc.rect(0, 0, doc.page.width, 8).fill(AZUL);
   doc.fillColor(AZUL).font('Helvetica-Bold').fontSize(18).text(limpio(titulo || ('Resumen de expediente' + (grupos.length > 1 ? 's' : ''))), izq, 30);
   doc.font('Helvetica').fontSize(9).fillColor(GRIS)
-    .text(`Lechuza Legal · Listas de acuerdos del Poder Judicial del Estado de San Luis Potosí · generado el ${new Date().toLocaleString('es-MX', { timeZone: 'America/Mexico_City' })}`);
+    .text(`Lechuza Legal · Listas de acuerdos ${origen} · generado el ${new Date().toLocaleString('es-MX', { timeZone: 'America/Mexico_City' })}`);
   if (criterios) doc.text(limpio(`Búsqueda: ${criterios}`));
   doc.moveDown(0.4).fontSize(8).fillColor(GRIS)
     .text('Resumen automático: cada línea toma frases del texto oficial publicado en la lista de acuerdos. Es información de apoyo, no asesoría legal, y no sustituye la revisión del expediente.', { width: ancho });

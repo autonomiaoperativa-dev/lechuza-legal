@@ -3,6 +3,10 @@
 (function () {
   // Etiquetas por palabras clave del auto. El orden importa: la primera que coincide va primero.
   const REGLAS = [
+    // Los oficios a la CNBV y las órdenes a los bancos no son públicos; el acuerdo que los ordena o que
+    // recibe la respuesta de los bancos sí. Son pistas: confirmar siempre en el expediente.
+    ['Posible embargo o bloqueo de cuentas', /inmovilizaci[oó]n|inmovil[ií]ce(n)?se|congelamiento|congel(ar|e|en)\s+(las?\s+)?cuentas?|bloqueo\s+de\s+(las?\s+)?cuentas?|\b(embarg|congel|inmoviliz|bloque|desbloque|asegur)\w*\b[^.]{0,80}\bcuentas?\s+(bancari|de\s+(cheques|ahorro|inversi|dep[oó]sito|n[oó]mina))|\bcuentas?\s+bancarias?\b[^.]{0,80}\b(embarg|congel|inmoviliz|bloque|desbloque|asegur)|\binstituciones\s+bancarias\b/i],
+    ['Oficio a la CNBV', /comisi[oó]n\s+nacional\s+bancaria|\bCNBV\b|\bSIARA\b/i],
     ['Sentencia / resolución', /sentencia\s+(definitiva|interlocutoria)|puntos\s+resolutivos|\bse\s+resuelve\b|\bRESUELVE\b|\bresolutivos?\b/i],
     ['Citación para resolver', /cita(n|r)?\s+(a\s+las\s+partes\s+)?para\s+(oír|oir|dictar|resolver)/i],
     ['Admisión', /\bse\s+admite|admítase|admite\s+a\s+trámite|se\s+tiene\s+por\s+admitid/i],
