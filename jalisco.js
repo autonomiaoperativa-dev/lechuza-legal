@@ -28,6 +28,9 @@ export const GRUPOS = {
 const grupoDe = (codigo) => Object.entries(GRUPOS).find(([, g]) => String(codigo || '').startsWith(g.prefijo));
 export const grupo = (codigo) => grupoDe(codigo)?.[0] || null;
 export const esJalisco = (codigo) => !!grupoDe(codigo);
+export const es = esJalisco;
+export const ESTADO = 'Jalisco';
+export const DESCRIPCION = 'Boletín judicial del Poder Judicial del Estado de Jalisco (Ciudad Judicial)';
 
 const MATERIAS_ZMG = [
   [/^C\d/, 'Jalisco · Guadalajara · Civiles'],

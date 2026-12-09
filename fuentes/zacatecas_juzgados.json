@@ -1,0 +1,258 @@
+[
+ {
+  "codigo": "1CZ",
+  "juzgado": "Zacatecas Primero Civil"
+ },
+ {
+  "codigo": "2CZ",
+  "juzgado": "Zacatecas Segundo Civil"
+ },
+ {
+  "codigo": "3CZ",
+  "juzgado": "Zacatecas Tercero Civil"
+ },
+ {
+  "codigo": "4CZ",
+  "juzgado": "Zacatecas Cuarto Civil"
+ },
+ {
+  "codigo": "1FZ",
+  "juzgado": "Zacatecas Primero Familiar"
+ },
+ {
+  "codigo": "2FZ",
+  "juzgado": "Zacatecas Segundo Familiar"
+ },
+ {
+  "codigo": "3FZ",
+  "juzgado": "Zacatecas Tercero Familiar"
+ },
+ {
+  "codigo": "4FZ",
+  "juzgado": "Zacatecas Cuarto Familiar"
+ },
+ {
+  "codigo": "5FZ",
+  "juzgado": "Zacatecas Quinto Familiar"
+ },
+ {
+  "codigo": "1MZ",
+  "juzgado": "Zacatecas Primero Mercantil"
+ },
+ {
+  "codigo": "2MZ",
+  "juzgado": "Zacatecas Segundo Mercantil"
+ },
+ {
+  "codigo": "3MZ",
+  "juzgado": "Zacatecas Tercero Mercantil"
+ },
+ {
+  "codigo": "OMZ",
+  "juzgado": "Zacatecas Primero Mercantil Oral"
+ },
+ {
+  "codigo": "1PZ",
+  "juzgado": "Zacatecas Penal Tradicional región Centro -Sur"
+ },
+ {
+  "codigo": "2PZ",
+  "juzgado": "Zacatecas Segundo Penal"
+ },
+ {
+  "codigo": "3PZ",
+  "juzgado": "Zacatecas Tercero Penal"
+ },
+ {
+  "codigo": "4PZ",
+  "juzgado": "Zacatecas Cuarto Penal"
+ },
+ {
+  "codigo": "5PZ",
+  "juzgado": "Zacatecas Quinto Penal"
+ },
+ {
+  "codigo": "6PZ",
+  "juzgado": "Zacatecas Sexto Penal"
+ },
+ {
+  "codigo": "EJEC",
+  "juzgado": "Zacatecas Juzgado de Ejecucion de Sanciones"
+ },
+ {
+  "codigo": "ADO",
+  "juzgado": "Juzgado de Adolescentes"
+ },
+ {
+  "codigo": "LBZ",
+  "juzgado": "Zacatecas Laboral"
+ },
+ {
+  "codigo": "CFL",
+  "juzgado": "Fresnillo Primero civil"
+ },
+ {
+  "codigo": "2CF",
+  "juzgado": "Fresnillo Segundo civil"
+ },
+ {
+  "codigo": "FFL",
+  "juzgado": "Fresnillo Primero familiar"
+ },
+ {
+  "codigo": "2FF",
+  "juzgado": "Fresnillo Segundo familiar"
+ },
+ {
+  "codigo": "3FF",
+  "juzgado": "Fresnillo Tercero familiar"
+ },
+ {
+  "codigo": "OMF",
+  "juzgado": "Fresnillo Oral Mercantil"
+ },
+ {
+  "codigo": "2MF",
+  "juzgado": "Fresnillo Segundo Mercantil"
+ },
+ {
+  "codigo": "MFL",
+  "juzgado": "Fresnillo mercantil"
+ },
+ {
+  "codigo": "PFL",
+  "juzgado": "Fresnillo Penal Tradicional región Norte"
+ },
+ {
+  "codigo": "2PF",
+  "juzgado": "Fresnillo segundo penal"
+ },
+ {
+  "codigo": "3PF",
+  "juzgado": "Fresnillo tercero penal"
+ },
+ {
+  "codigo": "JCNF",
+  "juzgado": "Juzgado de Control Fresnillo"
+ },
+ {
+  "codigo": "LBF",
+  "juzgado": "Fresnillo Laboral"
+ },
+ {
+  "codigo": "1JR",
+  "juzgado": "Jerez 1o mixto"
+ },
+ {
+  "codigo": "2JR",
+  "juzgado": "Jerez 2o mixto"
+ },
+ {
+  "codigo": "3JZ",
+  "juzgado": "Jerez 3ro Mixto"
+ },
+ {
+  "codigo": "1RG",
+  "juzgado": "Rio Grande 1o mixto"
+ },
+ {
+  "codigo": "2RG",
+  "juzgado": "Rio Grande 2o mixto"
+ },
+ {
+  "codigo": "3RG",
+  "juzgado": "Rio Grande 3ro Mixto"
+ },
+ {
+  "codigo": "1SO",
+  "juzgado": "Sombrerete 1o mixto"
+ },
+ {
+  "codigo": "2SO",
+  "juzgado": "Sombrerete 2o mixto"
+ },
+ {
+  "codigo": "3SO",
+  "juzgado": "Sombrerete 3o Mixto"
+ },
+ {
+  "codigo": "1TL",
+  "juzgado": "Tlaltenango 1o mixto"
+ },
+ {
+  "codigo": "2TL",
+  "juzgado": "Tlaltenango 2o mixto"
+ },
+ {
+  "codigo": "JVA",
+  "juzgado": "Valparaiso mixto"
+ },
+ {
+  "codigo": "JJA",
+  "juzgado": "Jalpa primero mixto"
+ },
+ {
+  "codigo": "2JA",
+  "juzgado": "Jalpa segundo mixto"
+ },
+ {
+  "codigo": "JJU",
+  "juzgado": "Juchiplila mixto"
+ },
+ {
+  "codigo": "JNO",
+  "juzgado": "Nochistlan mixto"
+ },
+ {
+  "codigo": "JVI",
+  "juzgado": "Villanueva mixto"
+ },
+ {
+  "codigo": "JLO",
+  "juzgado": "Loreto primero mixto"
+ },
+ {
+  "codigo": "2LO",
+  "juzgado": "Loreto segundo mixto"
+ },
+ {
+  "codigo": "JCA",
+  "juzgado": "Calera Primero Mixto"
+ },
+ {
+  "codigo": "JPC",
+  "juzgado": "Calera Segundo Mixto"
+ },
+ {
+  "codigo": "JVC",
+  "juzgado": "Villa de Cos Mixto"
+ },
+ {
+  "codigo": "JOJ",
+  "juzgado": "Ojocaliente primero mixto"
+ },
+ {
+  "codigo": "2OJ",
+  "juzgado": "Ojocaliente Segundo Mixto"
+ },
+ {
+  "codigo": "JCO",
+  "juzgado": "Concepcion del Oro mixto"
+ },
+ {
+  "codigo": "JPI",
+  "juzgado": "Pinos primero mixto"
+ },
+ {
+  "codigo": "2PI",
+  "juzgado": "Pinos Segundo Mixto"
+ },
+ {
+  "codigo": "JTG",
+  "juzgado": "Teúl de Gonzalez Ortega"
+ },
+ {
+  "codigo": "JMA",
+  "juzgado": "Miguel Auza mixto"
+ }
+]

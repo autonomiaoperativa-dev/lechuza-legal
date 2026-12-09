@@ -1,13 +1,15 @@
 // Lechuza Legal: búsqueda de antecedentes legales de una persona física o moral.
 // Busca el nombre en el archivo local (todas las listas de acuerdos del estado elegido: San Luis Potosí,
-// Jalisco o ambos, en el periodo elegido) y arma un reporte con rol (actor/demandado), materias, juzgados,
+// Jalisco, Zacatecas o todos, en el periodo elegido) y arma un reporte con rol (actor/demandado), materias, juzgados,
 // expedientes y fuentes. Usa globales de app.js.
 (function () {
   // Estado de la búsqueda. Las búsquedas viejas del historial no lo traen: eran de San Luis Potosí.
   const ESTADOS = {
     SLP: { nombre: 'San Luis Potosí', origen: 'del Poder Judicial del Estado de San Luis Potosí', edictos: 'Periódico Oficial del Estado de San Luis Potosí' },
     Jalisco: { nombre: 'Jalisco', origen: 'del Poder Judicial del Estado de Jalisco', edictos: 'Periódico Oficial "El Estado de Jalisco"' },
+    Zacatecas: { nombre: 'Zacatecas', origen: 'del Poder Judicial del Estado de Zacatecas', edictos: 'Periódico Oficial del Gobierno del Estado de Zacatecas' },
     ambos: { nombre: 'San Luis Potosí y Jalisco', origen: 'de los Poderes Judiciales de San Luis Potosí y Jalisco', edictos: 'Periódicos Oficiales de San Luis Potosí y Jalisco' },
+    todos: { nombre: 'San Luis Potosí, Jalisco y Zacatecas', origen: 'de los Poderes Judiciales de San Luis Potosí, Jalisco y Zacatecas', edictos: 'Periódicos Oficiales de San Luis Potosí, Jalisco y Zacatecas' },
   };
   const estadoDe = (c) => (c && ESTADOS[c.estado] ? c.estado : 'SLP');
   const E = (c) => ESTADOS[estadoDe(c)];
@@ -48,6 +50,14 @@
     const m = j.materia || '', n = j.juzgado || '';
     if (/^JALP-/.test(codigo)) return 'Penal';
     if (/^JALF-/.test(codigo)) return 'Civil / mixto (resto de Jalisco)';
+    if (/^ZAC-/.test(codigo)) {
+      if (/Mixto/i.test(n)) return 'Civil / mixto (resto de Zacatecas)';
+      if (/Familiar/i.test(n)) return 'Familiar';
+      if (/Mercantil/i.test(n)) return 'Mercantil';
+      if (/Civil/i.test(n)) return 'Civil';
+      if (/Laboral/i.test(n)) return 'Laboral';
+      return 'Penal';
+    }
     if (/Civil|Menores/.test(m) && !/Penal/.test(n)) return 'Civil';
     if (/Mercantil|Oralidad/.test(m)) return 'Mercantil';
     if (/Familiar|Especializados/.test(m)) return 'Familiar';
@@ -62,6 +72,7 @@
     const tiene = (t) => { const x = ' ' + norm(t) + ' '; return palabras.some((_, i) => x.includes(' ' + [...palabras.slice(i), ...palabras.slice(0, i)].join(' ') + ' ')); };
     if (g.actor && tiene(g.actor)) return 'Actor';
     if (g.demandado && tiene(g.demandado)) return 'Demandado';
+    if (/^Promovente:/.test(g.partes || '') && tiene(g.partes)) return 'Promovente'; // Zacatecas solo publica quién presentó el escrito
     if (tiene(g.partes)) return 'Parte';
     return 'Mencionado en el texto';
   }
@@ -145,7 +156,7 @@
     const fechas = G.flatMap((g) => [g.primera, g.ultima]).sort();
     return {
       G, roles, materias: contar(G, (g) => g.materia), juzgados: contar(G, (g) => g.juzgado),
-      demandado: n('Demandado'), actor: n('Actor'), otro: n('Parte') + n('Mencionado en el texto'),
+      demandado: n('Demandado'), actor: n('Actor'), otro: n('Parte') + n('Promovente') + n('Mencionado en el texto'),
       primera: fechas[0], ultima: fechas[fechas.length - 1], periodo: `Últimos ${R.anios} año${R.anios > 1 ? 's' : ''}`,
     };
   }
@@ -172,7 +183,7 @@
         <button type="button" class="secundario" id="antCsv">CSV</button>
         <button type="button" class="primario-chico" id="antPdf">Descargar PDF</button></span></div>
       <p class="nota">Resultado de buscar el nombre en todas las listas de acuerdos ${esc(E(R.cuerpo).origen)} (fuero común) guardadas en el archivo local. Información de apoyo, no asesoría legal.</p>
-      ${avisosArchivo(R).length ? `<p class="aviso-archivo">El archivo de Jalisco todavía se está descargando, así que puede haber juicios más antiguos que aún no aparecen: ${esc(avisosArchivo(R).join('; '))}.</p>` : ''}
+      ${avisosArchivo(R).length ? `<p class="aviso-archivo">El archivo de algunos estados todavía se está descargando, así que puede haber juicios más antiguos que aún no aparecen: ${esc(avisosArchivo(R).join('; '))}.</p>` : ''}
       <h3>Resumen de la consulta</h3>
       ${tabla(['Fecha y hora', 'Criterio', 'Periodo', 'Entidad', 'Resultados'], [[esc(fmtFH(R.cuando)), `<strong>${esc(R.criterio)}</strong>${ref ? `<br><span class="ayuda">${esc(ref)} (referencia)</span>` : ''}`, esc(d.periodo), esc(entidadDe(R.cuerpo)), `<strong>${d.G.length}</strong>`]])}
       <div class="kpis kpis-ant">
@@ -231,7 +242,7 @@
     const bloques = [
       { titulo: 'Resumen de la consulta', tabla: { columnas: ['Criterio', 'Fecha y hora', 'Periodo', 'Entidad', 'Resultados'],
         filas: [[R.criterio + (ref ? ` (${ref}, referencia)` : ''), fmtFH(R.cuando), d.periodo, entidadDe(R.cuerpo), String(d.G.length)]] } },
-      ...(avisosArchivo(R).length ? [{ titulo: 'Aviso', texto: `El archivo de Jalisco todavía se está descargando, así que puede haber juicios más antiguos que aún no aparecen: ${avisosArchivo(R).join('; ')}.` }] : []),
+      ...(avisosArchivo(R).length ? [{ titulo: 'Aviso', texto: `El archivo de algunos estados todavía se está descargando, así que puede haber juicios más antiguos que aún no aparecen: ${avisosArchivo(R).join('; ')}.` }] : []),
       { titulo: 'Participación', filas: [['Expedientes', String(d.G.length)], ['Como demandado', String(d.demandado)], ['Como actor', String(d.actor)], ['Otra participación', String(d.otro)],
         ...(d.primera ? [['Primer y último registro', `${fmtF(d.primera)} al ${fmtF(d.ultima)}`]] : [])] },
       { titulo: 'Análisis de homonimia', texto: d.G.length

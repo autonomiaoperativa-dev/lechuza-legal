@@ -14,6 +14,13 @@ import * as alertas from './alertas.js';
 import * as sat from './sat.js';
 import * as usuarios from './usuarios.js';
 import * as jalisco from './jalisco.js';
+import * as zacatecas from './zacatecas.js';
+// Estados con servicio JSON por juzgado y fecha (además de San Luis Potosí, que publica PDF)
+const ESTADOS_EXTRA = [jalisco, zacatecas];
+const fuenteDe = (codigo) => ESTADOS_EXTRA.find((F) => F.es(codigo));
+// Estados que se pueden elegir en Antecedentes y en el PDF. "ambos" (SLP + Jalisco) viene de reportes
+// guardados antes de agregar Zacatecas.
+const ESTADOS_ANT = { SLP: ['SLP'], Jalisco: ['Jalisco'], Zacatecas: ['Zacatecas'], ambos: ['SLP', 'Jalisco'], todos: ['SLP', 'Jalisco', 'Zacatecas'] };
 
 // Archivo local (data/lechuza.db). Si no existe, todo funciona como antes (descargando).
 let DB = null;
@@ -80,7 +87,7 @@ async function buscar(req, res) {
 
 async function buscarSeguro(req, res) {
   const q = await leerCuerpo(req);
-  const juzgados = (q.juzgados || []).filter((c) => /^(JAL[FP]?-)?[A-Z0-9]{1,6}$/.test(c));
+  const juzgados = (q.juzgados || []).filter((c) => /^(JAL[FP]?-|ZAC-)?[A-Z0-9]{1,6}$/.test(c));
   const desde = q.desde, hasta = q.hasta || q.desde;
   if (!juzgados.length || !/^\d{4}-\d{2}-\d{2}$/.test(desde || '') || !/^\d{4}-\d{2}-\d{2}$/.test(hasta)) {
     return json(res, 400, { error: 'Elige al menos un juzgado y un rango de fechas válido.' });
@@ -101,12 +108,13 @@ async function buscarSeguro(req, res) {
     faltantes = tareas.filter(([j, d]) => !cob.has(j + '|' + d));
     for (const v of cob.values()) { enArchivo.listas++; if (v === 'ok') enArchivo.ok++; else enArchivo.sin_lista++; }
   }
-  // Jalisco: el archivo local se llena de lo más reciente a lo más antiguo. Las fechas anteriores a lo
-  // guardado de cada grupo no se descargan en la búsqueda (serían decenas de miles): se avisa.
+  // Jalisco y Zacatecas: el archivo local se llena de lo más reciente a lo más antiguo. Las fechas anteriores
+  // a lo guardado de cada grupo no se descargan en la búsqueda (serían decenas de miles): se avisa.
   const avisos = [];
-  if (db && juzgados.some(jalisco.esJalisco)) {
-    await jalisco.catalogo(); // para los nombres en los avisos
-    for (const g of Object.values(jalisco.GRUPOS)) {
+  for (const F of ESTADOS_EXTRA) {
+    if (!db || !juzgados.some(F.es)) continue;
+    await F.catalogo(); // para los nombres en los avisos
+    for (const g of Object.values(F.GRUPOS)) {
       if (!faltantes.some(([j]) => j.startsWith(g.prefijo))) continue;
       const desdeArchivo = indice.primeraFecha(db, g.prefijo);
       if (!desdeArchivo) continue;
@@ -117,13 +125,13 @@ async function buscarSeguro(req, res) {
       const conDatos = desdeArchivo <= hace30 ? indice.juzgadosGuardados(db, g.prefijo) : null;
       const mudos = conDatos ? juzgados.filter((j) => j.startsWith(g.prefijo) && !conDatos.has(j)) : [];
       if (mudos.length) {
-        faltantes = faltantes.filter(([j, d]) => !(mudos.includes(j) && d <= hoy && d < jalisco.limiteGuardado()));
-        avisos.push(`Sin información en el sitio oficial de Jalisco para: ${mudos.map((j) => jalisco.nombre(j)).join('; ')}. El sitio responde con error para ${mudos.length === 1 ? 'ese juzgado' : 'esos juzgados'}; solo se consultaron los últimos días.`);
+        faltantes = faltantes.filter(([j, d]) => !(mudos.includes(j) && d <= hoy && d < F.limiteGuardado()));
+        avisos.push(`Sin información en el sitio oficial de ${F.ESTADO} para: ${mudos.map((j) => F.nombre(j)).join('; ')}. El sitio responde con error para ${mudos.length === 1 ? 'ese juzgado' : 'esos juzgados'}; solo se consultaron los últimos días.`);
       }
       const antes = faltantes.length;
       faltantes = faltantes.filter(([j, d]) => !(j.startsWith(g.prefijo) && d < desdeArchivo));
       const omitidas = antes - faltantes.length;
-      if (omitidas) avisos.push(`Jalisco (${g.nombre}): el archivo de esta computadora tiene listas desde el ${desdeArchivo.split('-').reverse().join('/')}. ` +
+      if (omitidas) avisos.push(`${F.ESTADO} (${g.nombre}): el archivo de esta computadora tiene listas desde el ${desdeArchivo.split('-').reverse().join('/')}. ` +
         `Las fechas anteriores no se revisaron (${omitidas.toLocaleString('es-MX')} listas); se irán agregando conforme avance la descarga.`);
     }
   }
@@ -157,7 +165,8 @@ async function buscarSeguro(req, res) {
   const trabajador = async () => {
     while (!cerrado && siguiente < faltantes.length) {
       const [codigo, fecha] = faltantes[siguiente++];
-      const lista = jalisco.esJalisco(codigo) ? await jalisco.obtenerLista(codigo, fecha) : await slp.obtenerLista(codigo, fecha, { incognito });
+      const F = fuenteDe(codigo);
+      const lista = F ? await F.obtenerLista(codigo, fecha) : await slp.obtenerLista(codigo, fecha, { incognito });
       // lo recién descargado también queda en el archivo local (salvo en incógnito y la lista de hoy sin publicar)
       if (db && !incognito && !lista.noGuardar && (lista.estado === 'ok' || lista.estado === 'danado' || (lista.estado === 'sin_lista' && fecha < hoy))) {
         try { indice.guardar(db, lista); } catch {}
@@ -193,10 +202,11 @@ async function antecedentes(req, res) {
   const anios = [1, 3, 5, 10].includes(Number(q.periodo)) ? Number(q.periodo) : 10;
   const hoy = slp.hoyMexico();
   const desde = `${Number(hoy.slice(0, 4)) - anios}${hoy.slice(4)}`;
-  // Estado: San Luis Potosí (por defecto, como antes), Jalisco o ambos
-  const estado = ['SLP', 'Jalisco', 'ambos'].includes(q.estado) ? q.estado : 'SLP';
-  const conSlp = estado !== 'Jalisco', conJal = estado !== 'SLP';
-  const juzgados = [...(conSlp ? await slp.catalogo() : []), ...(conJal ? await jalisco.catalogo() : [])].map((j) => j.codigo);
+  // Estado: San Luis Potosí (por defecto, como antes), Jalisco, Zacatecas o todos
+  const estado = ESTADOS_ANT[q.estado] ? q.estado : 'SLP';
+  const conSlp = ESTADOS_ANT[estado].includes('SLP');
+  const extras = ESTADOS_EXTRA.filter((F) => ESTADOS_ANT[estado].includes(F.ESTADO));
+  const juzgados = [...(conSlp ? await slp.catalogo() : []), ...(await Promise.all(extras.map((F) => F.catalogo()))).flat()].map((j) => j.codigo);
   const t0 = Date.now();
   const r = indice.buscar(db, { juzgados, desde, hasta: hoy, expedientes: [], nombres: [palabras.join(' ')], enTexto: !!q.en_texto });
   // Posibles variantes: muchas listas omiten el apellido materno. Se buscan aparte (nombre + paterno) y
@@ -230,26 +240,26 @@ async function antecedentes(req, res) {
     variantes = { criterio: `${String(q.nombres).trim()} ${String(q.ap_paterno).trim()}`, total: solo.length, hallazgos: solo.slice(0, 400), recortado: solo.length > 400 };
   }
   const st = indice.estadisticas(db);
-  // Cobertura del archivo por estado (Jalisco se identifica por el prefijo JAL en el código del juzgado)
+  // Cobertura del archivo por estado (los códigos de SLP no llevan guion; los demás llevan prefijo: JAL-, ZAC-...)
   const cob = (cond) => db.prepare(`SELECT COUNT(*) n, SUM(estado = 'danado') danado, MIN(fecha) desde, MAX(fecha) hasta FROM listas WHERE fecha BETWEEN ? AND ? AND ${cond}`).get(desde, hoy);
   const partesFuente = [];
   if (conSlp) {
-    const c = cob("codigo NOT LIKE 'JAL%'");
+    const c = cob("codigo NOT LIKE '%-%'");
     partesFuente.push({ estado: 'San Luis Potosí', descripcion: 'Listas de acuerdos del Poder Judicial del Estado de San Luis Potosí',
-      juzgados: juzgados.filter((j) => !jalisco.esJalisco(j)).length, listas: c.n, no_leidas: c.danado || 0, desde: c.desde, hasta: c.hasta,
+      juzgados: juzgados.filter((j) => !fuenteDe(j)).length, listas: c.n, no_leidas: c.danado || 0, desde: c.desde, hasta: c.hasta,
       fuente: 'https://www.stjslp.gob.mx/Acuerdos/Index', avisos: [] });
   }
-  if (conJal) {
-    const c = cob("codigo LIKE 'JAL%'");
+  for (const F of extras) {
+    const c = cob('(' + Object.values(F.GRUPOS).map((g) => `codigo LIKE '${g.prefijo}%'`).join(' OR ') + ')');
     const avisos = [];
-    for (const g of Object.values(jalisco.GRUPOS)) {
+    for (const g of Object.values(F.GRUPOS)) {
       const primera = indice.primeraFecha(db, g.prefijo);
       if (!primera) avisos.push(`${g.nombre}: todavía no hay listas guardadas`);
       else if (primera > desde) avisos.push(`${g.nombre}: solo desde el ${primera.split('-').reverse().join('/')}`);
     }
-    partesFuente.push({ estado: 'Jalisco', descripcion: 'Boletín judicial del Poder Judicial del Estado de Jalisco (Ciudad Judicial)',
-      juzgados: juzgados.filter((j) => jalisco.esJalisco(j)).length, listas: c.n, no_leidas: c.danado || 0, desde: c.desde, hasta: c.hasta,
-      fuente: jalisco.PAGINA, avisos });
+    partesFuente.push({ estado: F.ESTADO, descripcion: F.DESCRIPCION,
+      juzgados: juzgados.filter((j) => F.es(j)).length, listas: c.n, no_leidas: c.danado || 0, desde: c.desde, hasta: c.hasta,
+      fuente: F.PAGINA, avisos });
   }
   const cobertura = {
     n: partesFuente.reduce((s, p) => s + p.listas, 0), danado: partesFuente.reduce((s, p) => s + p.no_leidas, 0),
@@ -444,7 +454,7 @@ const server = http.createServer(async (req, res) => {
     if (ctx.usuario && ctx.usuario.debe_cambiar && u.pathname.startsWith('/api/') && !['/api/estado', '/api/juzgados'].includes(u.pathname)) {
       return json(res, 403, { error: 'Cambia tu contraseña temporal en la pestaña Cuenta para continuar.', debe_cambiar: true });
     }
-    if (u.pathname === '/api/juzgados') return json(res, 200, [...await slp.catalogo(), ...await jalisco.catalogo()]);
+    if (u.pathname === '/api/juzgados') return json(res, 200, [...await slp.catalogo(), ...await jalisco.catalogo(), ...await zacatecas.catalogo()]);
     if (u.pathname === '/api/fuentes') return json(res, 200, await fuentes());
     if (u.pathname === '/api/estado') return json(res, 200, { hoy: slp.hoyMexico(), version: '1.0', max_listas: MAX_LISTAS, descargas_a_la_vez: slp.MAX_DESCARGAS, archivo: await estadoArchivo() });
     if (u.pathname === '/api/buscar' && req.method === 'POST') { if (ctx.db) usuarios.registrarUso(ctx.db, ctx.usuario?.id, 'busqueda'); return await buscar(req, res); }
@@ -458,7 +468,7 @@ const server = http.createServer(async (req, res) => {
         titulo: q.titulo ? String(q.titulo).slice(0, 120) : undefined,
         bloques: Array.isArray(q.bloques) ? q.bloques.slice(0, 20) : [],
         nombreArchivo: q.nombreArchivo ? String(q.nombreArchivo).replace(/[^\w.-]+/g, '_').slice(0, 80) : undefined,
-        estado: ['SLP', 'Jalisco', 'ambos'].includes(q.estado) ? q.estado : undefined,
+        estado: ESTADOS_ANT[q.estado] ? q.estado : undefined,
       });
     }
     if (u.pathname === '/api/antecedentes' && req.method === 'POST') { if (ctx.db) usuarios.registrarUso(ctx.db, ctx.usuario?.id, 'antecedentes'); return await antecedentes(req, res); }

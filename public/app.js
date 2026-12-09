@@ -51,13 +51,13 @@ async function cargarJuzgados() {
   const grupos = {};
   for (const j of JUZGADOS) (grupos[j.materia] ||= []).push(j);
   $('#juzgados').innerHTML = Object.entries(grupos).map(([m, js]) => `
-    <details class="grupo" data-estado="${esc(js[0].estado || 'SLP')}" ${m === 'Juzgados Civiles' || m === 'Jalisco · Guadalajara · Civiles' ? 'open' : ''}>
+    <details class="grupo" data-estado="${esc(js[0].estado || 'SLP')}" ${['Juzgados Civiles', 'Jalisco · Guadalajara · Civiles', 'Zacatecas · Capital · Civiles'].includes(m) ? 'open' : ''}>
       <summary>${esc(m)} <span class="ayuda">(${js.length})</span><a href="#" class="todos" data-m="${esc(m)}">todos</a></summary>
       ${js.map((j) => `<label class="juz" data-txt="${esc((j.juzgado + ' ' + j.codigo + ' ' + m).toLowerCase())}"><input type="checkbox" value="${esc(j.codigo)}"> ${esc(j.juzgado)} <code>${esc(j.codigo)}</code></label>`).join('')}
     </details>`).join('');
   let guardado = 'SLP';
   try { guardado = localStorage.getItem('lechuza_estado') || 'SLP'; } catch {}
-  ponerEstado(guardado === 'Jalisco' ? 'Jalisco' : 'SLP', true);
+  ponerEstado(ESTADOS[guardado] ? guardado : 'SLP', true);
   $('#btnTodos').addEventListener('click', () => {
     const cajas = [...document.querySelectorAll('#juzgados details:not([hidden]) input')];
     const marcar = cajas.some((c) => !c.checked);
@@ -75,12 +75,14 @@ async function cargarJuzgados() {
   });
   calcular();
 }
-// ---------- estado (San Luis Potosí o Jalisco) ----------
+// ---------- estado (San Luis Potosí, Jalisco o Zacatecas) ----------
 const ESTADOS = {
   SLP: { titulo: 'San Luis Potosí · Listas de acuerdos', inicial: '1C',
     fuente: 'Fuente oficial: <a href="https://www.stjslp.gob.mx/Acuerdos/Index" target="_blank" rel="noopener">Poder Judicial del Estado de SLP</a>. Se publican a las 8:00 de cada día hábil.' },
   Jalisco: { titulo: 'Jalisco · Listas de acuerdos', inicial: 'JAL-C01',
     fuente: 'Fuente oficial: <a href="https://cjj.gob.mx/bulletin" target="_blank" rel="noopener">Consejo de la Judicatura del Estado de Jalisco (Ciudad Judicial)</a>: Guadalajara, resto del estado y penal oral. Los juzgados laborales no se incluyen (el sitio pide usuario y contraseña).' },
+  Zacatecas: { titulo: 'Zacatecas · Listas de acuerdos', inicial: 'ZAC-1CZ',
+    fuente: 'Fuente oficial: <a href="https://www.tsjzac.gob.mx/consulta_acuerdos.html" target="_blank" rel="noopener">Poder Judicial del Estado de Zacatecas</a>: 64 juzgados de todo el estado. Solo publica el nombre de quien presentó el escrito (promovente), no actor y demandado: la búsqueda por número de expediente es la más completa.' },
 };
 let ESTADO = 'SLP';
 function ponerEstado(e, inicio = false) {
@@ -258,7 +260,7 @@ function pintar(total) {
         ${window.Resumen.limpiarTipo(h.tipo_juicio) ? `<span class="etq">${esc(window.Resumen.limpiarTipo(h.tipo_juicio))}</span>` : ''}
         ${h.clase && h.clase !== 'EXPEDIENTE' ? `<span class="etq">${esc(h.clase)}</span>` : ''}
         ${h.motivos.map((m) => `<span class="etq motivo">${esc(m)}</span>`).join('')}
-        <a href="${esc(h.url)}" target="_blank" rel="noopener">PDF oficial</a></div>
+        <a href="${esc(h.url)}" target="_blank" rel="noopener">${/\.pdf$/i.test(h.url || '') ? 'PDF oficial' : 'Lista oficial'}</a></div>
       <div class="partes">${resaltar(h.partes, h.motivos)}</div>
       <details><summary>Ver texto del acuerdo</summary><p class="txt">${resaltar(h.texto, h.motivos)}</p></details>
     </div>`).join('') : `<p class="nota">${L.length ? 'Sin coincidencias en las listas revisadas hasta ahora.' : ''}</p>`;
@@ -266,7 +268,7 @@ function pintar(total) {
   $('#consultadas').innerHTML = resumenIx + `<table><thead><tr><th>Fecha</th><th>Juzgado</th><th>Estado</th><th>Páginas</th><th>Acuerdos</th><th></th></tr></thead><tbody>${
     L.map((l) => `<tr><td>${esc(l.fecha)}</td><td>${esc(nombreJ(l.codigo))} <code>${esc(l.codigo)}</code></td>
       <td class="${l.estado === 'ok' ? 'e-ok' : l.estado === 'sin_lista' ? 'e-sin' : 'e-err'}">${l.estado === 'ok' ? 'leída' : l.estado === 'sin_lista' ? 'sin lista' : 'error: ' + esc(l.detalle)}${l.cache ? ' · guardada' : ''}</td>
-      <td>${l.paginas ?? ''}</td><td>${l.estado === 'ok' ? l.acuerdos : ''}</td><td><a href="${esc(l.url)}" target="_blank" rel="noopener">PDF</a></td></tr>`).join('')}</tbody></table>`;
+      <td>${l.paginas ?? ''}</td><td>${l.estado === 'ok' ? l.acuerdos : ''}</td><td><a href="${esc(l.url)}" target="_blank" rel="noopener">${/\.pdf$/i.test(l.url || '') ? 'PDF' : 'Sitio oficial'}</a></td></tr>`).join('')}</tbody></table>`;
 }
 
 $('#btnCsv').addEventListener('click', () => {

@@ -13,11 +13,15 @@ const fmtF = (f) => (f ? f.split('-').reverse().join('/') : '');
 // bloques (opcional, para reportes como el de antecedentes): [{ titulo, texto, filas: [[etiqueta, valor]],
 //   tabla: { columnas: [...], filas: [[...]] } }] se dibujan antes de los expedientes.
 export function generarResumenPdf(res, { grupos = [], incluirTexto = false, criterios = '', titulo, bloques = [], nombreArchivo, estado }) {
-  // De qué poder judicial vienen las listas: lo dice el reporte (estado) o se deduce de los códigos (JAL… = Jalisco)
-  const conJal = estado ? estado !== 'SLP' : grupos.some((g) => String(g.codigo || '').startsWith('JAL'));
-  const conSlp = estado ? estado !== 'Jalisco' : !grupos.length || grupos.some((g) => !String(g.codigo || '').startsWith('JAL'));
-  const origen = conJal && conSlp ? 'de los Poderes Judiciales de San Luis Potosí y Jalisco'
-    : conJal ? 'del Poder Judicial del Estado de Jalisco' : 'del Poder Judicial del Estado de San Luis Potosí';
+  // De qué poder judicial vienen las listas: lo dice el reporte (estado) o se deduce de los códigos
+  // (JAL… = Jalisco, ZAC-… = Zacatecas, sin prefijo = San Luis Potosí)
+  const NOMBRES = { SLP: 'San Luis Potosí', Jalisco: 'Jalisco', Zacatecas: 'Zacatecas' };
+  const DE_ESTADO = { SLP: ['SLP'], Jalisco: ['Jalisco'], Zacatecas: ['Zacatecas'], ambos: ['SLP', 'Jalisco'], todos: ['SLP', 'Jalisco', 'Zacatecas'] };
+  const deCodigo = (c) => (String(c || '').startsWith('JAL') ? 'Jalisco' : String(c || '').startsWith('ZAC-') ? 'Zacatecas' : 'SLP');
+  const usados = DE_ESTADO[estado] || (grupos.length ? grupos.map((g) => deCodigo(g.codigo)) : ['SLP']);
+  const nombres = Object.keys(NOMBRES).filter((k) => usados.includes(k)).map((k) => NOMBRES[k]);
+  const origen = nombres.length > 1 ? `de los Poderes Judiciales de ${nombres.slice(0, -1).join(', ')} y ${nombres[nombres.length - 1]}`
+    : `del Poder Judicial del Estado de ${nombres[0]}`;
   const doc = new PDFDocument({ size: 'LETTER', margins: { top: 54, bottom: 60, left: 54, right: 54 }, bufferPages: true,
     info: { Title: (titulo || 'Resumen de expedientes') + ' - Lechuza Legal', Author: 'Lechuza Legal', Creator: 'Lechuza Legal' } });
   const nombre = nombreArchivo ? (nombreArchivo.endsWith('.pdf') ? nombreArchivo : nombreArchivo + '.pdf')

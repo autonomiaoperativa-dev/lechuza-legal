@@ -10,6 +10,10 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DATOS } from './rutas.js';
 import { normalizar, normExpediente, pdfUrl } from './slp.js';
+import { PAGINA as PAGINA_JALISCO } from './jalisco.js';
+import { PAGINA as PAGINA_ZACATECAS } from './zacatecas.js';
+// Enlace a la lista oficial: SLP publica un PDF por juzgado y día; Jalisco y Zacatecas, una página de consulta
+const urlLista = (codigo, fecha) => (codigo.startsWith('JAL') ? PAGINA_JALISCO : codigo.startsWith('ZAC-') ? PAGINA_ZACATECAS : pdfUrl(codigo, fecha));
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 export const DB_PATH = process.env.LECHUZA_DB || path.join(DATOS, 'lechuza.db');
@@ -152,7 +156,7 @@ export function buscar(db, { juzgados, desde, hasta, expedientes = [], nombres =
     porId.set(r.id, {
       tipo_juicio: r.tipo_juicio, clase: r.clase, expediente: r.expediente, partes: r.partes,
       texto: r.texto && r.texto.length > 6000 ? r.texto.slice(0, 6000) + ' […]' : r.texto,
-      id: r.id, motivos: [motivo], codigo: r.codigo, fecha: r.fecha, url: pdfUrl(r.codigo, r.fecha),
+      id: r.id, motivos: [motivo], codigo: r.codigo, fecha: r.fecha, url: urlLista(r.codigo, r.fecha),
     });
   };
   const cols = 'a.id, a.codigo, a.fecha, a.expediente, a.clase, a.tipo_juicio, a.partes, a.texto';
