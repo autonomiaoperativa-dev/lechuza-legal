@@ -19,8 +19,11 @@ const args = Object.fromEntries(process.argv.slice(2).map((a) => {
   const [k, v] = a.replace(/^--/, '').split('=');
   return [k, v ?? 'true'];
 }));
-const LOCK = path.join(DATOS, 'indexar-jalisco.lock');
-const ESTADO = path.join(DATOS, 'indexar_estado_jalisco.json');
+// La actualización diaria (--dias) tiene su propio candado y estado, para poder correr mientras sigue
+// una descarga grande.
+const DIARIO = !!args.dias;
+const LOCK = path.join(DATOS, DIARIO ? 'indexar-jalisco-diario.lock' : 'indexar-jalisco.lock');
+const ESTADO = path.join(DATOS, DIARIO ? 'indexar_estado_jalisco_diario.json' : 'indexar_estado_jalisco.json');
 const LOG = path.join(DATOS, 'indexar.log');
 fs.mkdirSync(DATOS, { recursive: true });
 
@@ -32,7 +35,7 @@ fs.writeFileSync(LOCK, String(process.pid));
 const quitarLock = () => { try { if (fs.readFileSync(LOCK, 'utf8') === String(process.pid)) fs.unlinkSync(LOCK); } catch {} };
 
 const log = (m) => {
-  const linea = `[${new Date().toLocaleString('es-MX', { timeZone: 'America/Mexico_City' })}] [jalisco] ${m}`;
+  const linea = `[${new Date().toLocaleString('es-MX', { timeZone: 'America/Mexico_City' })}] [jalisco${DIARIO ? ' diario' : ''}] ${m}`;
   console.log(linea);
   fs.appendFileSync(LOG, linea + '\n');
 };
