@@ -90,10 +90,20 @@ process.on('SIGINT', parar);
 process.on('SIGTERM', parar);
 
 let siguiente = 0;
+// Avance cada 200 listas. Se compara con ">=" y no con "% 200": si el número 200, 400… caía justo en un
+// juzgado saltado (con 50 juzgados por día siempre cae en el mismo), el aviso nunca se escribía.
+let proximoAviso = 200;
+const avance = () => {
+  if (hechas < proximoAviso) return;
+  proximoAviso = hechas - (hechas % 200) + 200;
+  const e = guardarEstado();
+  log(`${hechas.toLocaleString('es-MX')}/${pendientes.length.toLocaleString('es-MX')} · va en ${e.fecha_en_curso} · ` +
+    `${e.por_minuto}/min · faltan ~${e.eta_horas} h · con lista ${ok}, sin lista ${sin}, errores ${errores}, acuerdos ${acuerdos.toLocaleString('es-MX')}`);
+};
 const trabajador = async () => {
   while (!detener && siguiente < pendientes.length) {
     const [codigo, fecha] = pendientes[siguiente++];
-    if (saltados.has(codigo)) { hechas++; errores++; continue; }
+    if (saltados.has(codigo)) { hechas++; errores++; avance(); continue; }
     let lista;
     try { lista = await jalisco.obtenerLista(codigo, fecha); } catch (e) { lista = { codigo, fecha, estado: 'error', detalle: e.message }; }
     if (lista.estado === 'error') {
@@ -107,11 +117,7 @@ const trabajador = async () => {
       if (lista.estado === 'ok') { ok++; acuerdos += lista.acuerdos.length; } else sin++;
     }
     hechas++;
-    if (hechas % 200 === 0) {
-      const e = guardarEstado();
-      log(`${hechas.toLocaleString('es-MX')}/${pendientes.length.toLocaleString('es-MX')} · va en ${e.fecha_en_curso} · ` +
-        `${e.por_minuto}/min · faltan ~${e.eta_horas} h · con lista ${ok}, sin lista ${sin}, errores ${errores}, acuerdos ${acuerdos.toLocaleString('es-MX')}`);
-    }
+    avance();
   }
 };
 guardarEstado();
