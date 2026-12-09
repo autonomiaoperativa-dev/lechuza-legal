@@ -50,6 +50,12 @@ function liberar() { enCurso--; const s = fila.shift(); if (s) s(); }
 
 const titulo = (s) => String(s || '').replace(/\s+/g, ' ').trim();
 
+// Algunos juzgados (FNI, XF1) siempre responden "No fue posible procesar la consulta". Si un juzgado
+// responde así 3 veces seguidas, durante 30 minutos ya no se le pregunta: se informa el error al
+// instante. Así una búsqueda de un año no se queda minutos esperando respuestas que nunca llegan.
+const RECHAZOS = new Map(); // codigo -> { seguidos, hasta, motivo }
+const PAUSA_RECHAZO_MS = 30 * 60000;
+
 // Devuelve una "lista" con el mismo formato que slp.obtenerLista, para que la búsqueda y el
 // archivo local la traten igual.
 export async function obtenerLista(codigo, fecha) {
@@ -58,6 +64,8 @@ export async function obtenerLista(codigo, fecha) {
   // Las listas de los últimos días pueden completarse más tarde: no se guardan en el archivo.
   const limite = new Date(Date.parse(hoyMexico() + 'T12:00:00Z') - 3 * 864e5).toISOString().slice(0, 10);
   const base = { codigo, fecha, url: PAGINA, noGuardar: fecha > limite };
+  const rech = RECHAZOS.get(codigo);
+  if (rech && rech.hasta > Date.now()) return { ...base, estado: 'error', detalle: rech.motivo + ' (este juzgado no responde en el sitio oficial)' };
   let ultimoError = '';
   for (let intento = 1; intento <= 2; intento++) {
     await turno();
@@ -66,9 +74,17 @@ export async function obtenerLista(codigo, fecha) {
       if (!r.ok) { ultimoError = `HTTP ${r.status}`; continue; }
       const j = await r.json();
       if (String(j.success) !== '1' || !Array.isArray(j.data)) {
-        ultimoError = typeof j.data === 'string' ? `el sitio oficial de Jalisco respondió: "${j.data.slice(0, 120)}"` : 'respuesta inesperada del servicio de Jalisco';
+        if (typeof j.data === 'string') {
+          // respuesta explícita del servicio: reintentar no cambia nada
+          const motivo = `el sitio oficial de Jalisco respondió: "${j.data.slice(0, 120)}"`;
+          const n = (RECHAZOS.get(codigo)?.seguidos || 0) + 1;
+          RECHAZOS.set(codigo, { seguidos: n, hasta: n >= 3 ? Date.now() + PAUSA_RECHAZO_MS : 0, motivo });
+          return { ...base, estado: 'error', detalle: motivo };
+        }
+        ultimoError = 'respuesta inesperada del servicio de Jalisco';
         continue;
       }
+      RECHAZOS.delete(codigo);
       if (!j.data.length) return { ...base, estado: 'sin_lista', detalle: 'Sin acuerdos publicados ese día' };
       const acuerdos = j.data.map((a) => {
         const actor = titulo(a.act_names), demandado = titulo(a.dem_names);
