@@ -84,7 +84,7 @@ export function crear(db, { tipo, valor, etiqueta, juzgados, en_texto, correo },
   }
   const pedidos = (Array.isArray(juzgados) ? juzgados : String(juzgados || '').split(',')).map((s) => s.trim());
   // Jalisco todavía no tiene descarga diaria: una alerta ahí nunca avisaría.
-  if (pedidos.some((c) => c.startsWith('JAL-'))) throw new Error('Las alertas todavía no cubren los juzgados de Jalisco (Guadalajara). Por ahora solo se puede buscar en ellos.');
+  if (pedidos.some((c) => c.startsWith('JAL'))) throw new Error('Las alertas todavía no cubren los juzgados de Jalisco. Por ahora solo se puede buscar en ellos.');
   const cods = pedidos.filter((c) => /^[A-Z0-9]{1,6}$/.test(c));
   const mail = String(correo || '').trim();
   if (mail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) throw new Error('El correo no parece válido.');

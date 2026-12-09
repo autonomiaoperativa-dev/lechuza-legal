@@ -1,7 +1,29 @@
 // Lechuza Legal: búsqueda de antecedentes legales de una persona física o moral.
-// Busca el nombre en el archivo local (todas las listas de acuerdos de SLP del periodo elegido) y arma un
-// reporte con rol (actor/demandado), materias, juzgados, expedientes y fuentes. Usa globales de app.js.
+// Busca el nombre en el archivo local (todas las listas de acuerdos del estado elegido: San Luis Potosí,
+// Jalisco o ambos, en el periodo elegido) y arma un reporte con rol (actor/demandado), materias, juzgados,
+// expedientes y fuentes. Usa globales de app.js.
 (function () {
+  // Estado de la búsqueda. Las búsquedas viejas del historial no lo traen: eran de San Luis Potosí.
+  const ESTADOS = {
+    SLP: { nombre: 'San Luis Potosí', origen: 'del Poder Judicial del Estado de San Luis Potosí', edictos: 'Periódico Oficial del Estado de San Luis Potosí' },
+    Jalisco: { nombre: 'Jalisco', origen: 'del Poder Judicial del Estado de Jalisco', edictos: 'Periódico Oficial "El Estado de Jalisco"' },
+    ambos: { nombre: 'San Luis Potosí y Jalisco', origen: 'de los Poderes Judiciales de San Luis Potosí y Jalisco', edictos: 'Periódicos Oficiales de San Luis Potosí y Jalisco' },
+  };
+  const estadoDe = (c) => (c && ESTADOS[c.estado] ? c.estado : 'SLP');
+  const E = (c) => ESTADOS[estadoDe(c)];
+  const entidadDe = (c) => `${E(c).nombre} (fuero común)`;
+  // Un renglón por estado: qué se revisó, de qué fecha a qué fecha y de dónde viene
+  function textoFuentes(R) {
+    const F = R.fuentes;
+    const partes = F.partes || [{ descripcion: 'Listas de acuerdos del Poder Judicial del Estado de San Luis Potosí', juzgados: F.juzgados, listas: F.listas_revisadas,
+      no_leidas: F.listas_no_leidas, desde: F.archivo_desde, hasta: F.archivo_hasta, fuente: 'https://www.stjslp.gob.mx/Acuerdos/Index', avisos: [] }];
+    return partes.map((p) => `${p.descripcion} (${p.juzgados} juzgados, fuero común): ${p.listas.toLocaleString('es-MX')} listas del periodo`
+      + (p.desde ? `, del ${fmtF(p.desde)} al ${fmtF(p.hasta)}` : '')
+      + (p.no_leidas ? ` (${p.no_leidas.toLocaleString('es-MX')} no se pudieron leer: archivo dañado en el sitio oficial)` : '')
+      + `. Fuente oficial: ${p.fuente}.`
+      + (p.avisos.length ? ` Archivo todavía incompleto (la descarga sigue): ${p.avisos.join('; ')}.` : '')).join(' ') + ' Juzgados federales no incluidos.';
+  }
+  const avisosArchivo = (R) => (R.fuentes.partes || []).flatMap((p) => p.avisos.map((a) => `${p.estado} · ${a}`));
   const norm = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9 ]+/g, ' ').replace(/\s+/g, ' ').trim();
   const plural = (n, s, p) => `${n.toLocaleString('es-MX')} ${n === 1 ? s : (p || s + 's')}`;
   const fmtFH = (iso) => { const d = new Date(iso); return d.toLocaleDateString('es-MX', { day: 'numeric', month: 'long', year: 'numeric' }) + ' a las ' + d.toLocaleTimeString('es-MX', { hour: '2-digit', minute: '2-digit' }); };
@@ -24,6 +46,8 @@
   function materiaDe(codigo) {
     const j = JUZGADOS.find((x) => x.codigo === codigo) || {};
     const m = j.materia || '', n = j.juzgado || '';
+    if (/^JALP-/.test(codigo)) return 'Penal';
+    if (/^JALF-/.test(codigo)) return 'Civil / mixto (resto de Jalisco)';
     if (/Civil|Menores/.test(m) && !/Penal/.test(n)) return 'Civil';
     if (/Mercantil|Oralidad/.test(m)) return 'Mercantil';
     if (/Familiar|Especializados/.test(m)) return 'Familiar';
@@ -48,7 +72,7 @@
     const cuerpo = {
       tipo_persona: tipoPersona(), nombres: $('#antNombres').value, ap_paterno: $('#antPaterno').value, ap_materno: $('#antMaterno').value,
       razon_social: $('#antRazon').value, periodo: Number($('#antPeriodo').value), en_texto: $('#antEnTexto').checked,
-      rfc: $('#antRfc').value.trim(),
+      rfc: $('#antRfc').value.trim(), estado: $('#antEstado').value,
     };
     await buscar(cuerpo, { curp: $('#antCurp').value.trim(), rfc: $('#antRfc').value.trim(), detalle: $('#antDetalle').checked, guardar: true });
   });
@@ -130,7 +154,7 @@
     const tabla = (cols, filas) => `<table class="tabla-mini"><thead><tr>${cols.map((c) => `<th>${c}</th>`).join('')}</tr></thead><tbody>${filas.map((f) => `<tr>${f.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
     const otras = [
       ['Cédulas profesionales', 'Registro Nacional de Profesionistas (SEP)'],
-      ['Edictos', 'Periódico Oficial del Estado de San Luis Potosí'],
+      ['Edictos', E(R.cuerpo).edictos],
       ['Verificación del CURP', 'Registro Nacional de Población'],
     ];
     const ref = [R.extra.curp && 'CURP ' + R.extra.curp, R.extra.rfc && 'RFC ' + R.extra.rfc].filter(Boolean).join(' · ');
@@ -147,9 +171,10 @@
         <span class="botones"><button type="button" class="secundario" id="antNueva">Nueva búsqueda</button>
         <button type="button" class="secundario" id="antCsv">CSV</button>
         <button type="button" class="primario-chico" id="antPdf">Descargar PDF</button></span></div>
-      <p class="nota">Resultado de buscar el nombre en todas las listas de acuerdos del Poder Judicial del Estado de San Luis Potosí (fuero común) guardadas en el archivo local. Información de apoyo, no asesoría legal.</p>
+      <p class="nota">Resultado de buscar el nombre en todas las listas de acuerdos ${esc(E(R.cuerpo).origen)} (fuero común) guardadas en el archivo local. Información de apoyo, no asesoría legal.</p>
+      ${avisosArchivo(R).length ? `<p class="aviso-archivo">El archivo de Jalisco todavía se está descargando, así que puede haber juicios más antiguos que aún no aparecen: ${esc(avisosArchivo(R).join('; '))}.</p>` : ''}
       <h3>Resumen de la consulta</h3>
-      ${tabla(['Fecha y hora', 'Criterio', 'Periodo', 'Entidad', 'Resultados'], [[esc(fmtFH(R.cuando)), `<strong>${esc(R.criterio)}</strong>${ref ? `<br><span class="ayuda">${esc(ref)} (referencia)</span>` : ''}`, esc(d.periodo), 'San Luis Potosí (fuero común)', `<strong>${d.G.length}</strong>`]])}
+      ${tabla(['Fecha y hora', 'Criterio', 'Periodo', 'Entidad', 'Resultados'], [[esc(fmtFH(R.cuando)), `<strong>${esc(R.criterio)}</strong>${ref ? `<br><span class="ayuda">${esc(ref)} (referencia)</span>` : ''}`, esc(d.periodo), esc(entidadDe(R.cuerpo)), `<strong>${d.G.length}</strong>`]])}
       <div class="kpis kpis-ant">
         <div class="kpi destacado"><span>${d.G.length}</span>expedientes</div>
         <div class="kpi"><span>${d.demandado}</span>como demandado</div>
@@ -179,8 +204,8 @@
           ${tabla(['Expediente', 'Juzgado', 'Materia', 'Partes', 'Último acuerdo'], R.varGrupos.slice(0, 150).map((g) => [esc(g.expediente), esc(g.juzgado), esc(g.materia), esc(g.partes), esc(fmtF(g.ultima))]))}
           ${R.varGrupos.length > 150 ? '<p class="nota">Se muestran los primeros 150.</p>' : ''}</details>` : ''}` : ''}
       <h3>Fuentes consultadas</h3>
-      <p class="nota">Listas de acuerdos del Poder Judicial del Estado de San Luis Potosí (${R.fuentes.juzgados} juzgados y salas, fuero común): ${R.fuentes.listas_revisadas.toLocaleString('es-MX')} listas del periodo, del ${esc(fmtF(R.fuentes.archivo_desde))} al ${esc(fmtF(R.fuentes.archivo_hasta))}, revisadas en ${(R.ms / 1000).toFixed(1)} s. Fuente: stjslp.gob.mx/Acuerdos. Los juzgados federales todavía no están incluidos.</p>
-      <p><button type="button" class="enlace" id="antAlerta">+ Crear alerta por nombre para "${esc(R.criterio)}"</button></p>`;
+      <p class="nota">${esc(textoFuentes(R))} Revisadas en ${(R.ms / 1000).toFixed(1)} s.</p>
+      <p><button type="button" class="enlace" id="antAlerta">+ Crear alerta por nombre para "${esc(R.criterio)}"</button>${estadoDe(R.cuerpo) !== 'SLP' ? ' <span class="ayuda">(las alertas por ahora solo revisan San Luis Potosí)</span>' : ''}</p>`;
   }
 
   $('#reporteAnt').addEventListener('click', (e) => {
@@ -205,7 +230,8 @@
     const ref = [R.extra.curp && 'CURP ' + R.extra.curp, R.extra.rfc && 'RFC ' + R.extra.rfc].filter(Boolean).join(' · ');
     const bloques = [
       { titulo: 'Resumen de la consulta', tabla: { columnas: ['Criterio', 'Fecha y hora', 'Periodo', 'Entidad', 'Resultados'],
-        filas: [[R.criterio + (ref ? ` (${ref}, referencia)` : ''), fmtFH(R.cuando), d.periodo, 'San Luis Potosí (fuero común)', String(d.G.length)]] } },
+        filas: [[R.criterio + (ref ? ` (${ref}, referencia)` : ''), fmtFH(R.cuando), d.periodo, entidadDe(R.cuerpo), String(d.G.length)]] } },
+      ...(avisosArchivo(R).length ? [{ titulo: 'Aviso', texto: `El archivo de Jalisco todavía se está descargando, así que puede haber juicios más antiguos que aún no aparecen: ${avisosArchivo(R).join('; ')}.` }] : []),
       { titulo: 'Participación', filas: [['Expedientes', String(d.G.length)], ['Como demandado', String(d.demandado)], ['Como actor', String(d.actor)], ['Otra participación', String(d.otro)],
         ...(d.primera ? [['Primer y último registro', `${fmtF(d.primera)} al ${fmtF(d.ultima)}`]] : [])] },
       { titulo: 'Análisis de homonimia', texto: d.G.length
@@ -223,7 +249,7 @@
         b.push({ titulo: '', texto: t.nota + ' Fuente: Datos Abiertos del SAT (' + R.sat_fuente + ').' });
         return b;
       })(),
-      { titulo: 'Otras fuentes', texto: 'No consultadas en esta versión: cédulas profesionales (SEP), edictos (Periódico Oficial de SLP) y verificación de CURP (RENAPO).' },
+      { titulo: 'Otras fuentes', texto: `No consultadas en esta versión: cédulas profesionales (SEP), edictos (${E(R.cuerpo).edictos}) y verificación de CURP (RENAPO).` },
       ...(R.variantes ? [{ titulo: 'Posibles variantes por revisar (sin apellido materno)', texto: R.varGrupos.length
         ? `Buscando "${R.variantes.criterio}" (sin el apellido materno) aparecen ${R.varGrupos.length} expediente(s) más. Pueden ser la misma persona escrita sin su segundo apellido o personas distintas; no se suman al resultado principal.`
         : `Tampoco aparece buscando "${R.variantes.criterio}" (sin el apellido materno).` },
@@ -232,14 +258,14 @@
         { titulo: 'Resultados por materia', tabla: { columnas: ['Materia', 'Expedientes'], filas: d.materias.map(([k, v]) => [k, String(v)]) } },
         { titulo: 'Resultados por juzgado', tabla: { columnas: ['Juzgado', 'Expedientes'], filas: d.juzgados.map(([k, v]) => [k, String(v)]) } },
       ] : []),
-      { titulo: 'Fuentes consultadas', texto: `Listas de acuerdos del Poder Judicial del Estado de San Luis Potosí (${R.fuentes.juzgados} juzgados y salas, fuero común), ${R.fuentes.listas_revisadas.toLocaleString('es-MX')} listas del ${fmtF(R.fuentes.archivo_desde)} al ${fmtF(R.fuentes.archivo_hasta)}. Fuente oficial: https://www.stjslp.gob.mx/Acuerdos/Index. Juzgados federales no incluidos.` },
+      { titulo: 'Fuentes consultadas', texto: textoFuentes(R) },
       ...(d.G.length ? [{ titulo: `Expedientes encontrados (${d.G.length})`, texto: '' }] : []),
     ];
     const original = boton.textContent; boton.disabled = true; boton.textContent = 'Generando…';
     try {
       const r = await fetch('/api/pdf', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({
         titulo: 'Reporte de antecedentes legales', bloques, grupos: d.G, incluirTexto: !!R.extra.detalle,
-        criterios: `Criterio: ${R.criterio} · ${d.periodo} · San Luis Potosí`, nombreArchivo: 'antecedentes_' + norm(R.criterio).replace(/ /g, '_') }) });
+        estado: estadoDe(R.cuerpo), criterios: `Criterio: ${R.criterio} · ${d.periodo} · ${E(R.cuerpo).nombre}`, nombreArchivo: 'antecedentes_' + norm(R.criterio).replace(/ /g, '_') }) });
       if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || 'No se pudo generar el PDF');
       const blob = await r.blob();
       const a = document.createElement('a');
@@ -253,12 +279,12 @@
   function pintarHistorial() {
     const q = norm($('#filtroAntH').value);
     const h = leerLS(LS, []);
-    const filas = h.filter((x) => !q || norm(x.criterio + ' san luis potosi').includes(q));
+    const filas = h.filter((x) => !q || norm(x.criterio + ' ' + entidadDe(x.cuerpo)).includes(q));
     $('#nAntH').textContent = plural(h.length, 'búsqueda realizada', 'búsquedas realizadas');
     $('#tablaAntH').innerHTML = !h.length ? '<p class="nota">Todavía no hay búsquedas de antecedentes.</p>' :
       `<table><thead><tr><th>#</th><th>Descripción</th><th>Resultados</th><th>Entidad</th><th>Fecha de búsqueda</th><th></th></tr></thead><tbody>${
         filas.map((x, i) => `<tr data-id="${x.id}"><td>${i + 1}</td><td><strong>${esc(x.criterio)}</strong><br><span class="ayuda">${x.cuerpo.tipo_persona === 'moral' ? 'Persona moral' : 'Persona física'} · últimos ${x.anios} años</span></td>
-          <td>${plural(x.resultados, 'resultado')}</td><td>San Luis Potosí (fuero común)</td><td>${esc(fmtFH(x.cuando))}</td>
+          <td>${plural(x.resultados, 'resultado')}</td><td>${esc(entidadDe(x.cuerpo))}</td><td>${esc(fmtFH(x.cuando))}</td>
           <td class="acciones"><button type="button" class="enlace verAnt">Ver resultados</button> <button type="button" class="enlace quitarAnt">Quitar</button></td></tr>`).join('')}</tbody></table>`;
   }
   $('#filtroAntH').addEventListener('input', pintarHistorial);

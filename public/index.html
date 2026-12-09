@@ -30,8 +30,13 @@
 <section id="buscar" class="panel activo">
   <div class="rejilla">
     <form id="form" class="tarjeta" autocomplete="off">
-      <h2>San Luis Potosí · Listas de acuerdos</h2>
-      <p class="nota">Fuente oficial: <a href="https://www.stjslp.gob.mx/Acuerdos/Index" target="_blank" rel="noopener">Poder Judicial del Estado de SLP</a>. Se publican a las 8:00 de cada día hábil.</p>
+      <h2 id="tituloEstado">San Luis Potosí · Listas de acuerdos</h2>
+      <div class="estados" role="radiogroup" aria-label="Estado">
+        <span class="ayuda">Estado:</span>
+        <button type="button" class="chip chip-activo" data-estado="SLP" role="radio" aria-checked="true">San Luis Potosí</button>
+        <button type="button" class="chip" data-estado="Jalisco" role="radio" aria-checked="false">Jalisco</button>
+      </div>
+      <p class="nota" id="fuenteEstado">Fuente oficial: <a href="https://www.stjslp.gob.mx/Acuerdos/Index" target="_blank" rel="noopener">Poder Judicial del Estado de SLP</a>. Se publican a las 8:00 de cada día hábil.</p>
       <p id="archivo" class="nota archivo" hidden></p>
 
       <label class="campo">Expedientes <span class="ayuda">uno por línea, ej. 954/2014</span>
@@ -74,6 +79,7 @@
       <div class="tarjeta" id="progresoCaja" hidden>
         <div class="fila-tit"><strong id="progresoTxt">Consultando…</strong><button id="btnCancelar" class="enlace" type="button">Cancelar</button></div>
         <div class="barra"><div id="barra"></div></div>
+        <div id="avisosBusq" class="avisos-busq" hidden></div>
       </div>
       <div class="kpis" id="kpis" hidden>
         <div class="kpi"><span id="kListas">0</span>listas consultadas</div>
@@ -127,7 +133,7 @@
           <label><input type="radio" name="antRango" value="estatal" checked> Estatal</label>
           <label class="deshabilitado" title="Próximamente"><input type="radio" name="antRango" value="nacional" disabled> Nacional <span class="ayuda">(próximamente)</span></label>
         </div>
-        <label class="campo">Estado * <select id="antEstado"><option>San Luis Potosí</option></select></label>
+        <label class="campo">Estado * <select id="antEstado"><option value="SLP">San Luis Potosí</option><option value="Jalisco">Jalisco</option><option value="ambos">San Luis Potosí y Jalisco</option></select></label>
         <label class="campo">CURP <span class="ayuda">opcional, solo como referencia en el reporte</span><input type="text" id="antCurp" maxlength="18"></label>
         <label class="campo">RFC <span class="ayuda">opcional, solo como referencia en el reporte</span><input type="text" id="antRfc" maxlength="13"></label>
       </div>

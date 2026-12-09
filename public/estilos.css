@@ -181,3 +181,13 @@ button.primario-chico { border: 0; border-radius: 8px; padding: 6px 12px; backgr
 #tablaUsuarios input[type=date] { font: inherit; font-size: 12px; padding: 2px 4px; }
 #tablaUsuarios td button { margin: 2px 4px 2px 0; }
 .pie-legal { text-align: center; font-size: 12px; color: var(--suave); padding: 18px 16px 28px; }
+
+/* selector de estado (San Luis Potosí / Jalisco) */
+.estados { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0 8px; }
+.estados .chip { font-size: 14px; padding: 6px 14px; }
+/* avisos de la búsqueda (fechas sin archivo, juzgados sin información) */
+.avisos-busq { margin-top: 10px; border-left: 3px solid var(--aviso); padding: 2px 0 2px 10px; font-size: 13px; color: var(--texto); }
+.avisos-busq p { margin: 4px 0; }
+
+/* Antecedentes: aviso cuando el archivo de un estado todavía se está descargando */
+.aviso-archivo { border-left: 3px solid var(--aviso); padding: 4px 0 4px 10px; font-size: 13px; color: var(--texto); }

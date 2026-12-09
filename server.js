@@ -80,7 +80,7 @@ async function buscar(req, res) {
 
 async function buscarSeguro(req, res) {
   const q = await leerCuerpo(req);
-  const juzgados = (q.juzgados || []).filter((c) => /^(JAL-)?[A-Z0-9]{1,6}$/.test(c));
+  const juzgados = (q.juzgados || []).filter((c) => /^(JAL[FP]?-)?[A-Z0-9]{1,6}$/.test(c));
   const desde = q.desde, hasta = q.hasta || q.desde;
   if (!juzgados.length || !/^\d{4}-\d{2}-\d{2}$/.test(desde || '') || !/^\d{4}-\d{2}-\d{2}$/.test(hasta)) {
     return json(res, 400, { error: 'Elige al menos un juzgado y un rango de fechas válido.' });
@@ -101,6 +101,32 @@ async function buscarSeguro(req, res) {
     faltantes = tareas.filter(([j, d]) => !cob.has(j + '|' + d));
     for (const v of cob.values()) { enArchivo.listas++; if (v === 'ok') enArchivo.ok++; else enArchivo.sin_lista++; }
   }
+  // Jalisco: el archivo local se llena de lo más reciente a lo más antiguo. Las fechas anteriores a lo
+  // guardado de cada grupo no se descargan en la búsqueda (serían decenas de miles): se avisa.
+  const avisos = [];
+  if (db && juzgados.some(jalisco.esJalisco)) {
+    await jalisco.catalogo(); // para los nombres en los avisos
+    for (const g of Object.values(jalisco.GRUPOS)) {
+      if (!faltantes.some(([j]) => j.startsWith(g.prefijo))) continue;
+      const desdeArchivo = indice.primeraFecha(db, g.prefijo);
+      if (!desdeArchivo) continue;
+      // juzgados que el sitio oficial nunca contesta (FNI, XF1): sin nada guardado aunque el grupo sí tiene archivo
+      // (solo si el grupo ya tiene al menos 30 días guardados: un juzgado que funciona tendría filas,
+      // aunque fueran días sin lista; los que dan error nunca se guardan)
+      const hace30 = new Date(Date.parse(hoy + 'T12:00:00Z') - 30 * 864e5).toISOString().slice(0, 10);
+      const conDatos = desdeArchivo <= hace30 ? indice.juzgadosGuardados(db, g.prefijo) : null;
+      const mudos = conDatos ? juzgados.filter((j) => j.startsWith(g.prefijo) && !conDatos.has(j)) : [];
+      if (mudos.length) {
+        faltantes = faltantes.filter(([j, d]) => !(mudos.includes(j) && d <= hoy && d < jalisco.limiteGuardado()));
+        avisos.push(`Sin información en el sitio oficial de Jalisco para: ${mudos.map((j) => jalisco.nombre(j)).join('; ')}. El sitio responde con error para ${mudos.length === 1 ? 'ese juzgado' : 'esos juzgados'}; solo se consultaron los últimos días.`);
+      }
+      const antes = faltantes.length;
+      faltantes = faltantes.filter(([j, d]) => !(j.startsWith(g.prefijo) && d < desdeArchivo));
+      const omitidas = antes - faltantes.length;
+      if (omitidas) avisos.push(`Jalisco (${g.nombre}): el archivo de esta computadora tiene listas desde el ${desdeArchivo.split('-').reverse().join('/')}. ` +
+        `Las fechas anteriores no se revisaron (${omitidas.toLocaleString('es-MX')} listas); se irán agregando conforme avance la descarga.`);
+    }
+  }
   if (faltantes.length > MAX_LISTAS) {
     const guardadas = enArchivo.listas ? ` (${enArchivo.listas.toLocaleString('es-MX')} ya están guardadas)` : '';
     return json(res, 400, { error: `La búsqueda pide ${tareas.length.toLocaleString('es-MX')} listas${guardadas} y habría que descargar ${faltantes.length.toLocaleString('es-MX')}. El máximo por búsqueda es ${MAX_LISTAS.toLocaleString('es-MX')}. Reduce juzgados o fechas, o espera a que el archivo local tenga esas fechas.` });
@@ -117,6 +143,7 @@ async function buscarSeguro(req, res) {
   res.writeHead(200, { 'Content-Type': 'application/x-ndjson; charset=utf-8', 'Cache-Control': 'no-store' });
   const enviar = (o) => res.write(JSON.stringify(o) + '\n');
   enviar({ tipo: 'inicio', total: faltantes.length, total_rango: tareas.length, dias: dias.length, incognito });
+  for (const texto of avisos) enviar({ tipo: 'aviso', texto });
   if (db && enArchivo.listas) {
     const t0 = Date.now();
     const r = indice.buscar(db, { juzgados, ...rango, ...criterios });
@@ -166,7 +193,10 @@ async function antecedentes(req, res) {
   const anios = [1, 3, 5, 10].includes(Number(q.periodo)) ? Number(q.periodo) : 10;
   const hoy = slp.hoyMexico();
   const desde = `${Number(hoy.slice(0, 4)) - anios}${hoy.slice(4)}`;
-  const juzgados = (await slp.catalogo()).map((j) => j.codigo);
+  // Estado: San Luis Potosí (por defecto, como antes), Jalisco o ambos
+  const estado = ['SLP', 'Jalisco', 'ambos'].includes(q.estado) ? q.estado : 'SLP';
+  const conSlp = estado !== 'Jalisco', conJal = estado !== 'SLP';
+  const juzgados = [...(conSlp ? await slp.catalogo() : []), ...(conJal ? await jalisco.catalogo() : [])].map((j) => j.codigo);
   const t0 = Date.now();
   const r = indice.buscar(db, { juzgados, desde, hasta: hoy, expedientes: [], nombres: [palabras.join(' ')], enTexto: !!q.en_texto });
   // Posibles variantes: muchas listas omiten el apellido materno. Se buscan aparte (nombre + paterno) y
@@ -200,14 +230,39 @@ async function antecedentes(req, res) {
     variantes = { criterio: `${String(q.nombres).trim()} ${String(q.ap_paterno).trim()}`, total: solo.length, hallazgos: solo.slice(0, 400), recortado: solo.length > 400 };
   }
   const st = indice.estadisticas(db);
-  const cobertura = db.prepare('SELECT COUNT(*) n, MIN(fecha) desde, MAX(fecha) hasta FROM listas WHERE fecha BETWEEN ? AND ?').get(desde, hoy);
+  // Cobertura del archivo por estado (Jalisco se identifica por el prefijo JAL en el código del juzgado)
+  const cob = (cond) => db.prepare(`SELECT COUNT(*) n, SUM(estado = 'danado') danado, MIN(fecha) desde, MAX(fecha) hasta FROM listas WHERE fecha BETWEEN ? AND ? AND ${cond}`).get(desde, hoy);
+  const partesFuente = [];
+  if (conSlp) {
+    const c = cob("codigo NOT LIKE 'JAL%'");
+    partesFuente.push({ estado: 'San Luis Potosí', descripcion: 'Listas de acuerdos del Poder Judicial del Estado de San Luis Potosí',
+      juzgados: juzgados.filter((j) => !jalisco.esJalisco(j)).length, listas: c.n, no_leidas: c.danado || 0, desde: c.desde, hasta: c.hasta,
+      fuente: 'https://www.stjslp.gob.mx/Acuerdos/Index', avisos: [] });
+  }
+  if (conJal) {
+    const c = cob("codigo LIKE 'JAL%'");
+    const avisos = [];
+    for (const g of Object.values(jalisco.GRUPOS)) {
+      const primera = indice.primeraFecha(db, g.prefijo);
+      if (!primera) avisos.push(`${g.nombre}: todavía no hay listas guardadas`);
+      else if (primera > desde) avisos.push(`${g.nombre}: solo desde el ${primera.split('-').reverse().join('/')}`);
+    }
+    partesFuente.push({ estado: 'Jalisco', descripcion: 'Boletín judicial del Poder Judicial del Estado de Jalisco (Ciudad Judicial)',
+      juzgados: juzgados.filter((j) => jalisco.esJalisco(j)).length, listas: c.n, no_leidas: c.danado || 0, desde: c.desde, hasta: c.hasta,
+      fuente: jalisco.PAGINA, avisos });
+  }
+  const cobertura = {
+    n: partesFuente.reduce((s, p) => s + p.listas, 0), danado: partesFuente.reduce((s, p) => s + p.no_leidas, 0),
+    desde: partesFuente.map((p) => p.desde).filter(Boolean).sort()[0] || null,
+    hasta: partesFuente.map((p) => p.hasta).filter(Boolean).sort().pop() || null,
+  };
   // listados públicos del SAT (69-B y 69): por nombre completo y por RFC si se dio
   let satRes = null;
   try { satRes = sat.buscar(db, { nombre: moral ? palabras.join(' ') : nombre, rfc: q.rfc, moral }); } catch (e) { satRes = { disponible: false, error: e.message }; }
   return json(res, 200, {
-    disponible: true, criterio: nombre, palabras, desde, hasta: hoy, anios, ms: Date.now() - t0,
+    disponible: true, criterio: nombre, palabras, desde, hasta: hoy, anios, estado, ms: Date.now() - t0,
     hallazgos: r.hallazgos, recortado: r.recortado, variantes, sat: satRes, sat_fuente: sat.PAGINA_FUENTE,
-    fuentes: { listas_revisadas: cobertura.n, archivo_desde: cobertura.desde, archivo_hasta: cobertura.hasta, juzgados: juzgados.length, total_archivo: st.listas },
+    fuentes: { listas_revisadas: cobertura.n, listas_no_leidas: cobertura.danado || 0, archivo_desde: cobertura.desde, archivo_hasta: cobertura.hasta, juzgados: juzgados.length, total_archivo: st.listas, partes: partesFuente },
   });
 }
 
@@ -403,6 +458,7 @@ const server = http.createServer(async (req, res) => {
         titulo: q.titulo ? String(q.titulo).slice(0, 120) : undefined,
         bloques: Array.isArray(q.bloques) ? q.bloques.slice(0, 20) : [],
         nombreArchivo: q.nombreArchivo ? String(q.nombreArchivo).replace(/[^\w.-]+/g, '_').slice(0, 80) : undefined,
+        estado: ['SLP', 'Jalisco', 'ambos'].includes(q.estado) ? q.estado : undefined,
       });
     }
     if (u.pathname === '/api/antecedentes' && req.method === 'POST') { if (ctx.db) usuarios.registrarUso(ctx.db, ctx.usuario?.id, 'antecedentes'); return await antecedentes(req, res); }

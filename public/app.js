@@ -51,13 +51,15 @@ async function cargarJuzgados() {
   const grupos = {};
   for (const j of JUZGADOS) (grupos[j.materia] ||= []).push(j);
   $('#juzgados').innerHTML = Object.entries(grupos).map(([m, js]) => `
-    <details class="grupo" ${m === 'Juzgados Civiles' ? 'open' : ''}>
+    <details class="grupo" data-estado="${esc(js[0].estado || 'SLP')}" ${m === 'Juzgados Civiles' || m === 'Jalisco · Guadalajara · Civiles' ? 'open' : ''}>
       <summary>${esc(m)} <span class="ayuda">(${js.length})</span><a href="#" class="todos" data-m="${esc(m)}">todos</a></summary>
       ${js.map((j) => `<label class="juz" data-txt="${esc((j.juzgado + ' ' + j.codigo + ' ' + m).toLowerCase())}"><input type="checkbox" value="${esc(j.codigo)}"> ${esc(j.juzgado)} <code>${esc(j.codigo)}</code></label>`).join('')}
     </details>`).join('');
-  $('#juzgados').querySelector('input[value="1C"]').checked = true;
+  let guardado = 'SLP';
+  try { guardado = localStorage.getItem('lechuza_estado') || 'SLP'; } catch {}
+  ponerEstado(guardado === 'Jalisco' ? 'Jalisco' : 'SLP', true);
   $('#btnTodos').addEventListener('click', () => {
-    const cajas = [...document.querySelectorAll('#juzgados input')];
+    const cajas = [...document.querySelectorAll('#juzgados details:not([hidden]) input')];
     const marcar = cajas.some((c) => !c.checked);
     cajas.forEach((c) => (c.checked = marcar));
     $('#btnTodos').textContent = marcar ? 'Quitar todos' : 'Todos los juzgados';
@@ -73,6 +75,33 @@ async function cargarJuzgados() {
   });
   calcular();
 }
+// ---------- estado (San Luis Potosí o Jalisco) ----------
+const ESTADOS = {
+  SLP: { titulo: 'San Luis Potosí · Listas de acuerdos', inicial: '1C',
+    fuente: 'Fuente oficial: <a href="https://www.stjslp.gob.mx/Acuerdos/Index" target="_blank" rel="noopener">Poder Judicial del Estado de SLP</a>. Se publican a las 8:00 de cada día hábil.' },
+  Jalisco: { titulo: 'Jalisco · Listas de acuerdos', inicial: 'JAL-C01',
+    fuente: 'Fuente oficial: <a href="https://cjj.gob.mx/bulletin" target="_blank" rel="noopener">Consejo de la Judicatura del Estado de Jalisco (Ciudad Judicial)</a>: Guadalajara, resto del estado y penal oral. Los juzgados laborales no se incluyen (el sitio pide usuario y contraseña).' },
+};
+let ESTADO = 'SLP';
+function ponerEstado(e, inicio = false) {
+  ESTADO = e;
+  document.querySelectorAll('.estados .chip').forEach((b) => { const si = b.dataset.estado === e; b.classList.toggle('chip-activo', si); b.setAttribute('aria-checked', si); });
+  $('#tituloEstado').textContent = ESTADOS[e].titulo;
+  $('#fuenteEstado').innerHTML = ESTADOS[e].fuente;
+  document.querySelectorAll('#juzgados details').forEach((d) => {
+    const visible = d.dataset.estado === e;
+    d.hidden = !visible;
+    if (!visible) d.querySelectorAll('input').forEach((c) => (c.checked = false));
+  });
+  // al cambiar de estado se marca un juzgado de ejemplo si no hay ninguno
+  if (!document.querySelector('#juzgados input:checked')) {
+    const c = $(`#juzgados input[value="${ESTADOS[e].inicial}"]`); if (c) c.checked = true;
+  }
+  $('#btnTodos').textContent = 'Todos los juzgados';
+  try { if (!inicio) localStorage.setItem('lechuza_estado', e); } catch {}
+  calcular();
+}
+document.querySelectorAll('.estados .chip').forEach((b) => b.addEventListener('click', () => ponerEstado(b.dataset.estado)));
 $('#filtroJ').addEventListener('input', (e) => {
   const q = e.target.value.toLowerCase().trim();
   document.querySelectorAll('.juz').forEach((l) => (l.style.display = !q || l.dataset.txt.includes(q) ? '' : 'none'));
@@ -130,6 +159,7 @@ $('#form').addEventListener('submit', async (e) => {
   $('#btnBuscar').disabled = true; $('#btnBuscar').textContent = 'Buscando…';
   $('#progresoCaja').classList.remove('terminado', 'cancelado'); $('#btnCancelar').hidden = false;
   $('#progresoTxt').textContent = 'Buscando…'; $('#barra').style.width = '0%';
+  $('#avisosBusq').innerHTML = ''; $('#avisosBusq').hidden = true;
   $('#vacio').hidden = true; $('#progresoCaja').hidden = false; $('#kpis').hidden = false; $('#resCaja').hidden = false;
   pintar(0);
   try {
@@ -143,6 +173,7 @@ $('#form').addEventListener('submit', async (e) => {
         const linea = buf.slice(0, i); buf = buf.slice(i + 1); if (!linea) continue;
         const m = JSON.parse(linea);
         if (m.tipo === 'inicio') total = m.total;
+        if (m.tipo === 'aviso') { const a = $('#avisosBusq'); a.hidden = false; a.insertAdjacentHTML('beforeend', `<p>${esc(m.texto)}</p>`); }
         if (m.tipo === 'indice') { ULTIMA.indice = m; ULTIMA.hallazgos.push(...m.hallazgos); pintar(total); }
         if (m.tipo === 'lista') { ULTIMA.listas.push(m); ULTIMA.hallazgos.push(...m.hallazgos); pintarPronto(total); }
       }

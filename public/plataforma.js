@@ -317,7 +317,7 @@
       await fetch('/api/alertas/' + a.id, { method: 'DELETE' }); await refrescarAlertas();
     } else if (e.target.closest('.buscarA')) {
       repetirBusqueda({ exps: a.tipo === 'expediente' ? [a.valor] : [], noms: a.tipo === 'nombre' ? [a.valor] : [], enTexto: !!a.en_texto,
-        juzgados: a.juzgados ? a.juzgados.split(',') : JUZGADOS.filter((j) => !j.codigo.startsWith('JAL-')).map((j) => j.codigo), desde: habilesAtras(250).pop(), hasta: HOY });
+        juzgados: a.juzgados ? a.juzgados.split(',') : JUZGADOS.filter((j) => !j.codigo.startsWith('JAL')).map((j) => j.codigo), desde: habilesAtras(250).pop(), hasta: HOY });
     }
   });
   $('#tablaAlertas').addEventListener('change', async (e) => {
