@@ -103,6 +103,18 @@ export function cobertura(db, juzgados, desde, hasta) {
   return mapa;
 }
 
+// Para un grupo de juzgados (por prefijo de código, ej. "JAL-"): la fecha más antigua guardada y los
+// juzgados que tienen al menos una lista guardada.
+export function primeraFecha(db, prefijo) {
+  if (!db) return null;
+  const r = db.prepare('SELECT MIN(fecha) f FROM listas WHERE codigo >= ? AND codigo < ?').get(prefijo, prefijo + '￿');
+  return r && r.f ? r.f : null;
+}
+export function juzgadosGuardados(db, prefijo) {
+  if (!db) return new Set();
+  return new Set(db.prepare('SELECT DISTINCT codigo FROM listas WHERE codigo >= ? AND codigo < ?').all(prefijo, prefijo + '￿').map((r) => r.codigo));
+}
+
 export function estadisticas(db) {
   if (!db) return null;
   const t = db.prepare(`SELECT COUNT(*) total, SUM(estado = 'ok') ok, SUM(estado = 'sin_lista') sin_lista,

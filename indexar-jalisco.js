@@ -43,19 +43,26 @@ const log = (m) => {
 const hoy = slp.hoyMexico();
 const restar = (dias) => new Date(Date.parse(hoy + 'T12:00:00Z') - dias * 864e5).toISOString().slice(0, 10);
 let desde = args.desde || (args.dias ? restar(Number(args.dias)) : `${Number(hoy.slice(0, 4)) - 1}${hoy.slice(4)}`);
-// Los últimos 3 días no se guardan (las listas pueden completarse más tarde).
-const hasta = restar(4);
+// Hasta ayer (la lista de hoy puede seguir creciendo). En la actualización diaria los últimos 5 días se
+// vuelven a bajar aunque ya estén guardados, por si el sitio oficial los completó después.
+const hasta = restar(1);
+const refrescarDesde = DIARIO ? restar(5) : null;
 
+// --grupos=zmg,foraneos,penal (por defecto todos); --juzgados=JAL-C01,JALF-VA1 (códigos completos;
+// sin prefijo se entiende Guadalajara)
 const catalogo = await jalisco.catalogo();
-const juzgados = args.juzgados ? args.juzgados.split(',').map((c) => jalisco.PREFIJO + c.replace(jalisco.PREFIJO, '')) : catalogo.map((j) => j.codigo);
+const grupos = String(args.grupos || 'zmg,foraneos,penal').split(',').map((s) => s.trim()).filter((g) => jalisco.GRUPOS[g]);
+const juzgados = args.juzgados
+  ? args.juzgados.split(',').map((c) => (jalisco.esJalisco(c) ? c : jalisco.PREFIJO + c))
+  : catalogo.map((j) => j.codigo).filter((c) => grupos.includes(jalisco.grupo(c)));
 const db = await indice.abrir({ crear: true });
 
 const dias = slp.diasHabiles(desde, hasta).reverse();
 const ya = indice.cobertura(db, juzgados, desde, hasta);
 const pendientes = [];
-for (const f of dias) for (const j of juzgados) if (!ya.has(j + '|' + f)) pendientes.push([j, f]);
+for (const f of dias) for (const j of juzgados) if (!ya.has(j + '|' + f) || (refrescarDesde && f >= refrescarDesde)) pendientes.push([j, f]);
 const total = dias.length * juzgados.length;
-log(`Inicio: ${juzgados.length} juzgados de Guadalajara, ${desde} a ${hasta} (${dias.length} días hábiles). ` +
+log(`Inicio: ${juzgados.length} juzgados de Jalisco (${grupos.join(", ")}), ${desde} a ${hasta} (${dias.length} días hábiles). ` +
   `Ya guardadas: ${(total - pendientes.length).toLocaleString('es-MX')}. Por descargar: ${pendientes.length.toLocaleString('es-MX')}.`);
 
 let hechas = 0, ok = 0, sin = 0, errores = 0, acuerdos = 0;
