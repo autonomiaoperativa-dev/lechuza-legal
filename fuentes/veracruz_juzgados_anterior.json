@@ -1,0 +1,744 @@
+[
+ {
+  "codigo": "3",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 1,
+  "distrito_nombre": "ACAYUCAN",
+  "activo": true
+ },
+ {
+  "codigo": "396",
+  "juzgado": "JUZGADO CIVIL MENOR",
+  "distrito": 1,
+  "distrito_nombre": "ACAYUCAN",
+  "activo": false
+ },
+ {
+  "codigo": "401",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 1,
+  "distrito_nombre": "ACAYUCAN",
+  "activo": false
+ },
+ {
+  "codigo": "446",
+  "juzgado": "JUZGADO DE PROCESO Y PROCEDIMIENTO PENAL ORAL",
+  "distrito": 2,
+  "distrito_nombre": "CHICONTEPEC",
+  "activo": true
+ },
+ {
+  "codigo": "4",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA",
+  "distrito": 2,
+  "distrito_nombre": "CHICONTEPEC",
+  "activo": true
+ },
+ {
+  "codigo": "6",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 3,
+  "distrito_nombre": "COATEPEC",
+  "activo": true
+ },
+ {
+  "codigo": "425",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 3,
+  "distrito_nombre": "COATEPEC",
+  "activo": false
+ },
+ {
+  "codigo": "399",
+  "juzgado": "JUZGADO DECIMO CUARTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIA",
+  "distrito": 4,
+  "distrito_nombre": "COATZACOALCOS",
+  "activo": false
+ },
+ {
+  "codigo": "9",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA",
+  "distrito": 4,
+  "distrito_nombre": "COATZACOALCOS",
+  "activo": true
+ },
+ {
+  "codigo": "7",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 4,
+  "distrito_nombre": "COATZACOALCOS",
+  "activo": true
+ },
+ {
+  "codigo": "400",
+  "juzgado": "JUZGADO DECIMO SEXTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIA",
+  "distrito": 4,
+  "distrito_nombre": "COATZACOALCOS",
+  "activo": false
+ },
+ {
+  "codigo": "427",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE UXPANAPA",
+  "distrito": 4,
+  "distrito_nombre": "COATZACOALCOS",
+  "activo": false
+ },
+ {
+  "codigo": "13",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA, CON RESIDENCIA EN MINATITLAN",
+  "distrito": 4,
+  "distrito_nombre": "COATZACOALCOS",
+  "activo": true
+ },
+ {
+  "codigo": "429",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE MINATITLÁN",
+  "distrito": 4,
+  "distrito_nombre": "COATZACOALCOS",
+  "activo": false
+ },
+ {
+  "codigo": "11",
+  "juzgado": "JUZGADO SEXTO DE PRIMERA INSTANCIA",
+  "distrito": 4,
+  "distrito_nombre": "COATZACOALCOS",
+  "activo": true
+ },
+ {
+  "codigo": "387",
+  "juzgado": "JUZGADO OCTAVO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 4,
+  "distrito_nombre": "COATZACOALCOS",
+  "activo": true
+ },
+ {
+  "codigo": "431",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE LAS CHOAPAS",
+  "distrito": 4,
+  "distrito_nombre": "COATZACOALCOS",
+  "activo": false
+ },
+ {
+  "codigo": "389",
+  "juzgado": "JUZGADO DÉCIMO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 4,
+  "distrito_nombre": "COATZACOALCOS",
+  "activo": true
+ },
+ {
+  "codigo": "390",
+  "juzgado": "JUZGADO DÉCIMO SEGUNDO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 4,
+  "distrito_nombre": "COATZACOALCOS",
+  "activo": true
+ },
+ {
+  "codigo": "18",
+  "juzgado": "JUZGADO SEGUNDO MENOR",
+  "distrito": 5,
+  "distrito_nombre": "CÓRDOBA",
+  "activo": false
+ },
+ {
+  "codigo": "20",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 5,
+  "distrito_nombre": "CÓRDOBA",
+  "activo": true
+ },
+ {
+  "codigo": "16",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA",
+  "distrito": 5,
+  "distrito_nombre": "CÓRDOBA",
+  "activo": false
+ },
+ {
+  "codigo": "391",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 5,
+  "distrito_nombre": "CÓRDOBA",
+  "activo": true
+ },
+ {
+  "codigo": "15",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA",
+  "distrito": 5,
+  "distrito_nombre": "CÓRDOBA",
+  "activo": false
+ },
+ {
+  "codigo": "402",
+  "juzgado": "JUZGADO SEXTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 5,
+  "distrito_nombre": "CÓRDOBA",
+  "activo": false
+ },
+ {
+  "codigo": "419",
+  "juzgado": "JUZGADO OCTAVO DE PRIMERA INSTANCIA",
+  "distrito": 5,
+  "distrito_nombre": "CÓRDOBA",
+  "activo": false
+ },
+ {
+  "codigo": "434",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE TEZONAPA",
+  "distrito": 5,
+  "distrito_nombre": "CÓRDOBA",
+  "activo": false
+ },
+ {
+  "codigo": "397",
+  "juzgado": "JUZGADO CIVIL MENOR",
+  "distrito": 6,
+  "distrito_nombre": "COSAMALOAPAN",
+  "activo": false
+ },
+ {
+  "codigo": "24",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 6,
+  "distrito_nombre": "COSAMALOAPAN",
+  "activo": true
+ },
+ {
+  "codigo": "432",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE TIERRA BLANCA",
+  "distrito": 6,
+  "distrito_nombre": "COSAMALOAPAN",
+  "activo": false
+ },
+ {
+  "codigo": "21",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA, CON RESIDENCIA EN TIERRA BLANCA",
+  "distrito": 6,
+  "distrito_nombre": "COSAMALOAPAN",
+  "activo": true
+ },
+ {
+  "codigo": "25",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA",
+  "distrito": 7,
+  "distrito_nombre": "HUATUSCO",
+  "activo": true
+ },
+ {
+  "codigo": "26",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA",
+  "distrito": 8,
+  "distrito_nombre": "HUAYACOCOTLA",
+  "activo": true
+ },
+ {
+  "codigo": "426",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 9,
+  "distrito_nombre": "JALACINGO",
+  "activo": false
+ },
+ {
+  "codigo": "142",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 9,
+  "distrito_nombre": "JALACINGO",
+  "activo": true
+ },
+ {
+  "codigo": "437",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE PEROTE",
+  "distrito": 9,
+  "distrito_nombre": "JALACINGO",
+  "activo": false
+ },
+ {
+  "codigo": "395",
+  "juzgado": "JUZGADO CIVIL MENOR",
+  "distrito": 10,
+  "distrito_nombre": "MISANTLA",
+  "activo": false
+ },
+ {
+  "codigo": "30",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 10,
+  "distrito_nombre": "MISANTLA",
+  "activo": true
+ },
+ {
+  "codigo": "28",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA, CON RESIDENCIA EN MARTÍNEZ DE LA TORRE",
+  "distrito": 10,
+  "distrito_nombre": "MISANTLA",
+  "activo": true
+ },
+ {
+  "codigo": "145",
+  "juzgado": "JUZGADO MIXTO MENOR CON RESIDENCIA EN MARTINEZ DE LA TORRE",
+  "distrito": 10,
+  "distrito_nombre": "MISANTLA",
+  "activo": false
+ },
+ {
+  "codigo": "403",
+  "juzgado": "JUZGADO SEXTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 10,
+  "distrito_nombre": "MISANTLA",
+  "activo": false
+ },
+ {
+  "codigo": "439",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE MARTÍNEZ DE LA TORRE",
+  "distrito": 10,
+  "distrito_nombre": "MISANTLA",
+  "activo": false
+ },
+ {
+  "codigo": "404",
+  "juzgado": "JUZGADO OCTAVO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 11,
+  "distrito_nombre": "ORIZABA",
+  "activo": false
+ },
+ {
+  "codigo": "34",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 11,
+  "distrito_nombre": "ORIZABA",
+  "activo": true
+ },
+ {
+  "codigo": "433",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE NOGALES",
+  "distrito": 11,
+  "distrito_nombre": "ORIZABA",
+  "activo": false
+ },
+ {
+  "codigo": "31",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 11,
+  "distrito_nombre": "ORIZABA",
+  "activo": true
+ },
+ {
+  "codigo": "35",
+  "juzgado": "JUZGADO SEXTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 11,
+  "distrito_nombre": "ORIZABA",
+  "activo": true
+ },
+ {
+  "codigo": "37",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA",
+  "distrito": 12,
+  "distrito_nombre": "OZULUAMA",
+  "activo": true
+ },
+ {
+  "codigo": "392",
+  "juzgado": "JUZGADO CIVIL MENOR",
+  "distrito": 13,
+  "distrito_nombre": "PÁNUCO",
+  "activo": false
+ },
+ {
+  "codigo": "40",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 13,
+  "distrito_nombre": "PÁNUCO",
+  "activo": true
+ },
+ {
+  "codigo": "39",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA",
+  "distrito": 13,
+  "distrito_nombre": "PÁNUCO",
+  "activo": false
+ },
+ {
+  "codigo": "405",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 13,
+  "distrito_nombre": "PÁNUCO",
+  "activo": false
+ },
+ {
+  "codigo": "441",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE PUEBLO VIEJO",
+  "distrito": 13,
+  "distrito_nombre": "PÁNUCO",
+  "activo": false
+ },
+ {
+  "codigo": "394",
+  "juzgado": "JUZGADO CIVIL MENOR",
+  "distrito": 14,
+  "distrito_nombre": "PAPANTLA",
+  "activo": false
+ },
+ {
+  "codigo": "43",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 14,
+  "distrito_nombre": "PAPANTLA",
+  "activo": true
+ },
+ {
+  "codigo": "406",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 14,
+  "distrito_nombre": "PAPANTLA",
+  "activo": false
+ },
+ {
+  "codigo": "442",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE COYUTLA",
+  "distrito": 14,
+  "distrito_nombre": "PAPANTLA",
+  "activo": false
+ },
+ {
+  "codigo": "407",
+  "juzgado": "JUZGADO DECIMO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 15,
+  "distrito_nombre": "POZA RICA",
+  "activo": false
+ },
+ {
+  "codigo": "45",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA",
+  "distrito": 15,
+  "distrito_nombre": "POZA RICA",
+  "activo": true
+ },
+ {
+  "codigo": "47",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 15,
+  "distrito_nombre": "POZA RICA",
+  "activo": true
+ },
+ {
+  "codigo": "44",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 15,
+  "distrito_nombre": "POZA RICA",
+  "activo": true
+ },
+ {
+  "codigo": "379",
+  "juzgado": "JUZGADO SEXTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 15,
+  "distrito_nombre": "POZA RICA",
+  "activo": true
+ },
+ {
+  "codigo": "381",
+  "juzgado": "JUZGADO OCTAVO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 15,
+  "distrito_nombre": "POZA RICA",
+  "activo": true
+ },
+ {
+  "codigo": "444",
+  "juzgado": "JUZGADO DÉCIMO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 15,
+  "distrito_nombre": "POZA RICA",
+  "activo": true
+ },
+ {
+  "codigo": "398",
+  "juzgado": "JUZGADO CIVIL MENOR",
+  "distrito": 16,
+  "distrito_nombre": "SAN ANDRÉS TUXTLA",
+  "activo": false
+ },
+ {
+  "codigo": "50",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA",
+  "distrito": 16,
+  "distrito_nombre": "SAN ANDRÉS TUXTLA",
+  "activo": true
+ },
+ {
+  "codigo": "408",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 16,
+  "distrito_nombre": "SAN ANDRÉS TUXTLA",
+  "activo": false
+ },
+ {
+  "codigo": "51",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 16,
+  "distrito_nombre": "SAN ANDRÉS TUXTLA",
+  "activo": true
+ },
+ {
+  "codigo": "430",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE ISLA",
+  "distrito": 16,
+  "distrito_nombre": "SAN ANDRÉS TUXTLA",
+  "activo": false
+ },
+ {
+  "codigo": "443",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA EN MATERIA FAMILIAR, CON COMPETENCIA EN MATERIA CIVIL",
+  "distrito": 16,
+  "distrito_nombre": "SAN ANDRÉS TUXTLA",
+  "activo": true
+ },
+ {
+  "codigo": "52",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA",
+  "distrito": 17,
+  "distrito_nombre": "TANTOYUCA",
+  "activo": true
+ },
+ {
+  "codigo": "393",
+  "juzgado": "JUZGADO CIVIL MENOR",
+  "distrito": 18,
+  "distrito_nombre": "TUXPAN",
+  "activo": false
+ },
+ {
+  "codigo": "55",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 18,
+  "distrito_nombre": "TUXPAN",
+  "activo": true
+ },
+ {
+  "codigo": "409",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 18,
+  "distrito_nombre": "TUXPAN",
+  "activo": true
+ },
+ {
+  "codigo": "54",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA",
+  "distrito": 18,
+  "distrito_nombre": "TUXPAN",
+  "activo": false
+ },
+ {
+  "codigo": "440",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE ÁLAMO-TEMAPACHE",
+  "distrito": 18,
+  "distrito_nombre": "TUXPAN",
+  "activo": false
+ },
+ {
+  "codigo": "59",
+  "juzgado": "JUZGADO OCTAVO DE PRIMERA INSTANCIA",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": false
+ },
+ {
+  "codigo": "64",
+  "juzgado": "JUZGADO SEGUNDO MENOR",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": false
+ },
+ {
+  "codigo": "60",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CON RESIDENCIA EN LA CIUDAD JUDICIAL DE MEDELLIN",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": true
+ },
+ {
+  "codigo": "63",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": true
+ },
+ {
+  "codigo": "66",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": false
+ },
+ {
+  "codigo": "57",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": true
+ },
+ {
+  "codigo": "422",
+  "juzgado": "JUZGADO DECIMO OCTAVO DE PRIMERA INSTANCIA DIGITAL",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": false
+ },
+ {
+  "codigo": "65",
+  "juzgado": "JUZGADO SEXTO DE PRIMERA INSTANCIA",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": true
+ },
+ {
+  "codigo": "436",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE LA ANTIGUA",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": false
+ },
+ {
+  "codigo": "438",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE MEDELLÍN",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": false
+ },
+ {
+  "codigo": "372",
+  "juzgado": "JUZGADO OCTAVO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": true
+ },
+ {
+  "codigo": "373",
+  "juzgado": "JUZGADO DÉCIMO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": true
+ },
+ {
+  "codigo": "410",
+  "juzgado": "JUZGADO DÉCIMO SEGUNDO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": true
+ },
+ {
+  "codigo": "411",
+  "juzgado": "JUZGADO DÉCIMO CUARTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": true
+ },
+ {
+  "codigo": "418",
+  "juzgado": "JUZGADO DÉCIMO SEXTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA ORAL MERCANTIL",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ",
+  "activo": true
+ },
+ {
+  "codigo": "70",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CON RESIDENCIA EN LA CIUDAD JUDICIAL DE NAOLINCO",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": true
+ },
+ {
+  "codigo": "73",
+  "juzgado": "JUZGADO SEGUNDO MENOR",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": false
+ },
+ {
+  "codigo": "72",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": true
+ },
+ {
+  "codigo": "69",
+  "juzgado": "JUZGADO CUARTO MENOR",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": false
+ },
+ {
+  "codigo": "68",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": true
+ },
+ {
+  "codigo": "75",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": false
+ },
+ {
+  "codigo": "74",
+  "juzgado": "JUZGADO SEXTO DE PRIMERA INSTANCIA",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": false
+ },
+ {
+  "codigo": "371",
+  "juzgado": "JUZGADO SEXTO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": true
+ },
+ {
+  "codigo": "414",
+  "juzgado": "JUZGADO DECIMO CUARTO DE PRIMERA INSTANCIA DIGITAL",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": false
+ },
+ {
+  "codigo": "370",
+  "juzgado": "JUZGADO OCTAVO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": true
+ },
+ {
+  "codigo": "412",
+  "juzgado": "JUZGADO DÉCIMO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": true
+ },
+ {
+  "codigo": "435",
+  "juzgado": "JUZGADO MICROREGIONAL DE PRIMERA INSTANCIA MIXTO DE NAOLINCO",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": false
+ },
+ {
+  "codigo": "413",
+  "juzgado": "JUZGADO DÉCIMO SEGUNDO DE PRIMERA INSTANCIA ESPECIALIZADO EN MATERIA FAMILIAR",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": true
+ },
+ {
+  "codigo": "417",
+  "juzgado": "JUZGADO DÉCIMO SEXTO DE PRIMERA INSTANCIA",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA",
+  "activo": true
+ },
+ {
+  "codigo": "77",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA",
+  "distrito": 21,
+  "distrito_nombre": "ZONGOLICA",
+  "activo": true
+ }
+]
