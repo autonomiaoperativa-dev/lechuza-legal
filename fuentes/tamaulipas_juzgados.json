@@ -1,0 +1,1626 @@
+[
+ {
+  "codigo": "089C",
+  "juzgado_id": 89,
+  "materia": "C",
+  "municipio": "ALDAMA",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "089P",
+  "juzgado_id": 89,
+  "materia": "P",
+  "municipio": "ALDAMA",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "153P",
+  "juzgado_id": 153,
+  "materia": "P",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Sala Regional",
+  "hasta": null
+ },
+ {
+  "codigo": "210P",
+  "juzgado_id": 210,
+  "materia": "P",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Sala Regional de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "012C",
+  "juzgado_id": 12,
+  "materia": "C",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Primero Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "013C",
+  "juzgado_id": 13,
+  "materia": "C",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Segundo Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "016C",
+  "juzgado_id": 16,
+  "materia": "C",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Tercero Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "018C",
+  "juzgado_id": 18,
+  "materia": "C",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Cuarto Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "023C",
+  "juzgado_id": 23,
+  "materia": "C",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Quinto Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "014F",
+  "juzgado_id": 14,
+  "materia": "F",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Primero Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "015F",
+  "juzgado_id": 15,
+  "materia": "F",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Segundo Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "017F",
+  "juzgado_id": 17,
+  "materia": "F",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Tercero Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "024F",
+  "juzgado_id": 24,
+  "materia": "F",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Cuarto Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "025F",
+  "juzgado_id": 25,
+  "materia": "F",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Quinto Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "086F",
+  "juzgado_id": 86,
+  "materia": "F",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Sexto Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "086C",
+  "juzgado_id": 86,
+  "materia": "C",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Sexto Familiar (antes Sexto Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "218F",
+  "juzgado_id": 218,
+  "materia": "F",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Séptimo Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "020P",
+  "juzgado_id": 20,
+  "materia": "P",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "170P",
+  "juzgado_id": 170,
+  "materia": "P",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado de Ejecución Penal Tradicional",
+  "hasta": null
+ },
+ {
+  "codigo": "186P",
+  "juzgado_id": 186,
+  "materia": "P",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "203P",
+  "juzgado_id": 203,
+  "materia": "P",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado de Ejecución de Sanciones de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "221L",
+  "juzgado_id": 221,
+  "materia": "L",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Primer Tribunal Laboral",
+  "hasta": null
+ },
+ {
+  "codigo": "229L",
+  "juzgado_id": 229,
+  "materia": "L",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Segundo Tribunal Laboral",
+  "hasta": null
+ },
+ {
+  "codigo": "027C",
+  "juzgado_id": 27,
+  "materia": "C",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "027P",
+  "juzgado_id": 27,
+  "materia": "P",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "065P",
+  "juzgado_id": 65,
+  "materia": "P",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Especializado en Justicia para Adolescentes",
+  "hasta": "2025-11-23"
+ },
+ {
+  "codigo": "194P",
+  "juzgado_id": 194,
+  "materia": "P",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Sistema Integral de Justicia para Adolescentes",
+  "hasta": "2025-11-23"
+ },
+ {
+  "codigo": "028C",
+  "juzgado_id": 28,
+  "materia": "C",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Segundo Menor (Materia Civil)",
+  "hasta": "2023-06-16"
+ },
+ {
+  "codigo": "028P",
+  "juzgado_id": 28,
+  "materia": "P",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Segundo Menor (Materia Penal)",
+  "hasta": "2023-06-16"
+ },
+ {
+  "codigo": "087C",
+  "juzgado_id": 87,
+  "materia": "C",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Tercero Menor (Materia Civil)",
+  "hasta": "2019-04-26"
+ },
+ {
+  "codigo": "087P",
+  "juzgado_id": 87,
+  "materia": "P",
+  "municipio": "ALTAMIRA",
+  "juzgado": "Juzgado Tercero Menor (Materia Penal)",
+  "hasta": "2019-04-26"
+ },
+ {
+  "codigo": "084C",
+  "juzgado_id": 84,
+  "materia": "C",
+  "municipio": "GONZÁLEZ",
+  "juzgado": "Juzgado Civil y Familiar (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "084F",
+  "juzgado_id": 84,
+  "materia": "F",
+  "municipio": "GONZÁLEZ",
+  "juzgado": "Juzgado Civil y Familiar (Materia Familiar)",
+  "hasta": null
+ },
+ {
+  "codigo": "188P",
+  "juzgado_id": 188,
+  "materia": "P",
+  "municipio": "GONZÁLEZ",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "085C",
+  "juzgado_id": 85,
+  "materia": "C",
+  "municipio": "GONZÁLEZ",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "085P",
+  "juzgado_id": 85,
+  "materia": "P",
+  "municipio": "GONZÁLEZ",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "084P",
+  "juzgado_id": 84,
+  "materia": "P",
+  "municipio": "GONZÁLEZ",
+  "juzgado": "Juzgado Mixto (Materia Penal)",
+  "hasta": "2025-11-30"
+ },
+ {
+  "codigo": "091C",
+  "juzgado_id": 91,
+  "materia": "C",
+  "municipio": "HIDALGO",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "091P",
+  "juzgado_id": 91,
+  "materia": "P",
+  "municipio": "HIDALGO",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "088C",
+  "juzgado_id": 88,
+  "materia": "C",
+  "municipio": "JAUMAVE",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "088P",
+  "juzgado_id": 88,
+  "materia": "P",
+  "municipio": "JAUMAVE",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "092C",
+  "juzgado_id": 92,
+  "materia": "C",
+  "municipio": "LLERA",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "092P",
+  "juzgado_id": 92,
+  "materia": "P",
+  "municipio": "LLERA",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "019P",
+  "juzgado_id": 19,
+  "materia": "P",
+  "municipio": "MADERO",
+  "juzgado": "Juzgado Primero Penal",
+  "hasta": "2024-01-05"
+ },
+ {
+  "codigo": "094C",
+  "juzgado_id": 94,
+  "materia": "C",
+  "municipio": "MANTE",
+  "juzgado": "Juzgado Primero Civil y Familiar (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "094F",
+  "juzgado_id": 94,
+  "materia": "F",
+  "municipio": "MANTE",
+  "juzgado": "Juzgado Primero Civil y Familiar (Materia Familiar)",
+  "hasta": null
+ },
+ {
+  "codigo": "066C",
+  "juzgado_id": 66,
+  "materia": "C",
+  "municipio": "MANTE",
+  "juzgado": "Juzgado Segundo Civil y Familiar (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "066F",
+  "juzgado_id": 66,
+  "materia": "F",
+  "municipio": "MANTE",
+  "juzgado": "Juzgado Segundo Civil y Familiar (Materia Familiar)",
+  "hasta": null
+ },
+ {
+  "codigo": "067P",
+  "juzgado_id": 67,
+  "materia": "P",
+  "municipio": "MANTE",
+  "juzgado": "Juzgado Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "192P",
+  "juzgado_id": 192,
+  "materia": "P",
+  "municipio": "MANTE",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "225L",
+  "juzgado_id": 225,
+  "materia": "L",
+  "municipio": "MANTE",
+  "juzgado": "Tribunal Laboral",
+  "hasta": null
+ },
+ {
+  "codigo": "068C",
+  "juzgado_id": 68,
+  "materia": "C",
+  "municipio": "MANTE",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "068P",
+  "juzgado_id": 68,
+  "materia": "P",
+  "municipio": "MANTE",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "046P",
+  "juzgado_id": 46,
+  "materia": "P",
+  "municipio": "MANTE",
+  "juzgado": "Juzgado Especializado en Justicia para Adolescentes",
+  "hasta": "2025-11-23"
+ },
+ {
+  "codigo": "198P",
+  "juzgado_id": 198,
+  "materia": "P",
+  "municipio": "MANTE",
+  "juzgado": "Sistema Integral de Justicia para Adolescentes",
+  "hasta": "2025-11-23"
+ },
+ {
+  "codigo": "099C",
+  "juzgado_id": 99,
+  "materia": "C",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Primero Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "162C",
+  "juzgado_id": 162,
+  "materia": "C",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Segundo Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "055F",
+  "juzgado_id": 55,
+  "materia": "F",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Primero Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "056F",
+  "juzgado_id": 56,
+  "materia": "F",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Segundo Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "216F",
+  "juzgado_id": 216,
+  "materia": "F",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Tercero Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "057P",
+  "juzgado_id": 57,
+  "materia": "P",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "181P",
+  "juzgado_id": 181,
+  "materia": "P",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado de Ejecución Penal Tradicional",
+  "hasta": null
+ },
+ {
+  "codigo": "183P",
+  "juzgado_id": 183,
+  "materia": "P",
+  "municipio": "MATAMOROS",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "200P",
+  "juzgado_id": 200,
+  "materia": "P",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado de Ejecución de Sanciones de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "223L",
+  "juzgado_id": 223,
+  "materia": "L",
+  "municipio": "MATAMOROS",
+  "juzgado": "Tribunal Laboral",
+  "hasta": null
+ },
+ {
+  "codigo": "060C",
+  "juzgado_id": 60,
+  "materia": "C",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "060P",
+  "juzgado_id": 60,
+  "materia": "P",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "044P",
+  "juzgado_id": 44,
+  "materia": "P",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Especializado en Justicia para Adolescentes",
+  "hasta": "2025-11-23"
+ },
+ {
+  "codigo": "196P",
+  "juzgado_id": 196,
+  "materia": "P",
+  "municipio": "MATAMOROS",
+  "juzgado": "Sistema Integral de Justicia para Adolescentes",
+  "hasta": "2025-11-23"
+ },
+ {
+  "codigo": "058P",
+  "juzgado_id": 58,
+  "materia": "P",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Segundo Penal",
+  "hasta": "2018-08-01"
+ },
+ {
+  "codigo": "059P",
+  "juzgado_id": 59,
+  "materia": "P",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Tercero Penal",
+  "hasta": "2018-08-07"
+ },
+ {
+  "codigo": "061C",
+  "juzgado_id": 61,
+  "materia": "C",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Segundo Menor (Materia Civil)",
+  "hasta": "2017-07-08"
+ },
+ {
+  "codigo": "061P",
+  "juzgado_id": 61,
+  "materia": "P",
+  "municipio": "MATAMOROS",
+  "juzgado": "Juzgado Segundo Menor (Materia Penal)",
+  "hasta": "2017-07-08"
+ },
+ {
+  "codigo": "062C",
+  "juzgado_id": 62,
+  "materia": "C",
+  "municipio": "MIGUEL ALEMÁN",
+  "juzgado": "Juzgado Civil-Familiar (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "062F",
+  "juzgado_id": 62,
+  "materia": "F",
+  "municipio": "MIGUEL ALEMÁN",
+  "juzgado": "Juzgado Civil-Familiar (Materia Familiar)",
+  "hasta": null
+ },
+ {
+  "codigo": "063P",
+  "juzgado_id": 63,
+  "materia": "P",
+  "municipio": "MIGUEL ALEMÁN",
+  "juzgado": "Juzgado Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "189P",
+  "juzgado_id": 189,
+  "materia": "P",
+  "municipio": "MIGUEL ALEMÁN",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "064C",
+  "juzgado_id": 64,
+  "materia": "C",
+  "municipio": "MIGUEL ALEMÁN",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "064P",
+  "juzgado_id": 64,
+  "materia": "P",
+  "municipio": "MIGUEL ALEMÁN",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "038C",
+  "juzgado_id": 38,
+  "materia": "C",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Juzgado Primero Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "166C",
+  "juzgado_id": 166,
+  "materia": "C",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Juzgado Segundo Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "037F",
+  "juzgado_id": 37,
+  "materia": "F",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Juzgado Primero Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "167F",
+  "juzgado_id": 167,
+  "materia": "F",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Juzgado Segundo Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "219F",
+  "juzgado_id": 219,
+  "materia": "F",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Juzgado Tercero Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "039P",
+  "juzgado_id": 39,
+  "materia": "P",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Juzgado Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "180P",
+  "juzgado_id": 180,
+  "materia": "P",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Juzgado de Ejecución Penal Tradicional",
+  "hasta": null
+ },
+ {
+  "codigo": "184P",
+  "juzgado_id": 184,
+  "materia": "P",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "202P",
+  "juzgado_id": 202,
+  "materia": "P",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Juzgado de Ejecución de Sanciones de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "222L",
+  "juzgado_id": 222,
+  "materia": "L",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Tribunal Laboral",
+  "hasta": null
+ },
+ {
+  "codigo": "041C",
+  "juzgado_id": 41,
+  "materia": "C",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "041P",
+  "juzgado_id": 41,
+  "materia": "P",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "043P",
+  "juzgado_id": 43,
+  "materia": "P",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Juzgado Especializado en Justicia para Adolescentes",
+  "hasta": "2025-11-23"
+ },
+ {
+  "codigo": "195P",
+  "juzgado_id": 195,
+  "materia": "P",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Sistema Integral de Justicia para Adolescentes",
+  "hasta": "2025-11-23"
+ },
+ {
+  "codigo": "040P",
+  "juzgado_id": 40,
+  "materia": "P",
+  "municipio": "NUEVO LAREDO",
+  "juzgado": "Juzgado Segundo Penal",
+  "hasta": "2017-12-08"
+ },
+ {
+  "codigo": "093C",
+  "juzgado_id": 93,
+  "materia": "C",
+  "municipio": "PADILLA",
+  "juzgado": "Juzgado Civil y Familiar (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "093F",
+  "juzgado_id": 93,
+  "materia": "F",
+  "municipio": "PADILLA",
+  "juzgado": "Juzgado Civil y Familiar (Materia Familiar)",
+  "hasta": null
+ },
+ {
+  "codigo": "176P",
+  "juzgado_id": 176,
+  "materia": "P",
+  "municipio": "PADILLA",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "090C",
+  "juzgado_id": 90,
+  "materia": "C",
+  "municipio": "PADILLA",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "090P",
+  "juzgado_id": 90,
+  "materia": "P",
+  "municipio": "PADILLA",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "093P",
+  "juzgado_id": 93,
+  "materia": "P",
+  "municipio": "PADILLA",
+  "juzgado": "Juzgado Mixto (Materia Penal)",
+  "hasta": "2025-11-30"
+ },
+ {
+  "codigo": "154P",
+  "juzgado_id": 154,
+  "materia": "P",
+  "municipio": "REYNOSA",
+  "juzgado": "Sala Regional",
+  "hasta": null
+ },
+ {
+  "codigo": "209P",
+  "juzgado_id": 209,
+  "materia": "P",
+  "municipio": "REYNOSA",
+  "juzgado": "Sala Regional de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "049C",
+  "juzgado_id": 49,
+  "materia": "C",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Primero Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "050C",
+  "juzgado_id": 50,
+  "materia": "C",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Segundo Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "164C",
+  "juzgado_id": 164,
+  "materia": "C",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Tercero Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "048F",
+  "juzgado_id": 48,
+  "materia": "F",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Primero Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "097F",
+  "juzgado_id": 97,
+  "materia": "F",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Segundo Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "172F",
+  "juzgado_id": 172,
+  "materia": "F",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Tercero Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "217F",
+  "juzgado_id": 217,
+  "materia": "F",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Cuarto Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "227F",
+  "juzgado_id": 227,
+  "materia": "F",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Quinto Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "051P",
+  "juzgado_id": 51,
+  "materia": "P",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "169P",
+  "juzgado_id": 169,
+  "materia": "P",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado de Ejecución Penal Tradicional",
+  "hasta": null
+ },
+ {
+  "codigo": "185P",
+  "juzgado_id": 185,
+  "materia": "P",
+  "municipio": "REYNOSA",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "201P",
+  "juzgado_id": 201,
+  "materia": "P",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado de Ejecución de Sanciones de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "224L",
+  "juzgado_id": 224,
+  "materia": "L",
+  "municipio": "REYNOSA",
+  "juzgado": "Primer Tribunal Laboral",
+  "hasta": null
+ },
+ {
+  "codigo": "228L",
+  "juzgado_id": 228,
+  "materia": "L",
+  "municipio": "REYNOSA",
+  "juzgado": "Segundo Tribunal Laboral",
+  "hasta": null
+ },
+ {
+  "codigo": "054C",
+  "juzgado_id": 54,
+  "materia": "C",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "054P",
+  "juzgado_id": 54,
+  "materia": "P",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "045P",
+  "juzgado_id": 45,
+  "materia": "P",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Especializado en Justicia para Adolescentes",
+  "hasta": "2025-11-23"
+ },
+ {
+  "codigo": "197P",
+  "juzgado_id": 197,
+  "materia": "P",
+  "municipio": "REYNOSA",
+  "juzgado": "Sistema Integral de Justicia para Adolescentes",
+  "hasta": "2025-11-23"
+ },
+ {
+  "codigo": "052P",
+  "juzgado_id": 52,
+  "materia": "P",
+  "municipio": "REYNOSA",
+  "juzgado": "Juzgado Segundo Penal",
+  "hasta": "2018-10-26"
+ },
+ {
+  "codigo": "079C",
+  "juzgado_id": 79,
+  "materia": "C",
+  "municipio": "RÍO BRAVO",
+  "juzgado": "Juzgado Civil-Familiar (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "079F",
+  "juzgado_id": 79,
+  "materia": "F",
+  "municipio": "RÍO BRAVO",
+  "juzgado": "Juzgado Civil-Familiar (Materia Familiar)",
+  "hasta": null
+ },
+ {
+  "codigo": "080P",
+  "juzgado_id": 80,
+  "materia": "P",
+  "municipio": "RÍO BRAVO",
+  "juzgado": "Juzgado Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "190P",
+  "juzgado_id": 190,
+  "materia": "P",
+  "municipio": "RÍO BRAVO",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "081C",
+  "juzgado_id": 81,
+  "materia": "C",
+  "municipio": "RÍO BRAVO",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "081P",
+  "juzgado_id": 81,
+  "materia": "P",
+  "municipio": "RÍO BRAVO",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "075C",
+  "juzgado_id": 75,
+  "materia": "C",
+  "municipio": "SAN FERNANDO",
+  "juzgado": "Juzgado Civil y Familiar (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "075F",
+  "juzgado_id": 75,
+  "materia": "F",
+  "municipio": "SAN FERNANDO",
+  "juzgado": "Juzgado Civil y Familiar (Materia Familiar)",
+  "hasta": null
+ },
+ {
+  "codigo": "191P",
+  "juzgado_id": 191,
+  "materia": "P",
+  "municipio": "SAN FERNANDO",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "076C",
+  "juzgado_id": 76,
+  "materia": "C",
+  "municipio": "SAN FERNANDO",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "076P",
+  "juzgado_id": 76,
+  "materia": "P",
+  "municipio": "SAN FERNANDO",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "075P",
+  "juzgado_id": 75,
+  "materia": "P",
+  "municipio": "SAN FERNANDO",
+  "juzgado": "Juzgado Mixto (Materia Penal)",
+  "hasta": "2025-11-30"
+ },
+ {
+  "codigo": "077C",
+  "juzgado_id": 77,
+  "materia": "C",
+  "municipio": "SOTO LA MARINA",
+  "juzgado": "Juzgado Civil y Familiar (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "077F",
+  "juzgado_id": 77,
+  "materia": "F",
+  "municipio": "SOTO LA MARINA",
+  "juzgado": "Juzgado Civil y Familiar (Materia Familiar)",
+  "hasta": null
+ },
+ {
+  "codigo": "177P",
+  "juzgado_id": 177,
+  "materia": "P",
+  "municipio": "SOTO LA MARINA",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "078C",
+  "juzgado_id": 78,
+  "materia": "C",
+  "municipio": "SOTO LA MARINA",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "078P",
+  "juzgado_id": 78,
+  "materia": "P",
+  "municipio": "SOTO LA MARINA",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "077P",
+  "juzgado_id": 77,
+  "materia": "P",
+  "municipio": "SOTO LA MARINA",
+  "juzgado": "Juzgado Mixto (Materia Penal)",
+  "hasta": "2025-11-30"
+ },
+ {
+  "codigo": "071C",
+  "juzgado_id": 71,
+  "materia": "C",
+  "municipio": "TULA",
+  "juzgado": "Juzgado Civil y Familiar (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "071F",
+  "juzgado_id": 71,
+  "materia": "F",
+  "municipio": "TULA",
+  "juzgado": "Juzgado Civil y Familiar (Materia Familiar)",
+  "hasta": null
+ },
+ {
+  "codigo": "178P",
+  "juzgado_id": 178,
+  "materia": "P",
+  "municipio": "TULA",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "072C",
+  "juzgado_id": 72,
+  "materia": "C",
+  "municipio": "TULA",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "072P",
+  "juzgado_id": 72,
+  "materia": "P",
+  "municipio": "TULA",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "071P",
+  "juzgado_id": 71,
+  "materia": "P",
+  "municipio": "TULA",
+  "juzgado": "Juzgado Mixto (Materia Penal)",
+  "hasta": "2025-11-30"
+ },
+ {
+  "codigo": "082C",
+  "juzgado_id": 82,
+  "materia": "C",
+  "municipio": "VALLE HERMOSO",
+  "juzgado": "Juzgado Mixto (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "082F",
+  "juzgado_id": 82,
+  "materia": "F",
+  "municipio": "VALLE HERMOSO",
+  "juzgado": "Juzgado Mixto (Materia Familiar)",
+  "hasta": null
+ },
+ {
+  "codigo": "082P",
+  "juzgado_id": 82,
+  "materia": "P",
+  "municipio": "VALLE HERMOSO",
+  "juzgado": "Juzgado Mixto (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "179P",
+  "juzgado_id": 179,
+  "materia": "P",
+  "municipio": "VALLE HERMOSO",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "083C",
+  "juzgado_id": 83,
+  "materia": "C",
+  "municipio": "VALLE HERMOSO",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "083P",
+  "juzgado_id": 83,
+  "materia": "P",
+  "municipio": "VALLE HERMOSO",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "151C",
+  "juzgado_id": 151,
+  "materia": "C",
+  "municipio": "VICTORIA",
+  "juzgado": "Primera Sala Colegiada Civil-Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "152C",
+  "juzgado_id": 152,
+  "materia": "C",
+  "municipio": "VICTORIA",
+  "juzgado": "Segunda Sala Colegiada Civil-Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "031C",
+  "juzgado_id": 31,
+  "materia": "C",
+  "municipio": "VICTORIA",
+  "juzgado": "Primera Sala Unitaria Civil-Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "033C",
+  "juzgado_id": 33,
+  "materia": "C",
+  "municipio": "VICTORIA",
+  "juzgado": "Tercera Sala Unitaria Civil-Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "035C",
+  "juzgado_id": 35,
+  "materia": "C",
+  "municipio": "VICTORIA",
+  "juzgado": "Quinta Sala Unitaria Civil-Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "029C",
+  "juzgado_id": 29,
+  "materia": "C",
+  "municipio": "VICTORIA",
+  "juzgado": "Séptima Sala Unitaria Civil-Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "030C",
+  "juzgado_id": 30,
+  "materia": "C",
+  "municipio": "VICTORIA",
+  "juzgado": "Octava Sala Unitaria Civil-Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "096C",
+  "juzgado_id": 96,
+  "materia": "C",
+  "municipio": "VICTORIA",
+  "juzgado": "Novena Sala Unitaria Civil-Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "150P",
+  "juzgado_id": 150,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Sala Colegiada Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "032P",
+  "juzgado_id": 32,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Segunda Sala Unitaria Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "034P",
+  "juzgado_id": 34,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Cuarta Sala Unitaria Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "036P",
+  "juzgado_id": 36,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Sexta Sala Unitaria Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "073P",
+  "juzgado_id": 73,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Sala Auxiliar",
+  "hasta": null
+ },
+ {
+  "codigo": "009P",
+  "juzgado_id": 9,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Justicia para Adolescentes",
+  "hasta": null
+ },
+ {
+  "codigo": "100P",
+  "juzgado_id": 100,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Sala Regional",
+  "hasta": null
+ },
+ {
+  "codigo": "207P",
+  "juzgado_id": 207,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Sala Colegiada de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "208P",
+  "juzgado_id": 208,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Segunda Sala Unitaria de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "211P",
+  "juzgado_id": 211,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Cuarta Sala Unitaria de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "212P",
+  "juzgado_id": 212,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Sexta Sala Unitaria de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "213P",
+  "juzgado_id": 213,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Sala Auxiliar de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "226P",
+  "juzgado_id": 226,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Justicia para Adolescentes de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "205P",
+  "juzgado_id": 205,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Sala Regional de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "001C",
+  "juzgado_id": 1,
+  "materia": "C",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Primero Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "004C",
+  "juzgado_id": 4,
+  "materia": "C",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Segundo Civil",
+  "hasta": null
+ },
+ {
+  "codigo": "002F",
+  "juzgado_id": 2,
+  "materia": "F",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Primero Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "003F",
+  "juzgado_id": 3,
+  "materia": "F",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Segundo Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "173F",
+  "juzgado_id": 173,
+  "materia": "F",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Tercero Familiar",
+  "hasta": null
+ },
+ {
+  "codigo": "230F",
+  "juzgado_id": 230,
+  "materia": "F",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Electrónico",
+  "hasta": null
+ },
+ {
+  "codigo": "240P",
+  "juzgado_id": 240,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Estatal Penal Tradicional A",
+  "hasta": null
+ },
+ {
+  "codigo": "251P",
+  "juzgado_id": 251,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Estatal Penal Tradicional B",
+  "hasta": null
+ },
+ {
+  "codigo": "168P",
+  "juzgado_id": 168,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado de Ejecución Penal Tradicional",
+  "hasta": null
+ },
+ {
+  "codigo": "239P",
+  "juzgado_id": 239,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Estatal del Sistema Integral de Justicia para Adolescentes (Tradicional)",
+  "hasta": null
+ },
+ {
+  "codigo": "171P",
+  "juzgado_id": 171,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado de Ejecución de Medidas para Adolescentes",
+  "hasta": null
+ },
+ {
+  "codigo": "175P",
+  "juzgado_id": 175,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "238P",
+  "juzgado_id": 238,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Estatal del Sistema Integral de Justicia para Adolescentes (Oralidad)",
+  "hasta": null
+ },
+ {
+  "codigo": "199P",
+  "juzgado_id": 199,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado de Ejecución de Sanciones de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "215P",
+  "juzgado_id": 215,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado de Ejecución de Medidas para Adolescentes de Oralidad Penal",
+  "hasta": null
+ },
+ {
+  "codigo": "220L",
+  "juzgado_id": 220,
+  "materia": "L",
+  "municipio": "VICTORIA",
+  "juzgado": "Tribunal Laboral",
+  "hasta": null
+ },
+ {
+  "codigo": "007C",
+  "juzgado_id": 7,
+  "materia": "C",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "007P",
+  "juzgado_id": 7,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "005P",
+  "juzgado_id": 5,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Penal",
+  "hasta": "2025-12-02"
+ },
+ {
+  "codigo": "047P",
+  "juzgado_id": 47,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Especializado en Justicia para Adolescentes",
+  "hasta": "2025-11-23"
+ },
+ {
+  "codigo": "193P",
+  "juzgado_id": 193,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Sistema Integral de Justicia para Adolescentes",
+  "hasta": "2025-11-23"
+ },
+ {
+  "codigo": "006P",
+  "juzgado_id": 6,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Segundo Penal",
+  "hasta": "2024-10-31"
+ },
+ {
+  "codigo": "008C",
+  "juzgado_id": 8,
+  "materia": "C",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Segundo Menor (Materia Civil)",
+  "hasta": "2025-10-31"
+ },
+ {
+  "codigo": "008P",
+  "juzgado_id": 8,
+  "materia": "P",
+  "municipio": "VICTORIA",
+  "juzgado": "Juzgado Segundo Menor (Materia Penal)",
+  "hasta": "2025-10-31"
+ },
+ {
+  "codigo": "069C",
+  "juzgado_id": 69,
+  "materia": "C",
+  "municipio": "XICOTÉNCATL",
+  "juzgado": "Juzgado Mixto (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "069F",
+  "juzgado_id": 69,
+  "materia": "F",
+  "municipio": "XICOTÉNCATL",
+  "juzgado": "Juzgado Mixto (Materia Familiar)",
+  "hasta": null
+ },
+ {
+  "codigo": "069P",
+  "juzgado_id": 69,
+  "materia": "P",
+  "municipio": "XICOTÉNCATL",
+  "juzgado": "Juzgado Mixto (Materia Penal)",
+  "hasta": null
+ },
+ {
+  "codigo": "187P",
+  "juzgado_id": 187,
+  "materia": "P",
+  "municipio": "XICOTÉNCATL",
+  "juzgado": "Unidad de Seguimiento de Causas",
+  "hasta": null
+ },
+ {
+  "codigo": "070C",
+  "juzgado_id": 70,
+  "materia": "C",
+  "municipio": "XICOTÉNCATL",
+  "juzgado": "Juzgado Menor (Materia Civil)",
+  "hasta": null
+ },
+ {
+  "codigo": "070P",
+  "juzgado_id": 70,
+  "materia": "P",
+  "municipio": "XICOTÉNCATL",
+  "juzgado": "Juzgado Menor (Materia Penal)",
+  "hasta": null
+ }
+]

@@ -51,7 +51,7 @@ async function cargarJuzgados() {
   const grupos = {};
   for (const j of JUZGADOS) (grupos[j.materia] ||= []).push(j);
   $('#juzgados').innerHTML = Object.entries(grupos).map(([m, js]) => `
-    <details class="grupo" data-estado="${esc(js[0].estado || 'SLP')}" ${['Juzgados Civiles', 'Jalisco · Guadalajara · Civiles', 'Zacatecas · Capital · Civiles'].includes(m) ? 'open' : ''}>
+    <details class="grupo" data-estado="${esc(js[0].estado || 'SLP')}" ${['Juzgados Civiles', 'Jalisco · Guadalajara · Civiles', 'Zacatecas · Capital · Civiles', 'Tamaulipas · Civiles'].includes(m) ? 'open' : ''}>
       <summary>${esc(m)} <span class="ayuda">(${js.length})</span><a href="#" class="todos" data-m="${esc(m)}">todos</a></summary>
       ${js.map((j) => `<label class="juz" data-txt="${esc((j.juzgado + ' ' + j.codigo + ' ' + m).toLowerCase())}"><input type="checkbox" value="${esc(j.codigo)}"> ${esc(j.juzgado)} <code>${esc(j.codigo)}</code></label>`).join('')}
     </details>`).join('');
@@ -75,7 +75,7 @@ async function cargarJuzgados() {
   });
   calcular();
 }
-// ---------- estado (San Luis Potosí, Jalisco o Zacatecas) ----------
+// ---------- estado (San Luis Potosí, Jalisco, Zacatecas o Tamaulipas) ----------
 const ESTADOS = {
   SLP: { titulo: 'San Luis Potosí · Listas de acuerdos', inicial: '1C',
     fuente: 'Fuente oficial: <a href="https://www.stjslp.gob.mx/Acuerdos/Index" target="_blank" rel="noopener">Poder Judicial del Estado de SLP</a>. Se publican a las 8:00 de cada día hábil.' },
@@ -83,6 +83,8 @@ const ESTADOS = {
     fuente: 'Fuente oficial: <a href="https://cjj.gob.mx/bulletin" target="_blank" rel="noopener">Consejo de la Judicatura del Estado de Jalisco (Ciudad Judicial)</a>: Guadalajara, resto del estado y penal oral. Los juzgados laborales no se incluyen (el sitio pide usuario y contraseña).' },
   Zacatecas: { titulo: 'Zacatecas · Listas de acuerdos', inicial: 'ZAC-1CZ',
     fuente: 'Fuente oficial: <a href="https://www.tsjzac.gob.mx/consulta_acuerdos.html" target="_blank" rel="noopener">Poder Judicial del Estado de Zacatecas</a>: 64 juzgados de todo el estado. Solo publica el nombre de quien presentó el escrito (promovente), no actor y demandado: la búsqueda por número de expediente es la más completa.' },
+  Tamaulipas: { titulo: 'Tamaulipas · Listas de acuerdos', inicial: 'TAM-049C',
+    fuente: 'Fuente oficial: <a href="https://www.tribunalelectronico.gob.mx/TE/acceso-libre/listas-acuerdos/seleccione-municipio" target="_blank" rel="noopener">Poder Judicial del Estado de Tamaulipas (Tribunal Electrónico)</a>: 203 juzgados y salas de todo el estado. Las listas penales no publican nombres, solo el número.' },
 };
 let ESTADO = 'SLP';
 function ponerEstado(e, inicio = false) {

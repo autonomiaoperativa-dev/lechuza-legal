@@ -36,6 +36,7 @@
         <button type="button" class="chip chip-activo" data-estado="SLP" role="radio" aria-checked="true">San Luis Potosí</button>
         <button type="button" class="chip" data-estado="Jalisco" role="radio" aria-checked="false">Jalisco</button>
         <button type="button" class="chip" data-estado="Zacatecas" role="radio" aria-checked="false">Zacatecas</button>
+        <button type="button" class="chip" data-estado="Tamaulipas" role="radio" aria-checked="false">Tamaulipas</button>
       </div>
       <p class="nota" id="fuenteEstado">Fuente oficial: <a href="https://www.stjslp.gob.mx/Acuerdos/Index" target="_blank" rel="noopener">Poder Judicial del Estado de SLP</a>. Se publican a las 8:00 de cada día hábil.</p>
       <p id="archivo" class="nota archivo" hidden></p>
@@ -134,7 +135,7 @@
           <label><input type="radio" name="antRango" value="estatal" checked> Estatal</label>
           <label class="deshabilitado" title="Próximamente"><input type="radio" name="antRango" value="nacional" disabled> Nacional <span class="ayuda">(próximamente)</span></label>
         </div>
-        <label class="campo">Estado * <select id="antEstado"><option value="SLP">San Luis Potosí</option><option value="Jalisco">Jalisco</option><option value="Zacatecas">Zacatecas</option><option value="todos">Todos (San Luis Potosí, Jalisco y Zacatecas)</option></select></label>
+        <label class="campo">Estado * <select id="antEstado"><option value="SLP">San Luis Potosí</option><option value="Jalisco">Jalisco</option><option value="Zacatecas">Zacatecas</option><option value="Tamaulipas">Tamaulipas</option><option value="todos">Todos (San Luis Potosí, Jalisco, Zacatecas y Tamaulipas)</option></select></label>
         <label class="campo">CURP <span class="ayuda">opcional, solo como referencia en el reporte</span><input type="text" id="antCurp" maxlength="18"></label>
         <label class="campo">RFC <span class="ayuda">opcional, solo como referencia en el reporte</span><input type="text" id="antRfc" maxlength="13"></label>
       </div>

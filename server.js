@@ -15,12 +15,13 @@ import * as sat from './sat.js';
 import * as usuarios from './usuarios.js';
 import * as jalisco from './jalisco.js';
 import * as zacatecas from './zacatecas.js';
+import * as tamaulipas from './tamaulipas.js';
 // Estados con servicio JSON por juzgado y fecha (además de San Luis Potosí, que publica PDF)
-const ESTADOS_EXTRA = [jalisco, zacatecas];
+const ESTADOS_EXTRA = [jalisco, zacatecas, tamaulipas];
 const fuenteDe = (codigo) => ESTADOS_EXTRA.find((F) => F.es(codigo));
 // Estados que se pueden elegir en Antecedentes y en el PDF. "ambos" (SLP + Jalisco) viene de reportes
 // guardados antes de agregar Zacatecas.
-const ESTADOS_ANT = { SLP: ['SLP'], Jalisco: ['Jalisco'], Zacatecas: ['Zacatecas'], ambos: ['SLP', 'Jalisco'], todos: ['SLP', 'Jalisco', 'Zacatecas'] };
+const ESTADOS_ANT = { SLP: ['SLP'], Jalisco: ['Jalisco'], Zacatecas: ['Zacatecas'], Tamaulipas: ['Tamaulipas'], ambos: ['SLP', 'Jalisco'], todos: ['SLP', 'Jalisco', 'Zacatecas', 'Tamaulipas'] };
 
 // Archivo local (data/lechuza.db). Si no existe, todo funciona como antes (descargando).
 let DB = null;
@@ -87,7 +88,7 @@ async function buscar(req, res) {
 
 async function buscarSeguro(req, res) {
   const q = await leerCuerpo(req);
-  const juzgados = (q.juzgados || []).filter((c) => /^(JAL[FP]?-|ZAC-)?[A-Z0-9]{1,6}$/.test(c));
+  const juzgados = (q.juzgados || []).filter((c) => /^(JAL[FP]?-|ZAC-|TAM-)?[A-Z0-9]{1,6}$/.test(c));
   const desde = q.desde, hasta = q.hasta || q.desde;
   if (!juzgados.length || !/^\d{4}-\d{2}-\d{2}$/.test(desde || '') || !/^\d{4}-\d{2}-\d{2}$/.test(hasta)) {
     return json(res, 400, { error: 'Elige al menos un juzgado y un rango de fechas válido.' });
@@ -454,7 +455,7 @@ const server = http.createServer(async (req, res) => {
     if (ctx.usuario && ctx.usuario.debe_cambiar && u.pathname.startsWith('/api/') && !['/api/estado', '/api/juzgados'].includes(u.pathname)) {
       return json(res, 403, { error: 'Cambia tu contraseña temporal en la pestaña Cuenta para continuar.', debe_cambiar: true });
     }
-    if (u.pathname === '/api/juzgados') return json(res, 200, [...await slp.catalogo(), ...await jalisco.catalogo(), ...await zacatecas.catalogo()]);
+    if (u.pathname === '/api/juzgados') return json(res, 200, [...await slp.catalogo(), ...await jalisco.catalogo(), ...await zacatecas.catalogo(), ...await tamaulipas.catalogo()]);
     if (u.pathname === '/api/fuentes') return json(res, 200, await fuentes());
     if (u.pathname === '/api/estado') return json(res, 200, { hoy: slp.hoyMexico(), version: '1.0', max_listas: MAX_LISTAS, descargas_a_la_vez: slp.MAX_DESCARGAS, archivo: await estadoArchivo() });
     if (u.pathname === '/api/buscar' && req.method === 'POST') { if (ctx.db) usuarios.registrarUso(ctx.db, ctx.usuario?.id, 'busqueda'); return await buscar(req, res); }

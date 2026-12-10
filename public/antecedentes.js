@@ -1,6 +1,6 @@
 // Lechuza Legal: búsqueda de antecedentes legales de una persona física o moral.
 // Busca el nombre en el archivo local (todas las listas de acuerdos del estado elegido: San Luis Potosí,
-// Jalisco, Zacatecas o todos, en el periodo elegido) y arma un reporte con rol (actor/demandado), materias, juzgados,
+// Jalisco, Zacatecas, Tamaulipas o todos, en el periodo elegido) y arma un reporte con rol (actor/demandado), materias, juzgados,
 // expedientes y fuentes. Usa globales de app.js.
 (function () {
   // Estado de la búsqueda. Las búsquedas viejas del historial no lo traen: eran de San Luis Potosí.
@@ -8,8 +8,9 @@
     SLP: { nombre: 'San Luis Potosí', origen: 'del Poder Judicial del Estado de San Luis Potosí', edictos: 'Periódico Oficial del Estado de San Luis Potosí' },
     Jalisco: { nombre: 'Jalisco', origen: 'del Poder Judicial del Estado de Jalisco', edictos: 'Periódico Oficial "El Estado de Jalisco"' },
     Zacatecas: { nombre: 'Zacatecas', origen: 'del Poder Judicial del Estado de Zacatecas', edictos: 'Periódico Oficial del Gobierno del Estado de Zacatecas' },
+    Tamaulipas: { nombre: 'Tamaulipas', origen: 'del Poder Judicial del Estado de Tamaulipas', edictos: 'Periódico Oficial del Estado de Tamaulipas' },
     ambos: { nombre: 'San Luis Potosí y Jalisco', origen: 'de los Poderes Judiciales de San Luis Potosí y Jalisco', edictos: 'Periódicos Oficiales de San Luis Potosí y Jalisco' },
-    todos: { nombre: 'San Luis Potosí, Jalisco y Zacatecas', origen: 'de los Poderes Judiciales de San Luis Potosí, Jalisco y Zacatecas', edictos: 'Periódicos Oficiales de San Luis Potosí, Jalisco y Zacatecas' },
+    todos: { nombre: 'San Luis Potosí, Jalisco, Zacatecas y Tamaulipas', origen: 'de los Poderes Judiciales de San Luis Potosí, Jalisco, Zacatecas y Tamaulipas', edictos: 'Periódicos Oficiales de San Luis Potosí, Jalisco, Zacatecas y Tamaulipas' },
   };
   const estadoDe = (c) => (c && ESTADOS[c.estado] ? c.estado : 'SLP');
   const E = (c) => ESTADOS[estadoDe(c)];
@@ -50,6 +51,10 @@
     const m = j.materia || '', n = j.juzgado || '';
     if (/^JALP-/.test(codigo)) return 'Penal';
     if (/^JALF-/.test(codigo)) return 'Civil / mixto (resto de Jalisco)';
+    if (/^TAM-/.test(codigo)) {
+      if (/Salas/.test(m)) return 'Segunda instancia';
+      return { F: 'Familiar', P: 'Penal', L: 'Laboral' }[codigo.slice(-1)] || 'Civil';
+    }
     if (/^ZAC-/.test(codigo)) {
       if (/Mixto/i.test(n)) return 'Civil / mixto (resto de Zacatecas)';
       if (/Familiar/i.test(n)) return 'Familiar';

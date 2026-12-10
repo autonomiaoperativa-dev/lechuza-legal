@@ -14,10 +14,10 @@ const fmtF = (f) => (f ? f.split('-').reverse().join('/') : '');
 //   tabla: { columnas: [...], filas: [[...]] } }] se dibujan antes de los expedientes.
 export function generarResumenPdf(res, { grupos = [], incluirTexto = false, criterios = '', titulo, bloques = [], nombreArchivo, estado }) {
   // De qué poder judicial vienen las listas: lo dice el reporte (estado) o se deduce de los códigos
-  // (JAL… = Jalisco, ZAC-… = Zacatecas, sin prefijo = San Luis Potosí)
-  const NOMBRES = { SLP: 'San Luis Potosí', Jalisco: 'Jalisco', Zacatecas: 'Zacatecas' };
-  const DE_ESTADO = { SLP: ['SLP'], Jalisco: ['Jalisco'], Zacatecas: ['Zacatecas'], ambos: ['SLP', 'Jalisco'], todos: ['SLP', 'Jalisco', 'Zacatecas'] };
-  const deCodigo = (c) => (String(c || '').startsWith('JAL') ? 'Jalisco' : String(c || '').startsWith('ZAC-') ? 'Zacatecas' : 'SLP');
+  // (JAL… = Jalisco, ZAC-… = Zacatecas, TAM-… = Tamaulipas, sin prefijo = San Luis Potosí)
+  const NOMBRES = { SLP: 'San Luis Potosí', Jalisco: 'Jalisco', Zacatecas: 'Zacatecas', Tamaulipas: 'Tamaulipas' };
+  const DE_ESTADO = { SLP: ['SLP'], Jalisco: ['Jalisco'], Zacatecas: ['Zacatecas'], Tamaulipas: ['Tamaulipas'], ambos: ['SLP', 'Jalisco'], todos: ['SLP', 'Jalisco', 'Zacatecas', 'Tamaulipas'] };
+  const deCodigo = (c) => (String(c || '').startsWith('JAL') ? 'Jalisco' : String(c || '').startsWith('ZAC-') ? 'Zacatecas' : String(c || '').startsWith('TAM-') ? 'Tamaulipas' : 'SLP');
   const usados = DE_ESTADO[estado] || (grupos.length ? grupos.map((g) => deCodigo(g.codigo)) : ['SLP']);
   const nombres = Object.keys(NOMBRES).filter((k) => usados.includes(k)).map((k) => NOMBRES[k]);
   const origen = nombres.length > 1 ? `de los Poderes Judiciales de ${nombres.slice(0, -1).join(', ')} y ${nombres[nombres.length - 1]}`
