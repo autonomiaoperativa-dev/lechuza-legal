@@ -36,8 +36,10 @@ fs.mkdirSync(DATOS, { recursive: true });
 try {
   const pid = Number(fs.readFileSync(LOCK, 'utf8'));
   try { process.kill(pid, 0); console.error(`Ya hay un descargador de ${F.ESTADO} funcionando (proceso ${pid}).`); process.exit(1); } catch {}
+  fs.unlinkSync(LOCK); // candado viejo de un proceso que ya no existe
 } catch {}
-fs.writeFileSync(LOCK, String(process.pid));
+// creación exclusiva: si dos arrancan en el mismo instante, solo uno gana
+try { fs.writeFileSync(LOCK, String(process.pid), { flag: 'wx' }); } catch { console.error(`Ya hay un descargador de ${F.ESTADO} funcionando.`); process.exit(1); }
 const quitarLock = () => { try { if (fs.readFileSync(LOCK, 'utf8') === String(process.pid)) fs.unlinkSync(LOCK); } catch {} };
 
 const log = (m) => {
