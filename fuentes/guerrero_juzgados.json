@@ -1,0 +1,1075 @@
+[
+ {
+  "codigo": "1_1_2",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 1,
+  "distrito_nombre": "ABASOLO",
+  "juzgado_id": 2,
+  "juzgado": "JUZGADO UNICO PENAL DE ABASOLO",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_2_2",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 2,
+  "distrito_nombre": "ALARCÓN",
+  "juzgado_id": 2,
+  "juzgado": "JUZGADO UNICO PENAL DE ALARCON",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_2_3",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 2,
+  "distrito_nombre": "ALARCÓN",
+  "juzgado_id": 3,
+  "juzgado": "JUZGADO SEGUNDO PENAL DE ALARCON",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_6_2",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 6,
+  "distrito_nombre": "ÁLVAREZ",
+  "juzgado_id": 2,
+  "juzgado": "JUZGADO UNICO PENAL DE ALVAREZ",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_7_3",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 7,
+  "distrito_nombre": "AZUETA",
+  "juzgado_id": 3,
+  "juzgado": "JUZGADO PENAL DE AZUETA",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_7_4",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 7,
+  "distrito_nombre": "AZUETA",
+  "juzgado_id": 4,
+  "juzgado": "JUZGADO SEGUNDO PENAL DE AZUETA",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_8_4",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 8,
+  "distrito_nombre": "LOS BRAVO",
+  "juzgado_id": 4,
+  "juzgado": "JUZGADO PRIMERO PENAL DE LOS BRAVO",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_8_5",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 8,
+  "distrito_nombre": "LOS BRAVO",
+  "juzgado_id": 5,
+  "juzgado": "JUZGADO SEGUNDO PENAL DE LOS BRAVO",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_8_6",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 8,
+  "distrito_nombre": "LOS BRAVO",
+  "juzgado_id": 6,
+  "juzgado": "JUZGADO TERCERO PENAL DE LOS BRAVO",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_8_7",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 8,
+  "distrito_nombre": "LOS BRAVO",
+  "juzgado_id": 7,
+  "juzgado": "JUZGADO CUARTO PENAL DE LOS BRAVO",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_9_2",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 9,
+  "distrito_nombre": "CUAUHTÉMOC",
+  "juzgado_id": 2,
+  "juzgado": "JUZGADO UNICO PENAL DE CUAUHTEMOC",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_10_2",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 10,
+  "distrito_nombre": "GALEANA",
+  "juzgado_id": 2,
+  "juzgado": "JUZGADO UNICO PENAL DE GALEANA",
+  "secretarias": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_12_4",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 12,
+  "distrito_nombre": "HIDALGO",
+  "juzgado_id": 4,
+  "juzgado": "JUZGADO PRIMERO PENAL DE HIDALGO",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_12_5",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 12,
+  "distrito_nombre": "HIDALGO",
+  "juzgado_id": 5,
+  "juzgado": "JUZGADO SEGUNDO PENAL DE HIDALGO",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_13_2",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 13,
+  "distrito_nombre": "MINA",
+  "juzgado_id": 2,
+  "juzgado": "JUZGADO UNICO PENAL DE MINA",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_16_2",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 16,
+  "distrito_nombre": "MORELOS",
+  "juzgado_id": 2,
+  "juzgado": "JUZGADO PRIMERO PENAL DE MORELOS",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_16_3",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 16,
+  "distrito_nombre": "MORELOS",
+  "juzgado_id": 3,
+  "juzgado": "JUZGADO SEGUNDO PENAL DE MORELOS",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_17_10",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 10,
+  "juzgado": "JUZGADO PRIMERO PENAL DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_17_11",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 11,
+  "juzgado": "JUZGADO SEGUNDO PENAL DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_17_12",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 12,
+  "juzgado": "JUZGADO TERCERO PENAL DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_17_13",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 13,
+  "juzgado": "JUZGADO CUARTO PENAL DE TABARES",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_17_14",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 14,
+  "juzgado": "JUZGADO QUINTO PENAL DE TABARES",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_17_15",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 15,
+  "juzgado": "JUZGADO SEXTO PENAL DE TABARES",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_17_16",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 16,
+  "juzgado": "JUZGADO SEPTIMO PENAL DE TABARES",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_17_17",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 17,
+  "juzgado": "JUZGADO OCTAVO PENAL DE TABARES",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_17_18",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 18,
+  "juzgado": "JUZGADO NOVENO PENAL DE TABARES",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "1_17_19",
+  "ramo": 1,
+  "ramo_nombre": "PENAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 19,
+  "juzgado": "JUZGADO DECIMO PENAL DE TABARES",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "2_8_2",
+  "ramo": 2,
+  "ramo_nombre": "CIVIL",
+  "distrito": 8,
+  "distrito_nombre": "LOS BRAVO",
+  "juzgado_id": 2,
+  "juzgado": "JUZGADO PRIMERO CIVIL DE LOS BRAVO",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "2_8_3",
+  "ramo": 2,
+  "ramo_nombre": "CIVIL",
+  "distrito": 8,
+  "distrito_nombre": "LOS BRAVO",
+  "juzgado_id": 3,
+  "juzgado": "JUZGADO SEGUNDO CIVIL DE LOS BRAVO",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "2_12_2",
+  "ramo": 2,
+  "ramo_nombre": "CIVIL",
+  "distrito": 12,
+  "distrito_nombre": "HIDALGO",
+  "juzgado_id": 2,
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA EN MATERIA CIVIL DEL DISTRITO JUDICIAL DE HIDALGO",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "2_12_3",
+  "ramo": 2,
+  "ramo_nombre": "CIVIL",
+  "distrito": 12,
+  "distrito_nombre": "HIDALGO",
+  "juzgado_id": 3,
+  "juzgado": "-JUZGADO SEGUNDO CIVIL DE HIDALGO / F.S.",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "2_17_1",
+  "ramo": 2,
+  "ramo_nombre": "CIVIL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO PRIMERO CIVIL DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "2_17_2",
+  "ramo": 2,
+  "ramo_nombre": "CIVIL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 2,
+  "juzgado": "JUZGADO SEGUNDO CIVIL DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "2_17_3",
+  "ramo": 2,
+  "ramo_nombre": "CIVIL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 3,
+  "juzgado": "JUZGADO TERCERO CIVIL DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "2_17_4",
+  "ramo": 2,
+  "ramo_nombre": "CIVIL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 4,
+  "juzgado": "JUZGADO CUARTO CIVIL DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "2_17_5",
+  "ramo": 2,
+  "ramo_nombre": "CIVIL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 5,
+  "juzgado": "JUZGADO QUINTO CIVIL DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "2_17_6",
+  "ramo": 2,
+  "ramo_nombre": "CIVIL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 6,
+  "juzgado": "JUZGADO SEXTO CIVIL DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "3_8_1",
+  "ramo": 3,
+  "ramo_nombre": "FAMILIAR",
+  "distrito": 8,
+  "distrito_nombre": "LOS BRAVO",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO PRIMERO FAMILIAR DE LOS BRAVO",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "3_8_8",
+  "ramo": 3,
+  "ramo_nombre": "FAMILIAR",
+  "distrito": 8,
+  "distrito_nombre": "LOS BRAVO",
+  "juzgado_id": 8,
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR DE LOS BRAVO",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "3_8_9",
+  "ramo": 3,
+  "ramo_nombre": "FAMILIAR",
+  "distrito": 8,
+  "distrito_nombre": "LOS BRAVO",
+  "juzgado_id": 9,
+  "juzgado": "JUZGADO TERCERO FAMILIAR DE LOS BRAVO",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "3_8_11",
+  "ramo": 3,
+  "ramo_nombre": "FAMILIAR",
+  "distrito": 8,
+  "distrito_nombre": "LOS BRAVO",
+  "juzgado_id": 11,
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA EN MATERIA FAMILIAR ESPECIALIZADO EN VIOLENCIA CONTRA LAS MUJERES DEL DISTRITO JUDICIAL DE LOS BRAVO",
+  "secretarias": [
+   "1"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "3_12_1",
+  "ramo": 3,
+  "ramo_nombre": "FAMILIAR",
+  "distrito": 12,
+  "distrito_nombre": "HIDALGO",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO PRIMERO FAMILIAR DE HIDALGO",
+  "secretarias": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "3_12_6",
+  "ramo": 3,
+  "ramo_nombre": "FAMILIAR",
+  "distrito": 12,
+  "distrito_nombre": "HIDALGO",
+  "juzgado_id": 6,
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR DE HIDALGO",
+  "secretarias": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "3_17_7",
+  "ramo": 3,
+  "ramo_nombre": "FAMILIAR",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 7,
+  "juzgado": "JUZGADO PRIMERO FAMILIAR DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "3_17_8",
+  "ramo": 3,
+  "ramo_nombre": "FAMILIAR",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 8,
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "3_17_9",
+  "ramo": 3,
+  "ramo_nombre": "FAMILIAR",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 9,
+  "juzgado": "JUZGADO TERCERO FAMILIAR DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "3_17_20",
+  "ramo": 3,
+  "ramo_nombre": "FAMILIAR",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 20,
+  "juzgado": "JUZGADO CUARTO FAMILIAR DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "3_17_21",
+  "ramo": 3,
+  "ramo_nombre": "FAMILIAR",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 21,
+  "juzgado": "JUZGADO QUINTO FAMILIAR DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "3_17_22",
+  "ramo": 3,
+  "ramo_nombre": "FAMILIAR",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 22,
+  "juzgado": "JUZGADO SEXTO FAMILIAR DE TABARES",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "8_7_5",
+  "ramo": 8,
+  "ramo_nombre": "LABORAL",
+  "distrito": 7,
+  "distrito_nombre": "AZUETA",
+  "juzgado_id": 5,
+  "juzgado": "TRIBUNAL LABORAL DE ZIHUATANEJO",
+  "secretarias": [
+   "1"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "8_8_10",
+  "ramo": 8,
+  "ramo_nombre": "LABORAL",
+  "distrito": 8,
+  "distrito_nombre": "LOS BRAVO",
+  "juzgado_id": 10,
+  "juzgado": "TRIBUNAL LABORAL DE CHILPANCINGO",
+  "secretarias": [
+   "1"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "8_12_7",
+  "ramo": 8,
+  "ramo_nombre": "LABORAL",
+  "distrito": 12,
+  "distrito_nombre": "HIDALGO",
+  "juzgado_id": 7,
+  "juzgado": "TRIBUNAL LABORAL DE IGUALA",
+  "secretarias": [
+   "1"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "8_17_23",
+  "ramo": 8,
+  "ramo_nombre": "LABORAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 23,
+  "juzgado": "PRIMER TRIBUNAL LABORAL DE ACAPULCO",
+  "secretarias": [
+   "1"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "8_17_24",
+  "ramo": 8,
+  "ramo_nombre": "LABORAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 24,
+  "juzgado": "SEGUNDO TRIBUNAL LABORAL DE ACAPULCO",
+  "secretarias": [
+   "2"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "8_17_25",
+  "ramo": 8,
+  "ramo_nombre": "LABORAL",
+  "distrito": 17,
+  "distrito_nombre": "TABARES",
+  "juzgado_id": 25,
+  "juzgado": "TERCER TRIBUNAL LABORAL DE ACAPULCO",
+  "secretarias": [
+   "1"
+  ],
+  "materias": []
+ },
+ {
+  "codigo": "123_1_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 1,
+  "distrito_nombre": "ABASOLO",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO UNICO CIVIL FAMILIAR DE ABASOLO",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": [
+   "2",
+   "3"
+  ]
+ },
+ {
+  "codigo": "123_2_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 2,
+  "distrito_nombre": "ALARCÓN",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO UNICO MIXTO DE PRIMERA INSTANCIA DE ALARCON",
+  "secretarias": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "materias": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "codigo": "123_3_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 3,
+  "distrito_nombre": "ALDAMA",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO UNICO MIXTO DE ALDAMA",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "codigo": "123_4_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 4,
+  "distrito_nombre": "ALLENDE",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO UNICO MIXTO DE ALLENDE",
+  "secretarias": [],
+  "materias": []
+ },
+ {
+  "codigo": "123_5_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 5,
+  "distrito_nombre": "ALTAMIRANO",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO UNICO MIXTO DE ALTAMIRANO",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "codigo": "123_6_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 6,
+  "distrito_nombre": "ÁLVAREZ",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO UNICO MIXTO DE ALVAREZ",
+  "secretarias": [
+   "1",
+   "2",
+   "3"
+  ],
+  "materias": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "codigo": "123_7_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 7,
+  "distrito_nombre": "AZUETA",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO PRIMERO EN LO CIVIL, FAMILIAR Y PENAL DE AZUETA",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "codigo": "123_7_2",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 7,
+  "distrito_nombre": "AZUETA",
+  "juzgado_id": 2,
+  "juzgado": "JUZGADO SEGUNDO EN LO CIVIL, FAMILIAR Y PENAL DE AZUETA",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "codigo": "123_9_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 9,
+  "distrito_nombre": "CUAUHTÉMOC",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO UNICO MIXTO DE CUAUHTEMOC",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "codigo": "123_10_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 10,
+  "distrito_nombre": "GALEANA",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO UNICO EN LO CIVIL Y FAMILIAR DE GALEANA",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": [
+   "2",
+   "3"
+  ]
+ },
+ {
+  "codigo": "123_11_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 11,
+  "distrito_nombre": "GUERRERO",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO UNICO MIXTO DE GUERRERO",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "codigo": "123_13_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 13,
+  "distrito_nombre": "MINA",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DEL DISTRITO JUDICIAL DE MINA",
+  "secretarias": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "materias": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "codigo": "123_14_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 14,
+  "distrito_nombre": "MONTAÑA",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO UNICO MIXTO DE LA MONTA�A",
+  "secretarias": [],
+  "materias": []
+ },
+ {
+  "codigo": "123_15_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 15,
+  "distrito_nombre": "MONTES DE OCA",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO UNICO MIXTO DE MONTES DE OCA",
+  "secretarias": [],
+  "materias": []
+ },
+ {
+  "codigo": "123_16_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 16,
+  "distrito_nombre": "MORELOS",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DEL DISTRITO JUDICIAL DE MORELOS",
+  "secretarias": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "materias": [
+   "1",
+   "2",
+   "3"
+  ]
+ },
+ {
+  "codigo": "123_18_1",
+  "ramo": 123,
+  "ramo_nombre": "MIXTO",
+  "distrito": 18,
+  "distrito_nombre": "ZARAGOZA",
+  "juzgado_id": 1,
+  "juzgado": "JUZGADO UNICO MIXTO DE ZARAGOZA",
+  "secretarias": [
+   "1",
+   "2"
+  ],
+  "materias": [
+   "1",
+   "2",
+   "3"
+  ]
+ }
+]
