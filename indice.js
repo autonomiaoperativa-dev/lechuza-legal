@@ -39,7 +39,7 @@ export async function abrir({ crear = false } = {}) {
   db.exec(`
     PRAGMA journal_mode = WAL;
     PRAGMA synchronous = NORMAL;
-    PRAGMA busy_timeout = 15000;
+    PRAGMA busy_timeout = 60000;
     CREATE TABLE IF NOT EXISTS listas (
       codigo TEXT NOT NULL, fecha TEXT NOT NULL, estado TEXT NOT NULL,
       paginas INTEGER, acuerdos INTEGER, descargado TEXT,

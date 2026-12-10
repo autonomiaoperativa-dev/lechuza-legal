@@ -103,7 +103,7 @@ const trabajador = async () => {
     if (lista.estado === 'sin_lista' && fecha >= hoy) { hechas++; continue; }
     if (lista.estado === 'error') errores++;
     else {
-      try { indice.guardar(db, lista); } catch (e) { errores++; log(`No se pudo guardar ${codigo} ${fecha}: ${e.message}`); }
+      for (let intento = 1; ; intento++) { try { indice.guardar(db, lista); break; } catch (e) { if (/locked|busy/i.test(e.message) && intento < 8) { await new Promise((s) => setTimeout(s, 2000 * intento)); continue; } errores++; log(`No se pudo guardar ${codigo} ${fecha}: ${e.message}`); break; } }
       if (lista.estado === 'ok') { ok++; paginas += lista.paginas || 0; } else sin++;
     }
     hechas++;

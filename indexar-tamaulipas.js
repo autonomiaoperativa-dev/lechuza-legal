@@ -111,7 +111,7 @@ const trabajador = async () => {
       if (n === 5) { saltados.add(codigo); log(`${codigo} falló 5 veces seguidas (${lista.detalle}); se salta en esta vuelta.`); }
     } else {
       fallasSeguidas.set(codigo, 0);
-      try { indice.guardar(db, lista); } catch (e) { errores++; log(`No se pudo guardar ${codigo} ${fecha}: ${e.message}`); }
+      for (let intento = 1; ; intento++) { try { indice.guardar(db, lista); break; } catch (e) { if (/locked|busy/i.test(e.message) && intento < 8) { await new Promise((s) => setTimeout(s, 2000 * intento)); continue; } errores++; log(`No se pudo guardar ${codigo} ${fecha}: ${e.message}`); break; } }
       if (lista.estado === 'ok') { ok++; acuerdos += lista.acuerdos.length; } else sin++;
     }
     hechas++;
