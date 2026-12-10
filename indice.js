@@ -11,10 +11,9 @@ import { fileURLToPath } from 'node:url';
 import { DATOS } from './rutas.js';
 import { normalizar, normExpediente, pdfUrl } from './slp.js';
 import { PAGINA as PAGINA_JALISCO } from './jalisco.js';
-import { PAGINA as PAGINA_ZACATECAS } from './zacatecas.js';
-import { PAGINA as PAGINA_TAMAULIPAS } from './tamaulipas.js';
+import * as registro from './estados.js';
 // Enlace a la lista oficial: SLP publica un PDF por juzgado y día; Jalisco y Zacatecas, una página de consulta
-const urlLista = (codigo, fecha) => (codigo.startsWith('JAL') ? PAGINA_JALISCO : codigo.startsWith('ZAC-') ? PAGINA_ZACATECAS : codigo.startsWith('TAM-') ? PAGINA_TAMAULIPAS : pdfUrl(codigo, fecha));
+const urlLista = (codigo, fecha) => registro.urlLista(codigo, fecha, pdfUrl);
 
 const DIR = path.dirname(fileURLToPath(import.meta.url));
 export const DB_PATH = process.env.LECHUZA_DB || path.join(DATOS, 'lechuza.db');

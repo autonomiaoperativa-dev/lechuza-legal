@@ -1,6 +1,7 @@
 // PDF del resumen por expediente. Se genera al momento con lo que manda la pantalla y se entrega
 // directo al navegador: no se guarda nada en el servidor.
 import PDFDocument from 'pdfkit';
+import * as registro from './estados.js';
 
 const AZUL = '#16324a', GRIS = '#5b6b7b', CLARO = '#dde3ea', ACENTO = '#2f6f9f';
 
@@ -15,9 +16,9 @@ const fmtF = (f) => (f ? f.split('-').reverse().join('/') : '');
 export function generarResumenPdf(res, { grupos = [], incluirTexto = false, criterios = '', titulo, bloques = [], nombreArchivo, estado }) {
   // De qué poder judicial vienen las listas: lo dice el reporte (estado) o se deduce de los códigos
   // (JAL… = Jalisco, ZAC-… = Zacatecas, TAM-… = Tamaulipas, sin prefijo = San Luis Potosí)
-  const NOMBRES = { SLP: 'San Luis Potosí', Jalisco: 'Jalisco', Zacatecas: 'Zacatecas', Tamaulipas: 'Tamaulipas' };
-  const DE_ESTADO = { SLP: ['SLP'], Jalisco: ['Jalisco'], Zacatecas: ['Zacatecas'], Tamaulipas: ['Tamaulipas'], ambos: ['SLP', 'Jalisco'], todos: ['SLP', 'Jalisco', 'Zacatecas', 'Tamaulipas'] };
-  const deCodigo = (c) => (String(c || '').startsWith('JAL') ? 'Jalisco' : String(c || '').startsWith('ZAC-') ? 'Zacatecas' : String(c || '').startsWith('TAM-') ? 'Tamaulipas' : 'SLP');
+  const NOMBRES = Object.fromEntries(registro.ESTADOS_ANT.todos.map((k) => [k, registro.nombreDe(k)]));
+  const DE_ESTADO = registro.ESTADOS_ANT;
+  const deCodigo = registro.estadoDeCodigo;
   const usados = DE_ESTADO[estado] || (grupos.length ? grupos.map((g) => deCodigo(g.codigo)) : ['SLP']);
   const nombres = Object.keys(NOMBRES).filter((k) => usados.includes(k)).map((k) => NOMBRES[k]);
   const origen = nombres.length > 1 ? `de los Poderes Judiciales de ${nombres.slice(0, -1).join(', ')} y ${nombres[nombres.length - 1]}`

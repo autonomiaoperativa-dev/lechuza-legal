@@ -12,6 +12,18 @@
     ambos: { nombre: 'San Luis Potosí y Jalisco', origen: 'de los Poderes Judiciales de San Luis Potosí y Jalisco', edictos: 'Periódicos Oficiales de San Luis Potosí y Jalisco' },
     todos: { nombre: 'San Luis Potosí, Jalisco, Zacatecas y Tamaulipas', origen: 'de los Poderes Judiciales de San Luis Potosí, Jalisco, Zacatecas y Tamaulipas', edictos: 'Periódicos Oficiales de San Luis Potosí, Jalisco, Zacatecas y Tamaulipas' },
   };
+  // Los estados vienen del servidor (estados.js); "todos" se arma con ellos. El selector se llena aquí.
+  const y = (xs) => (xs.length > 1 ? xs.slice(0, -1).join(', ') + ' y ' + xs[xs.length - 1] : xs[0]);
+  document.addEventListener('lechuza-estados', (ev) => {
+    const lista = Object.entries(ev.detail);
+    for (const [clave, e] of lista) if (e.origen) ESTADOS[clave] = { nombre: e.nombre, origen: e.origen, edictos: e.edictos };
+    const nombres = lista.map(([, e]) => e.nombre);
+    ESTADOS.todos = { nombre: y(nombres), origen: 'de los Poderes Judiciales de ' + y(nombres), edictos: 'Periódicos Oficiales de ' + y(nombres) };
+    const sel = $('#antEstado'), antes = sel.value;
+    sel.innerHTML = lista.map(([clave, e]) => `<option value="${esc(clave)}">${esc(e.nombre)}</option>`).join('')
+      + `<option value="todos">Todos (${lista.length} estados)</option>`;
+    if ([...sel.options].some((o) => o.value === antes)) sel.value = antes;
+  });
   const estadoDe = (c) => (c && ESTADOS[c.estado] ? c.estado : 'SLP');
   const E = (c) => ESTADOS[estadoDe(c)];
   const entidadDe = (c) => `${E(c).nombre} (fuero común)`;
@@ -62,6 +74,16 @@
       if (/Civil/i.test(n)) return 'Civil';
       if (/Laboral/i.test(n)) return 'Laboral';
       return 'Penal';
+    }
+    if (codigo.includes('-')) { // demás estados: por el nombre del juzgado
+      if (/Sala|Tribunal Superior|Segunda/i.test(n + ' ' + m)) return 'Segunda instancia';
+      if (/Mixto/i.test(n)) return 'Civil / mixto';
+      if (/Familiar/i.test(n + ' ' + m)) return 'Familiar';
+      if (/Mercantil/i.test(n + ' ' + m)) return 'Mercantil';
+      if (/Laboral/i.test(n + ' ' + m)) return 'Laboral';
+      if (/Penal|Control|Enjuiciamiento|Ejecuci|Adolescent/i.test(n + ' ' + m)) return 'Penal';
+      if (/Civil|Oralidad|Menor|Paz/i.test(n + ' ' + m)) return 'Civil';
+      return 'Otros';
     }
     if (/Civil|Menores/.test(m) && !/Penal/.test(n)) return 'Civil';
     if (/Mercantil|Oralidad/.test(m)) return 'Mercantil';

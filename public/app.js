@@ -48,10 +48,11 @@ async function cargarJuzgados() {
   // con el archivo local (búsqueda instantánea) se empieza con el último año; sin él, con el último día hábil
   if (est && est.archivo && est.archivo.listas) ponerAnios(1); else ponerUltimos(1);
   JUZGADOS = await fetch('/api/juzgados').then((r) => r.json());
+  await cargarEstados();
   const grupos = {};
   for (const j of JUZGADOS) (grupos[j.materia] ||= []).push(j);
   $('#juzgados').innerHTML = Object.entries(grupos).map(([m, js]) => `
-    <details class="grupo" data-estado="${esc(js[0].estado || 'SLP')}" ${['Juzgados Civiles', 'Jalisco · Guadalajara · Civiles', 'Zacatecas · Capital · Civiles', 'Tamaulipas · Civiles'].includes(m) ? 'open' : ''}>
+    <details class="grupo" data-estado="${esc(js[0].estado || 'SLP')}" ${Object.values(ESTADOS).some((x) => x.abierto === m) ? 'open' : ''}>
       <summary>${esc(m)} <span class="ayuda">(${js.length})</span><a href="#" class="todos" data-m="${esc(m)}">todos</a></summary>
       ${js.map((j) => `<label class="juz" data-txt="${esc((j.juzgado + ' ' + j.codigo + ' ' + m).toLowerCase())}"><input type="checkbox" value="${esc(j.codigo)}"> ${esc(j.juzgado)} <code>${esc(j.codigo)}</code></label>`).join('')}
     </details>`).join('');
@@ -75,9 +76,9 @@ async function cargarJuzgados() {
   });
   calcular();
 }
-// ---------- estado (San Luis Potosí, Jalisco, Zacatecas o Tamaulipas) ----------
+// ---------- estado (San Luis Potosí y los demás estados del registro del servidor, estados.js) ----------
 const ESTADOS = {
-  SLP: { titulo: 'San Luis Potosí · Listas de acuerdos', inicial: '1C',
+  SLP: { titulo: 'San Luis Potosí · Listas de acuerdos', inicial: '1C', abierto: 'Juzgados Civiles', nombre: 'San Luis Potosí',
     fuente: 'Fuente oficial: <a href="https://www.stjslp.gob.mx/Acuerdos/Index" target="_blank" rel="noopener">Poder Judicial del Estado de SLP</a>. Se publican a las 8:00 de cada día hábil.' },
   Jalisco: { titulo: 'Jalisco · Listas de acuerdos', inicial: 'JAL-C01',
     fuente: 'Fuente oficial: <a href="https://cjj.gob.mx/bulletin" target="_blank" rel="noopener">Consejo de la Judicatura del Estado de Jalisco (Ciudad Judicial)</a>: Guadalajara, resto del estado y penal oral. Los juzgados laborales no se incluyen (el sitio pide usuario y contraseña).' },
@@ -86,6 +87,25 @@ const ESTADOS = {
   Tamaulipas: { titulo: 'Tamaulipas · Listas de acuerdos', inicial: 'TAM-049C',
     fuente: 'Fuente oficial: <a href="https://www.tribunalelectronico.gob.mx/TE/acceso-libre/listas-acuerdos/seleccione-municipio" target="_blank" rel="noopener">Poder Judicial del Estado de Tamaulipas (Tribunal Electrónico)</a>: 203 juzgados y salas de todo el estado. Las listas penales no publican nombres, solo el número.' },
 };
+// El servidor dice qué estados hay (en orden de cercanía a SLP); con eso se arman los botones
+async function cargarEstados() {
+  const lista = await fetch('/api/estados').then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  if (Array.isArray(lista)) { // mismo orden que el servidor (cercanía a SLP)
+    const antes = { ...ESTADOS };
+    for (const k of Object.keys(ESTADOS)) delete ESTADOS[k];
+    for (const e of lista) ESTADOS[e.clave] = { ...(antes[e.clave] || {}), ...e };
+    for (const [k, v] of Object.entries(antes)) if (!ESTADOS[k]) ESTADOS[k] = v;
+  }
+  const caja = document.querySelector('.estados');
+  caja.querySelectorAll('.chip').forEach((b) => b.remove());
+  for (const [clave, e] of Object.entries(ESTADOS)) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'chip'; b.dataset.estado = clave; b.setAttribute('role', 'radio'); b.setAttribute('aria-checked', 'false');
+    b.textContent = e.nombre || clave;
+    caja.appendChild(b);
+  }
+  document.dispatchEvent(new CustomEvent('lechuza-estados', { detail: ESTADOS }));
+}
 let ESTADO = 'SLP';
 function ponerEstado(e, inicio = false) {
   ESTADO = e;
@@ -105,7 +125,7 @@ function ponerEstado(e, inicio = false) {
   try { if (!inicio) localStorage.setItem('lechuza_estado', e); } catch {}
   calcular();
 }
-document.querySelectorAll('.estados .chip').forEach((b) => b.addEventListener('click', () => ponerEstado(b.dataset.estado)));
+document.querySelector('.estados').addEventListener('click', (ev) => { const b = ev.target.closest('.chip[data-estado]'); if (b) ponerEstado(b.dataset.estado); });
 $('#filtroJ').addEventListener('input', (e) => {
   const q = e.target.value.toLowerCase().trim();
   document.querySelectorAll('.juz').forEach((l) => (l.style.display = !q || l.dataset.txt.includes(q) ? '' : 'none'));
