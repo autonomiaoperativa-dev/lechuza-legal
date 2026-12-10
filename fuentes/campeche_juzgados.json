@@ -1,0 +1,676 @@
+[
+ {
+  "codigo": "25",
+  "juzgado": "Juzgado Primero Civil",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Civil"
+  ]
+ },
+ {
+  "codigo": "26",
+  "juzgado": "Juzgado Segundo Civil y de Extinción de Dominio",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal",
+   "Civil"
+  ]
+ },
+ {
+  "codigo": "27",
+  "juzgado": "Juzgado Tercero Civil y de Extinción de Dominio",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal",
+   "Civil"
+  ]
+ },
+ {
+  "codigo": "28",
+  "juzgado": "Juzgado Primero Mercantil",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Mercantil"
+  ]
+ },
+ {
+  "codigo": "29",
+  "juzgado": "Juzgado Segundo Mercantil",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Mercantil"
+  ]
+ },
+ {
+  "codigo": "30",
+  "juzgado": "Juzgado Primero Oral Mercantil",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Oral Mercantil"
+  ]
+ },
+ {
+  "codigo": "31",
+  "juzgado": "Juzgado Primero Mixto en Materia Tradicional Familiar y de Oralidad Familiar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Oral Familiar"
+  ]
+ },
+ {
+  "codigo": "32",
+  "juzgado": "Juzgado Segundo Mixto en Materia Tradicional Familiar y de Oralidad Familiar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Oral Familiar"
+  ]
+ },
+ {
+  "codigo": "33",
+  "juzgado": "Juzgado Tercero Mixto en Materia Tradicional Familiar y de Oralidad Familiar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Oral Familiar"
+  ]
+ },
+ {
+  "codigo": "34",
+  "juzgado": "Juzgado Cuarto Mixto en Materia Tradicional Familiar y de Oralidad Familiar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Oral Familiar"
+  ]
+ },
+ {
+  "codigo": "35",
+  "juzgado": "Juzgado Quinto Mixto en Materia Tradicional Familiar y de Oralidad Familiar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Oral Familiar"
+  ]
+ },
+ {
+  "codigo": "36",
+  "juzgado": "Juzgado Tercero Familiar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "37",
+  "juzgado": "Juzgado Mixto Civil Familiar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Civil",
+   "Familiar",
+   "Oral Familiar",
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "38",
+  "juzgado": "Juzgado Segundo Mixto Civil Familiar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Civil"
+  ]
+ },
+ {
+  "codigo": "42",
+  "juzgado": "Juzgado de Exhortos En Materia Familiar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "43",
+  "juzgado": "Juzgado Quinto Auxiliar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Civil - Mercantil"
+  ]
+ },
+ {
+  "codigo": "44",
+  "juzgado": "Juzgado Sexto Auxiliar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Civil - Mercantil"
+  ]
+ },
+ {
+  "codigo": "46",
+  "juzgado": "Juzgado Primero Penal",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "48",
+  "juzgado": "Juzgado Auxiliar Familiar en el Centro de Justicia para las Mujeres",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Oral Familiar",
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "49",
+  "juzgado": "Juzgado Auxiliar Civil de Primera Instancia",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Mercantil",
+   "Civil"
+  ]
+ },
+ {
+  "codigo": "50",
+  "juzgado": "Juzgado Auxiliar en materia Familiar y de Oralidad Familiar, Champotón",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Oral Familiar"
+  ]
+ },
+ {
+  "codigo": "51",
+  "juzgado": "Central de Despachos, Exhortos y Requisitorias en Materia Civil y Familiar, y Pensiones A",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Tramites Pensión Alimentaria - Familiar",
+   "Civil",
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "52",
+  "juzgado": "Juzgado Especializado en Violencia contra la Mujer",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Oral Familiar",
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "53",
+  "juzgado": "Juzgado Segundo Penal",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "159",
+  "juzgado": "Juzgado de Ejec. Familiar y Órdenes de Protección",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal",
+   "Oral Familiar",
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "55",
+  "juzgado": "Juzgado Cuarto Auxiliar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Civil - Mercantil"
+  ]
+ },
+ {
+  "codigo": "127",
+  "juzgado": "Juzgado Cuarto Penal",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "140",
+  "juzgado": "Juzgado Tercero Penal",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "129",
+  "juzgado": "Juzgado Quinto Auxiliar Mercantil",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Mercantil"
+  ]
+ },
+ {
+  "codigo": "130",
+  "juzgado": "Juzgado Segundo Oral Mercantil",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Oral Mercantil"
+  ]
+ },
+ {
+  "codigo": "151",
+  "juzgado": "Juzgado Quinto Penal",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "156",
+  "juzgado": "Juzgado Sexto Auxiliar Mercantil",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Mercantil"
+  ]
+ },
+ {
+  "codigo": "154",
+  "juzgado": "Juzgado Sexto Penal",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "128",
+  "juzgado": "Juzgado Cuantia Menor Penal",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "164",
+  "juzgado": "Secretaría de Segunda Sala Colegiada en Materia Familiar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "73",
+  "juzgado": "Secretaría de Acuerdos de la Sala Civil Mercantil",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Civil - Mercantil"
+  ]
+ },
+ {
+  "codigo": "76",
+  "juzgado": "Secretaría de Acuerdos de la Sala Permanente Especializada en Materia Familiar",
+  "distrito": "CAMPECHE",
+  "distrito_nombre": "PRIMER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "92",
+  "juzgado": "Juzgado Primero Civil",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Civil"
+  ]
+ },
+ {
+  "codigo": "93",
+  "juzgado": "Juzgado Segundo Civil",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Civil"
+  ]
+ },
+ {
+  "codigo": "94",
+  "juzgado": "Juzgado Primero Mercantil",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Mercantil"
+  ]
+ },
+ {
+  "codigo": "95",
+  "juzgado": "Juzgado Segundo Mercantil",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Mercantil"
+  ]
+ },
+ {
+  "codigo": "97",
+  "juzgado": "Juzgado Primero Familiar",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "108",
+  "juzgado": "Juzgado Primero Mixto en Materia Tradicional Familiar y de Oralidad Familiar",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Oral Familiar",
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "98",
+  "juzgado": "Juzgado Segundo Mixto en Materia Tradicional Familiar y de Oralidad Familiar",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "99",
+  "juzgado": "Juzgado Tercero Mixto en Materia Tradicional Familiar y de Oralidad Familiar",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Oral Familiar"
+  ]
+ },
+ {
+  "codigo": "100",
+  "juzgado": "Juzgado Cuarto Mixto en Materia Tradicional Familiar y de Oralidad Familiar",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Oral Familiar",
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "107",
+  "juzgado": "Juzgado Especializado en Violencia contra la Mujer",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Oral Familiar",
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "109",
+  "juzgado": "Central de Despachos, Exhortos y Requisitorias en Materia Familiar",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "110",
+  "juzgado": "Juzgado Mixto en Materia Mercantil y de Cuantía Menor Civil",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Mercantil",
+   "Civil - Mercantil"
+  ]
+ },
+ {
+  "codigo": "111",
+  "juzgado": "Juzgado de Primera Instancia de Cuantía Menor",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "160",
+  "juzgado": "Juzgado de Ejecución Familiar y de Órdenes de Protección",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Penal",
+   "Oral Familiar",
+   "Familiar",
+   "Oral Familiar",
+   "Ejecución",
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "132",
+  "juzgado": "Juzgado Tercero Auxiliar Familiar",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "139",
+  "juzgado": "Juzgado Auxiliar Familiar y Oral Familiar",
+  "distrito": "CARMEN",
+  "distrito_nombre": "SEGUNDO DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Oral Familiar"
+  ]
+ },
+ {
+  "codigo": "118",
+  "juzgado": "Centro Público Regional de Mecanismos Alternativos de Solución de Controversias Escárcega",
+  "distrito": "ESCÁRCEGA",
+  "distrito_nombre": "TERCER DISTRITO JUDICIAL",
+  "materias": [
+   "Civil",
+   "Familiar",
+   "Mercantil",
+   "Penal",
+   "Adolescentes"
+  ]
+ },
+ {
+  "codigo": "120",
+  "juzgado": "Juzgado Primero Mixto Civil Familiar Mercantil",
+  "distrito": "ESCÁRCEGA",
+  "distrito_nombre": "TERCER DISTRITO JUDICIAL",
+  "materias": [
+   "Civil",
+   "Familiar",
+   "Oral Mercantil",
+   "Mercantil"
+  ]
+ },
+ {
+  "codigo": "121",
+  "juzgado": "Juzgado Tercero Mixto-Auxiliar, Tradicional Familiar y de Oralidad Familiar",
+  "distrito": "ESCÁRCEGA",
+  "distrito_nombre": "TERCER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar Consignaciones",
+   "Civil",
+   "Oral Familiar",
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "122",
+  "juzgado": "Juzgado Segundo Mixto Civil Familiar Mercantil",
+  "distrito": "ESCÁRCEGA",
+  "distrito_nombre": "TERCER DISTRITO JUDICIAL",
+  "materias": [
+   "Oral Mercantil",
+   "Civil",
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "168",
+  "juzgado": "Central de Despachos, Exhortos y Requisitorias",
+  "distrito": "ESCÁRCEGA",
+  "distrito_nombre": "TERCER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal",
+   "Mercantil",
+   "Oral Familiar",
+   "Familiar",
+   "Civil"
+  ]
+ },
+ {
+  "codigo": "133",
+  "juzgado": "Juzgado Primero Oral Familiar",
+  "distrito": "ESCÁRCEGA",
+  "distrito_nombre": "TERCER DISTRITO JUDICIAL",
+  "materias": [
+   "Oral Familiar"
+  ]
+ },
+ {
+  "codigo": "134",
+  "juzgado": "Juzgado Primero Cuantia Menor Civil y Penal",
+  "distrito": "ESCÁRCEGA",
+  "distrito_nombre": "TERCER DISTRITO JUDICIAL",
+  "materias": [
+   "Civil",
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "136",
+  "juzgado": "Juzgado Tercero Cuantia Menor Civil y Penal",
+  "distrito": "ESCÁRCEGA",
+  "distrito_nombre": "TERCER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal",
+   "Civil"
+  ]
+ },
+ {
+  "codigo": "137",
+  "juzgado": "Juzgado Segundo Menor Penal - Xpujil",
+  "distrito": "ESCÁRCEGA",
+  "distrito_nombre": "TERCER DISTRITO JUDICIAL",
+  "materias": [
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "138",
+  "juzgado": "Juzgado Segundo Oral Familiar - Xpujil",
+  "distrito": "ESCÁRCEGA",
+  "distrito_nombre": "TERCER DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "123",
+  "juzgado": "Juzgado Mixto Civil Familiar Mercantil (Hecelchakan)",
+  "distrito": "HECELCHAKÁN",
+  "distrito_nombre": "CUARTO DISTRITO JUDICIAL",
+  "materias": [
+   "Mercantil",
+   "Civil",
+   "Familiar",
+   "Oral Mercantil",
+   "Penal"
+  ]
+ },
+ {
+  "codigo": "124",
+  "juzgado": "Juzgado Mixto Civil-Familiar-Mercantil (Calkiní)",
+  "distrito": "HECELCHAKÁN",
+  "distrito_nombre": "CUARTO DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar Consignaciones",
+   "Civil",
+   "Penal",
+   "Oral Familiar",
+   "Oral Mercantil",
+   "Civil - Mercantil",
+   "Familiar"
+  ]
+ },
+ {
+  "codigo": "125",
+  "juzgado": "Central de Despachos, Exhortos y Requisitorias, y Trámites de Pensiones Alimentarias",
+  "distrito": "HECELCHAKÁN",
+  "distrito_nombre": "CUARTO DISTRITO JUDICIAL",
+  "materias": [
+   "Familiar",
+   "Oral Familiar",
+   "Civil",
+   "Mercantil",
+   "Oral Mercantil",
+   "Penal",
+   "Tramites Pensión Alimentaria - Familiar"
+  ]
+ },
+ {
+  "codigo": "126",
+  "juzgado": "Juzgado Mixto Civil Familiar Mercantil",
+  "distrito": "CANDELARIA",
+  "distrito_nombre": "QUINTO DISTRITO JUDICIAL",
+  "materias": [
+   "Mercantil",
+   "Familiar",
+   "Oral Familiar",
+   "Oral Mercantil",
+   "Civil"
+  ]
+ }
+]
