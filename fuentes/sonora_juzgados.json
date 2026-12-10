@@ -1,0 +1,764 @@
+[
+ {
+  "codigo": "128",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA MIXTO CON COMPETENCIA ESPECIALIZADA DEL DISTRITO JUDICIAL DE AGUA PRIETA",
+  "municipio": "Agua Prieta",
+  "ramos": [
+   "CIVIL",
+   "PENAL",
+   "FAMILIAR",
+   "MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "138",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA DE LO CIVIL DEL DISTRITO JUDICIAL DE CAJEME",
+  "municipio": "Cajeme",
+  "ramos": [
+   "CIVIL",
+   "MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "296",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA DE LO FAMILIAR DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "161",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA DE LO MERCANTIL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "150",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA DE LO CIVIL Y LO FAMILIAR CON COMPETENCIA ESPECIALIZADA, DEL DISTRITO JUDICIAL DE GUAYMAS, SONORA",
+  "municipio": "Guaymas",
+  "ramos": [
+   "MERCANTIL",
+   "CIVIL",
+   "PENAL",
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "174",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA DE LO CIVIL Y MERCANTIL ESPECIALIZADO EN ARRENDAMIENTO INMOBILIARIO Y EXTINCION DE DOMINIO DEL DISTRITO JUDICIAL DE HERMOSILLO, SONORA.",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "EXTINCION DE DOMINIO",
+   "ARRENDAMIENTO"
+  ]
+ },
+ {
+  "codigo": "901",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA DE LO FAMILIAR CON COMPETENCIA ESPECIALIZADA DEL DISTRITO JUDICIAL DE CAJEME",
+  "municipio": "Cajeme",
+  "ramos": [
+   "ESPECIAL FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "297",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA DE LO FAMILIAR CON COMPETENCIA ESPECIALIZADA DEL DISTRITO JUDICIAL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "ESPECIAL FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "207",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA DE LO FAMILIAR DE GUAYMAS",
+  "municipio": "Guaymas",
+  "ramos": [
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "206",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA DE LO FAMILIAR DE SAN LUIS RÍO COLORADO",
+  "municipio": "San Luis Río Colorado",
+  "ramos": [
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "302",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA DE LO PENAL Y DE LO FAMILIAR DEL DISTRITO JUDICIAL DE SAN LUIS RÍO COLORADO",
+  "municipio": "San Luis Río Colorado",
+  "ramos": [
+   "FAMILIAR",
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "299",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA MIXTO CON COMPETENCIA ESPECIALIZADA DEL DISTRITO JUDICIAL DE ALTAR CON CABECERA EN CABORCA",
+  "municipio": "Caborca",
+  "ramos": [
+   "PENAL",
+   "FAMILIAR",
+   "MERCANTIL",
+   "CIVIL"
+  ]
+ },
+ {
+  "codigo": "129",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA MIXTO DE ÁLAMOS",
+  "municipio": "Álamos",
+  "ramos": [
+   "MERCANTIL",
+   "CIVIL",
+   "PENAL",
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "133",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA MIXTO DE CANANEA",
+  "municipio": "Cananea",
+  "ramos": [
+   "MERCANTIL",
+   "CIVIL",
+   "PENAL",
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "147",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA MIXTO DE CUMPAS",
+  "municipio": "Cumpas",
+  "ramos": [
+   "MERCANTIL",
+   "CIVIL",
+   "PENAL",
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "183",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA MIXTO DE MAGDALENA",
+  "municipio": "Magdalena",
+  "ramos": [
+   "CIVIL",
+   "PENAL",
+   "FAMILIAR",
+   "ORAL PENAL",
+   "MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "194",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA MIXTO DE SAHUARIPA",
+  "municipio": "Sahuaripa",
+  "ramos": [
+   "FAMILIAR",
+   "MERCANTIL",
+   "CIVIL",
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "200",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA MIXTO DE URES",
+  "municipio": "Ures",
+  "ramos": [
+   "MERCANTIL",
+   "CIVIL",
+   "PENAL",
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "905",
+  "juzgado": "JUZGADO ESPECIALIZADO EN VIOLENCIA DE GÉNERO CON COMPETENCIA MIXTA DEL DISTRITO JUDICIAL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "ORAL PENAL",
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "230",
+  "juzgado": "JUZGADO ORAL DE LO PENAL DE AGUA PRIETA",
+  "municipio": "Agua Prieta",
+  "ramos": [
+   "ORAL PENAL"
+  ]
+ },
+ {
+  "codigo": "231",
+  "juzgado": "JUZGADO ORAL DE LO PENAL DE CABORCA",
+  "municipio": "Caborca",
+  "ramos": [
+   "ORAL PENAL"
+  ]
+ },
+ {
+  "codigo": "232",
+  "juzgado": "JUZGADO ORAL DE LO PENAL DE CD. OBREGÓN",
+  "municipio": "Cajeme",
+  "ramos": [
+   "ORAL PENAL"
+  ]
+ },
+ {
+  "codigo": "233",
+  "juzgado": "JUZGADO ORAL DE LO PENAL DE GUAYMAS",
+  "municipio": "Guaymas",
+  "ramos": [
+   "ORAL PENAL"
+  ]
+ },
+ {
+  "codigo": "205",
+  "juzgado": "JUZGADO ORAL DE LO PENAL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "ORAL PENAL"
+  ]
+ },
+ {
+  "codigo": "234",
+  "juzgado": "JUZGADO ORAL DE LO PENAL DE NAVOJOA",
+  "municipio": "Navojoa",
+  "ramos": [
+   "ORAL PENAL"
+  ]
+ },
+ {
+  "codigo": "235",
+  "juzgado": "JUZGADO ORAL DE LO PENAL DE NOGALES",
+  "municipio": "Nogales",
+  "ramos": [
+   "ORAL PENAL",
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "236",
+  "juzgado": "JUZGADO ORAL DE LO PENAL DE SAN LUIS RÍO COLORADO",
+  "municipio": "San Luis Río Colorado",
+  "ramos": [
+   "ORAL PENAL"
+  ]
+ },
+ {
+  "codigo": "208",
+  "juzgado": "JUZGADO PRIMERO DE EJECUCIÓN DE SANCIONES DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "127",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO CIVIL DE AGUA PRIETA",
+  "municipio": "Agua Prieta",
+  "ramos": [
+   "CIVIL",
+   "FAMILIAR",
+   "MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "131",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO CIVIL DE CABORCA",
+  "municipio": "Caborca",
+  "ramos": [
+   "FAMILIAR",
+   "MERCANTIL",
+   "CIVIL"
+  ]
+ },
+ {
+  "codigo": "148",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO CIVIL DE GUAYMAS",
+  "municipio": "Guaymas",
+  "ramos": [
+   "CIVIL",
+   "MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "152",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO CIVIL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "CIVIL"
+  ]
+ },
+ {
+  "codigo": "179",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO CIVIL DE HUATABAMPO",
+  "municipio": "Huatabampo",
+  "ramos": [
+   "FAMILIAR",
+   "MERCANTIL",
+   "CIVIL"
+  ]
+ },
+ {
+  "codigo": "184",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO CIVIL DE NAVOJOA",
+  "municipio": "Navojoa",
+  "ramos": [
+   "FAMILIAR",
+   "MERCANTIL",
+   "CIVIL"
+  ]
+ },
+ {
+  "codigo": "188",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO CIVIL DE NOGALES",
+  "municipio": "Nogales",
+  "ramos": [
+   "MERCANTIL",
+   "CIVIL"
+  ]
+ },
+ {
+  "codigo": "203",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO CIVIL DE PUERTO PEÑASCO",
+  "municipio": "Puerto Peñasco",
+  "ramos": [
+   "MERCANTIL",
+   "CIVIL",
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "195",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO CIVIL DE SAN LUIS RÍO COLORADO",
+  "municipio": "San Luis Río Colorado",
+  "ramos": [
+   "CIVIL",
+   "MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "135",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO CIVIL DEL DISTRITO JUDICIAL DE CAJEME",
+  "municipio": "Cajeme",
+  "ramos": [
+   "MERCANTIL",
+   "CIVIL"
+  ]
+ },
+ {
+  "codigo": "155",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO FAMILIAR DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "185",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO FAMILIAR DE NAVOJOA",
+  "municipio": "Navojoa",
+  "ramos": [
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "189",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO FAMILIAR DE NOGALES",
+  "municipio": "Nogales",
+  "ramos": [
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "139",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO FAMILIAR DEL DISTRITO JUDICIAL DE CAJEME",
+  "municipio": "Cajeme",
+  "ramos": [
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "158",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO MERCANTIL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "162",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO PENAL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "180",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO PENAL DE HUATABAMPO",
+  "municipio": "Huatabampo",
+  "ramos": [
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "204",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO PENAL DE PUERTO PEÑASCO",
+  "municipio": "Puerto Peñasco",
+  "ramos": [
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "142",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE LO PENAL DEL DISTRITO JUDICIAL DE CAJEME",
+  "municipio": "Cajeme",
+  "ramos": [
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "171",
+  "juzgado": "JUZGADO PRIMERO ESPECIALIZADO EN JUSTICIA PARA ADOLESCENTES DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "278",
+  "juzgado": "JUZGADO PRIMERO MIXTO CON COMPETENCIA EN MATERIAS CIVIL ESPECIALIZADA EN ARRENDAMIENTO INMOBILIARIO Y ORAL DE LO MERCANTIL, DEL DISTRITO JUDICIAL DE CAJEME, CON RESIDENCIA EN CIUDAD OBREGÓN, SONORA",
+  "municipio": "Cajeme",
+  "ramos": [
+   "ARRENDAMIENTO",
+   "ORAL MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "173",
+  "juzgado": "JUZGADO PRIMERO ORAL MERCANTIL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "ORAL MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "166",
+  "juzgado": "JUZGADO QUINTO DE PRIMERA INSTANCIA DE LO PENAL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "153",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA DE LO CIVIL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "CIVIL"
+  ]
+ },
+ {
+  "codigo": "136",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA DE LO CIVIL DEL DISTRITO JUDICIAL DE CAJEME",
+  "municipio": "Cajeme",
+  "ramos": [
+   "MERCANTIL",
+   "CIVIL"
+  ]
+ },
+ {
+  "codigo": "156",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA DE LO FAMILIAR DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "190",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA DE LO FAMILIAR DE NOGALES",
+  "municipio": "Nogales",
+  "ramos": [
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "140",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA DE LO FAMILIAR DEL DISTRITO JUDICIAL DE CAJEME",
+  "municipio": "Cajeme",
+  "ramos": [
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "159",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA DE LO MERCANTIL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "163",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA DE LO PENAL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "146",
+  "juzgado": "JUZGADO SEGUNDO MIXTO CON COMPETENCIA EN MATERIAS CIVIL ESPECIALIZADA EN ARRENDAMIENTO INMOBILIARIO Y ORAL DE LO MERCANTIL, DEL DISTRITO JUDICIAL DE CAJEME, CON RESIDENCIA EN CIUDAD OBREGÓN, SONORA",
+  "municipio": "Cajeme",
+  "ramos": [
+   "ARRENDAMIENTO",
+   "ORAL MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "300",
+  "juzgado": "JUZGADO SEGUNDO ORAL MERCANTIL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "ORAL MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "154",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA DE LO CIVIL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "CIVIL"
+  ]
+ },
+ {
+  "codigo": "137",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA DE LO CIVIL DEL DISTRITO JUDICIAL DE CAJEME",
+  "municipio": "Cajeme",
+  "ramos": [
+   "CIVIL",
+   "MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "157",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA DE LO FAMILIAR DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "141",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA DE LO FAMILIAR DEL DISTRITO JUDICIAL DE CAJEME",
+  "municipio": "Cajeme",
+  "ramos": [
+   "FAMILIAR"
+  ]
+ },
+ {
+  "codigo": "160",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA DE LO MERCANTIL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "164",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA DE LO PENAL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "276",
+  "juzgado": "PRIMER TRIBUNAL COLEGIADO REGIONAL DEL PRIMER CIRCUITO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "PENAL",
+   "ORAL MERCANTIL",
+   "FAMILIAR",
+   "ORAL PENAL",
+   "ARRENDAMIENTO",
+   "MERCANTIL",
+   "CIVIL"
+  ]
+ },
+ {
+  "codigo": "275",
+  "juzgado": "PRIMER TRIBUNAL COLEGIADO REGIONAL DEL SEGUNDO CIRCUITO",
+  "municipio": "Cajeme",
+  "ramos": [
+   "PENAL",
+   "ORAL MERCANTIL",
+   "FAMILIAR",
+   "ORAL PENAL",
+   "ARRENDAMIENTO",
+   "MERCANTIL",
+   "CIVIL"
+  ]
+ },
+ {
+  "codigo": "274",
+  "juzgado": "PRIMER TRIBUNAL COLEGIADO REGIONAL DEL TERCER CIRCUITO",
+  "municipio": "Caborca",
+  "ramos": [
+   "ORAL MERCANTIL",
+   "FAMILIAR",
+   "ORAL PENAL",
+   "ARRENDAMIENTO",
+   "MERCANTIL",
+   "CIVIL",
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "322",
+  "juzgado": "PRIMER TRIBUNAL LABORAL DEL DISTRITO JUDICIAL 1, CON SEDE EN HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "LABORAL"
+  ]
+ },
+ {
+  "codigo": "324",
+  "juzgado": "PRIMER TRIBUNAL LABORAL DEL DISTRITO JUDICIAL 2, CON SEDE EN CIUDAD OBREGON",
+  "municipio": "Cajeme",
+  "ramos": [
+   "LABORAL"
+  ]
+ },
+ {
+  "codigo": "327",
+  "juzgado": "PRIMER TRIBUNAL LABORAL DEL DISTRITO JUDICIAL 3, CON SEDE EN NOGALES",
+  "municipio": "Nogales",
+  "ramos": [
+   "LABORAL"
+  ]
+ },
+ {
+  "codigo": "329",
+  "juzgado": "PRIMER TRIBUNAL LABORAL DEL DISTRITO JUDICIAL 4, CON SEDE EN SAN LUIS RIO COLORADO",
+  "municipio": "San Luis Río Colorado",
+  "ramos": [
+   "LABORAL"
+  ]
+ },
+ {
+  "codigo": "328",
+  "juzgado": "PRIMER TRIBUNAL LABORAL DEL DISTRITO JUDICIAL 5, CON SEDE EN PUERTO PEÑASCO",
+  "municipio": "Puerto Peñasco",
+  "ramos": [
+   "LABORAL"
+  ]
+ },
+ {
+  "codigo": "326",
+  "juzgado": "PRIMER TRIBUNAL LABORAL DEL DISTRITO JUDICIAL 6, CON SEDE EN NAVOJOA",
+  "municipio": "Navojoa",
+  "ramos": [
+   "LABORAL"
+  ]
+ },
+ {
+  "codigo": "325",
+  "juzgado": "PRIMER TRIBUNAL LABORAL DEL DISTRITO JUDICIAL 7, CON SEDE EN GUAYMAS",
+  "municipio": "Guaymas",
+  "ramos": [
+   "LABORAL"
+  ]
+ },
+ {
+  "codigo": "178",
+  "juzgado": "PRIMER TRIBUNAL UNITARIO REGIONAL DE CIRCUITO DEL ESTADO, ESPECIALIZADO EN JUSTICIA PARA ADOLESCENTES Y EN MATERIA PENAL DEL SISTEMA PENAL ACUSATORIO Y ORAL DE HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "904",
+  "juzgado": "SALA ORAL DE LO PENAL CON SEDE EN CANANEA, PERTENECIENTE AL DISTRITO 7",
+  "municipio": "Cananea",
+  "ramos": [
+   "ORAL PENAL"
+  ]
+ },
+ {
+  "codigo": "262",
+  "juzgado": "SALA ORAL DE LO PENAL CON SEDE EN HUATABAMPO, PERTENECIENTE AL DISTRITO NÚMERO 5",
+  "municipio": "Huatabampo",
+  "ramos": [
+   "ORAL PENAL"
+  ]
+ },
+ {
+  "codigo": "264",
+  "juzgado": "SALA ORAL DE LO PENAL CON SEDE EN PUERTO PEÑASCO, PERTENECIENTE AL DISTRITO NÚMERO 8",
+  "municipio": "Puerto Peñasco",
+  "ramos": [
+   "ORAL PENAL"
+  ]
+ },
+ {
+  "codigo": "175",
+  "juzgado": "SECRETARIA GENERAL DE ACUERDOS",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "FAMILIAR",
+   "ORAL PENAL",
+   "ARRENDAMIENTO",
+   "MERCANTIL",
+   "ADMINISTRATIVO",
+   "CIVIL",
+   "PENAL",
+   "ORAL MERCANTIL"
+  ]
+ },
+ {
+  "codigo": "277",
+  "juzgado": "SEGUNDO TRIBUNAL COLEGIADO REGIONAL DEL PRIMER CIRCUITO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "ORAL MERCANTIL",
+   "FAMILIAR",
+   "ORAL PENAL",
+   "ARRENDAMIENTO",
+   "MERCANTIL",
+   "CIVIL",
+   "PENAL"
+  ]
+ },
+ {
+  "codigo": "332",
+  "juzgado": "SEGUNDO TRIBUNAL LABORAL DEL DISTRITO JUDICIAL 1, CON SEDE EN HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "LABORAL"
+  ]
+ },
+ {
+  "codigo": "333",
+  "juzgado": "TERCER TRIBUNAL LABORAL DEL DISTRITO JUDICIAL 1, CON SEDE EN HERMOSILLO",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "LABORAL"
+  ]
+ },
+ {
+  "codigo": "906",
+  "juzgado": "TRIBUNAL DE DISCIPLINA JUDICIAL",
+  "municipio": "Hermosillo",
+  "ramos": [
+   "ADMINISTRATIVO"
+  ]
+ }
+]
