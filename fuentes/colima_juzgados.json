@@ -1,0 +1,110 @@
+[
+ {
+  "codigo": "111",
+  "juzgado": "Primero Mercantil de Colima",
+  "partido": "Primer Partido Judicial",
+  "tab": "colima"
+ },
+ {
+  "codigo": "112",
+  "juzgado": "Segundo Mercantil de Colima",
+  "partido": "Primer Partido Judicial",
+  "tab": "colima"
+ },
+ {
+  "codigo": "116",
+  "juzgado": "Mixto Civil y Mercantil Villa de Álvarez",
+  "partido": "Primer Partido Judicial",
+  "tab": "villa"
+ },
+ {
+  "codigo": "115",
+  "juzgado": "Primero Familiar de Colima",
+  "partido": "Primer Partido Judicial",
+  "tab": "colima"
+ },
+ {
+  "codigo": "114",
+  "juzgado": "Segundo Familiar de Colima",
+  "partido": "Primer Partido Judicial",
+  "tab": "colima"
+ },
+ {
+  "codigo": "118",
+  "juzgado": "Tercero Familiar de Colima",
+  "partido": "Primer Partido Judicial",
+  "tab": "colima"
+ },
+ {
+  "codigo": "113",
+  "juzgado": "Cuarto Familiar de Colima",
+  "partido": "Primer Partido Judicial",
+  "tab": "colima"
+ },
+ {
+  "codigo": "117",
+  "juzgado": "Primero Civil de Villa de Álvarez",
+  "partido": "Primer Partido Judicial",
+  "tab": "villa"
+ },
+ {
+  "codigo": "110",
+  "juzgado": "Juzgado Auxiliar Familiar",
+  "partido": "Primer Partido Judicial",
+  "tab": "colima"
+ },
+ {
+  "codigo": "125",
+  "juzgado": "Tribunal de Justicia Laboral de Colima",
+  "partido": "Primer Partido Judicial",
+  "tab": "laboral"
+ },
+ {
+  "codigo": "126",
+  "juzgado": "Segundo Civil de Colima",
+  "partido": "Primer Partido Judicial",
+  "tab": "colima"
+ },
+ {
+  "codigo": "119",
+  "juzgado": "Primero Mixto de Tecomán",
+  "partido": "Segundo Partido Judicial",
+  "tab": "tecoman"
+ },
+ {
+  "codigo": "120",
+  "juzgado": "Segundo Mixto de Tecomán",
+  "partido": "Segundo Partido Judicial",
+  "tab": "tecoman"
+ },
+ {
+  "codigo": "121",
+  "juzgado": "Mixto de Armería",
+  "partido": "Segundo Partido Judicial",
+  "tab": "armeria"
+ },
+ {
+  "codigo": "122",
+  "juzgado": "Mixto Civil y Mercantil de Manzanillo",
+  "partido": "Tercer Partido Judicial",
+  "tab": "mzo"
+ },
+ {
+  "codigo": "123",
+  "juzgado": "Mixto Familiar y Civil de Manzanillo",
+  "partido": "Tercer Partido Judicial",
+  "tab": "mzo"
+ },
+ {
+  "codigo": "124",
+  "juzgado": "Primero Familiar de Manzanillo",
+  "partido": "Tercer Partido Judicial",
+  "tab": "mzo"
+ },
+ {
+  "codigo": "127",
+  "juzgado": "Segundo Familiar de Manzanillo",
+  "partido": "Tercer Partido Judicial",
+  "tab": "colima"
+ }
+]

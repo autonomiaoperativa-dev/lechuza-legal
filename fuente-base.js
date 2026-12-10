@@ -10,7 +10,10 @@ export const limpio = (s) => String(s ?? '').replace(/\s+/g, ' ').trim();
 // "0054/2026-AMP" -> "54/2026"
 export function normExp(s) {
   const m = String(s || '').match(/(\d+)\s*\/\s*(\d{4})/);
-  return m ? `${parseInt(m[1], 10)}/${m[2]}` : null;
+  if (m) return `${parseInt(m[1], 10)}/${m[2]}`;
+  // CUIE de Colima: "26-0045-115A" = expediente 45/2026 de ese juzgado
+  const c = String(s || '').trim().match(/^(\d{2})-(\d{1,5})-\d{3}[A-Za-z]?$/);
+  return c ? `${parseInt(c[2], 10)}/20${c[1]}` : null;
 }
 export const restarDias = (fecha, n) => new Date(Date.parse(fecha + 'T12:00:00Z') - n * 864e5).toISOString().slice(0, 10);
 // Lo de los últimos días puede completarse más tarde (la actualización diaria lo vuelve a bajar)

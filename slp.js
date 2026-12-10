@@ -59,7 +59,10 @@ export function normalizar(s) {
 export function normExpediente(s) {
   // "37 8/2026" (dígitos que el PDF separó) cuenta como 378/2026
   const m = String(s || '').replace(/(\d) (?=\d{1,3}\s*\/)/g, '$1').match(/(\d+)\s*\/\s*(\d{4})/);
-  return m ? `${parseInt(m[1], 10)}/${m[2]}` : null;
+  if (m) return `${parseInt(m[1], 10)}/${m[2]}`;
+  // CUIE de Colima: "26-0045-115A" = expediente 45/2026 de ese juzgado
+  const c = String(s || '').trim().match(/^(\d{2})-(\d{1,5})-\d{3}[A-Za-z]?$/);
+  return c ? `${parseInt(c[2], 10)}/20${c[1]}` : null;
 }
 
 export async function pdfATexto(buf) {
