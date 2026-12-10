@@ -16,6 +16,7 @@
     { "modulo": "veracruz", "km": 513, "desde": "2026-01-02", "_nota": "el sistema nuevo empieza el 1/01/2026" },
     { "modulo": "guerrero", "km": 535, "desde": "2019-01-02", "_nota": "historia desde 2019; partes omitidas por el sitio" },
     { "modulo": "chihuahua", "km": 884 },
+    { "modulo": "bcs", "km": 979, "_nota": "postback ASP.NET, una sesión por municipio; historia desde 2014" },
     { "modulo": "yucatan", "km": 1185 },
     { "modulo": "sonora", "km": 1260 }
   ]

@@ -1,0 +1,570 @@
+[
+ {
+  "codigo": "LAPAZ_70",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "70",
+  "grupo": "Laboral",
+  "juzgado": "Tribunal Laboral de La Paz"
+ },
+ {
+  "codigo": "LAPAZ_85",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "85",
+  "grupo": "Justicia en Línea",
+  "juzgado": "Juzgado de Justicia en Línea"
+ },
+ {
+  "codigo": "LAPAZ_1",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "1",
+  "grupo": "Mercantil",
+  "juzgado": "Juzgado Primero de Primera Instancia en el Ramo Mercantil"
+ },
+ {
+  "codigo": "LAPAZ_2",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "2",
+  "grupo": "Mercantil",
+  "juzgado": "Juzgado Segundo de Primera Instancia en el Ramo Mercantil"
+ },
+ {
+  "codigo": "LAPAZ_3",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "3",
+  "grupo": "Mercantil",
+  "juzgado": "Juzgado Tercero de Primera Instancia en el Ramo Mercantil"
+ },
+ {
+  "codigo": "LAPAZ_10",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "10",
+  "grupo": "Civil",
+  "juzgado": "Juzgado Primero de Primera Instancia en el Ramo Civil"
+ },
+ {
+  "codigo": "LAPAZ_11",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "11",
+  "grupo": "Civil",
+  "juzgado": "Juzgado Segundo de Primera Instancia en el Ramo Civil"
+ },
+ {
+  "codigo": "LAPAZ_4",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "4",
+  "grupo": "Familiar",
+  "juzgado": "Juzgado Primero de Primera Instancia en el Ramo Familiar"
+ },
+ {
+  "codigo": "LAPAZ_5",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "5",
+  "grupo": "Familiar",
+  "juzgado": "Juzgado Segundo de Primera Instancia en el Ramo Familiar"
+ },
+ {
+  "codigo": "LAPAZ_6",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "6",
+  "grupo": "Familiar",
+  "juzgado": "Juzgado Tercero de Primera Instancia en el Ramo Familiar"
+ },
+ {
+  "codigo": "LAPAZ_19",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "19",
+  "grupo": "Familiar",
+  "juzgado": "Juzgado Cuarto de Primera Instancia en el Ramo Familiar"
+ },
+ {
+  "codigo": "LAPAZ_80",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "80",
+  "grupo": "Especializado",
+  "juzgado": "Juzgado Especializado en Violencia contra las Mujeres, de competencia Mixta (Familiar)"
+ },
+ {
+  "codigo": "LAPAZ_800",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "800",
+  "grupo": "Especializado",
+  "juzgado": "Juzgado Especializado en Violencia contra las Mujeres, de competencia Mixta (Penal)"
+ },
+ {
+  "codigo": "LAPAZ_30",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "30",
+  "grupo": "Especializado",
+  "juzgado": "Juzgado de Primera Instancia Especializado Para Adolescentes"
+ },
+ {
+  "codigo": "LAPAZ_45",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "45",
+  "grupo": "Especializado",
+  "juzgado": "Sistema Unitario Especializado en Justicia Penal para Adolescentes"
+ },
+ {
+  "codigo": "LAPAZ_7",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "7",
+  "grupo": "Penal",
+  "juzgado": "Juzgado de Primera Instancia en el Ramo Penal del Partido Judicial de La Paz"
+ },
+ {
+  "codigo": "LAPAZ_8",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "8",
+  "grupo": "Penal",
+  "juzgado": "Juzgado Segundo de Primera Instancia en el Ramo Penal"
+ },
+ {
+  "codigo": "LAPAZ_9",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "9",
+  "grupo": "Penal",
+  "juzgado": "Juzgado Tercero de Primera Instancia en el Ramo Penal"
+ },
+ {
+  "codigo": "LAPAZ_31",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "31",
+  "grupo": "Penal",
+  "juzgado": "Juzgado Penal Acusatorio"
+ },
+ {
+  "codigo": "LAPAZ_100",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "100",
+  "grupo": "Tribunal de Enjuiciamiento",
+  "juzgado": "Tribunal de Enjuiciamiento Permanente e Itinerante del Poder Judicial del Estado de Baja California Sur"
+ },
+ {
+  "codigo": "LAPAZ_400",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "400",
+  "grupo": "Ejecución de Sanciones y Medidas de Seguridad",
+  "juzgado": "Ejecución de Sanciones (Tradicional)"
+ },
+ {
+  "codigo": "LAPAZ_401",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "401",
+  "grupo": "Ejecución de Sanciones y Medidas de Seguridad",
+  "juzgado": "Ejecución de Sanciones (Acusatorio)"
+ },
+ {
+  "codigo": "LAPAZ_40",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "40",
+  "grupo": "Ejecución de Sanciones y Medidas de Seguridad",
+  "juzgado": "Ejecución de Sanciones (Adolescentes)"
+ },
+ {
+  "codigo": "LAPAZ_27",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "27",
+  "grupo": "Juzgados Mixtos de Paz",
+  "juzgado": "Juzgado Mixto de Paz de San Antonio (Civil y Familiar)"
+ },
+ {
+  "codigo": "LAPAZ_270",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "270",
+  "grupo": "Juzgados Mixtos de Paz",
+  "juzgado": "Juzgado Mixto de Paz de San Antonio (Penal)"
+ },
+ {
+  "codigo": "LAPAZ_29",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "29",
+  "grupo": "Juzgados Mixtos de Paz",
+  "juzgado": "Juzgado Mixto de Paz de Todos Santos (Civil y Familiar)"
+ },
+ {
+  "codigo": "LAPAZ_290",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "290",
+  "grupo": "Juzgados Mixtos de Paz",
+  "juzgado": "Juzgado Mixto de Paz de Todos Santos (Penal)"
+ },
+ {
+  "codigo": "LAPAZ_52",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "52",
+  "grupo": "Salas Civiles y de Justicia Administrativa",
+  "juzgado": "Primera Sala Unitaria en Materia Civil"
+ },
+ {
+  "codigo": "LAPAZ_53",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "53",
+  "grupo": "Salas Civiles y de Justicia Administrativa",
+  "juzgado": "Segunda Sala Unitaria en Materia Civil"
+ },
+ {
+  "codigo": "LAPAZ_55",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "55",
+  "grupo": "Salas Civiles y de Justicia Administrativa",
+  "juzgado": "Tercera Sala Unitaria Civil y de Justicia Administrativa (Materia Civil)"
+ },
+ {
+  "codigo": "LAPAZ_550",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "550",
+  "grupo": "Salas Civiles y de Justicia Administrativa",
+  "juzgado": "Tercera Sala Unitaria Civil y de Justicia Administrativa (Materia Administrativa)"
+ },
+ {
+  "codigo": "LAPAZ_50",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "50",
+  "grupo": "Salas Penales",
+  "juzgado": "Primera Sala Unitaria Penal (Tradicional)"
+ },
+ {
+  "codigo": "LAPAZ_500",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "500",
+  "grupo": "Salas Penales",
+  "juzgado": "Primera Sala Unitaria Penal (Acusatorio)"
+ },
+ {
+  "codigo": "LAPAZ_51",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "51",
+  "grupo": "Salas Penales",
+  "juzgado": "Segunda Sala Unitaria Penal (Tradicional)"
+ },
+ {
+  "codigo": "LAPAZ_510",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "510",
+  "grupo": "Salas Penales",
+  "juzgado": "Segunda Sala Unitaria Penal (Acusatorio)"
+ },
+ {
+  "codigo": "LAPAZ_59",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "59",
+  "grupo": "Salas Penales",
+  "juzgado": "Tercera Sala Unitaria Penal (Tradicional)"
+ },
+ {
+  "codigo": "LAPAZ_590",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "590",
+  "grupo": "Salas Penales",
+  "juzgado": "Tercera Sala Unitaria Penal (Acusatorio)"
+ },
+ {
+  "codigo": "LAPAZ_58",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "58",
+  "grupo": "Tercera Sala Unitaria en Materia Penal",
+  "juzgado": "Sistema Penal Acusatorio Especializado en Justicia Penal para Adolescentes"
+ },
+ {
+  "codigo": "LAPAZ_54",
+  "municipio": "rbLaPaz",
+  "municipio_nombre": "La Paz",
+  "valor": "54",
+  "grupo": "Tercera Sala Unitaria en Materia Penal",
+  "juzgado": "Sistema Mixto o Tradicional Especializado en Justicia Penal para Adolescentes"
+ },
+ {
+  "codigo": "LOSCABOS_71",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "71",
+  "grupo": "Laboral",
+  "juzgado": "Tribunal Laboral de San José del Cabo"
+ },
+ {
+  "codigo": "LOSCABOS_72",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "72",
+  "grupo": "Laboral",
+  "juzgado": "Tribunal Laboral de Cabo San Lucas"
+ },
+ {
+  "codigo": "LOSCABOS_12",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "12",
+  "grupo": "Civil",
+  "juzgado": "Juzgado Primero de Primera Instancia del Ramo Civil de Cabo San Lucas"
+ },
+ {
+  "codigo": "LOSCABOS_13",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "13",
+  "grupo": "Civil",
+  "juzgado": "Juzgado Segundo de Primera Instancia del Ramo Civil de Cabo San Lucas"
+ },
+ {
+  "codigo": "LOSCABOS_15",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "15",
+  "grupo": "Civil",
+  "juzgado": "Juzgado Primero de Primera Instancia del Ramo Civil de San José del Cabo"
+ },
+ {
+  "codigo": "LOSCABOS_16",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "16",
+  "grupo": "Civil",
+  "juzgado": "Juzgado Segundo de Primera Instancia del Ramo Civil de San José del Cabo"
+ },
+ {
+  "codigo": "LOSCABOS_25",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "25",
+  "grupo": "Familiar",
+  "juzgado": "Juzgado de Primera Instancia del Ramo Familiar de Cabo San Lucas"
+ },
+ {
+  "codigo": "LOSCABOS_26",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "26",
+  "grupo": "Familiar",
+  "juzgado": "Juzgado de Primera Instancia del Ramo Familiar de San José del Cabo"
+ },
+ {
+  "codigo": "LOSCABOS_14",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "14",
+  "grupo": "Penal",
+  "juzgado": "Juzgado de Primera Instancia de Cabo San Lucas en el Ramo Penal"
+ },
+ {
+  "codigo": "LOSCABOS_17",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "17",
+  "grupo": "Penal",
+  "juzgado": "Juzgado Primero de Primera Instancia de San José del Cabo en el Ramo Penal"
+ },
+ {
+  "codigo": "LOSCABOS_18",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "18",
+  "grupo": "Penal",
+  "juzgado": "Juzgado de Primera Instancia de San José del Cabo en el Ramo Penal"
+ },
+ {
+  "codigo": "LOSCABOS_33",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "33",
+  "grupo": "Penal",
+  "juzgado": "Juzgado de Sistema Penal Acusatorio Cabo San Lucas"
+ },
+ {
+  "codigo": "LOSCABOS_32",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "32",
+  "grupo": "Penal",
+  "juzgado": "Juzgado de Sistema Penal Acusatorio San José del Cabo"
+ },
+ {
+  "codigo": "LOSCABOS_28",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "28",
+  "grupo": "Juzgados Mixtos de Paz",
+  "juzgado": "Juzgado Mixto de Paz de Santiago (Civil y Familiar)"
+ },
+ {
+  "codigo": "LOSCABOS_280",
+  "municipio": "rbLosCabos",
+  "municipio_nombre": "Los Cabos",
+  "valor": "280",
+  "grupo": "Juzgados Mixtos de Paz",
+  "juzgado": "Juzgado Mixto de Paz de Santiago (Penal)"
+ },
+ {
+  "codigo": "COMONDU_73",
+  "municipio": "rbComondu",
+  "municipio_nombre": "Comondú",
+  "valor": "73",
+  "grupo": "Laboral",
+  "juzgado": "Tribunal Laboral del Partido Judicial de Comondú, con residencia en Ciudad Constitución, Baja California Sur"
+ },
+ {
+  "codigo": "COMONDU_21",
+  "municipio": "rbComondu",
+  "municipio_nombre": "Comondú",
+  "valor": "21",
+  "grupo": "Juzgados Mixtos de Primera Instancia",
+  "juzgado": "Juzgado Primero Mixto de Primera Instancia del Partido Judicial de Comondú en el Ramo Civil y Familiar"
+ },
+ {
+  "codigo": "COMONDU_210",
+  "municipio": "rbComondu",
+  "municipio_nombre": "Comondú",
+  "valor": "210",
+  "grupo": "Juzgados Mixtos de Primera Instancia",
+  "juzgado": "Juzgado Primero Mixto de Primera Instancia del Partido Judicial de Comondú en el Ramo Penal"
+ },
+ {
+  "codigo": "COMONDU_20",
+  "municipio": "rbComondu",
+  "municipio_nombre": "Comondú",
+  "valor": "20",
+  "grupo": "Juzgados Mixtos de Primera Instancia",
+  "juzgado": "Juzgado Segundo Mixto de Primera Instancia del Partido Judicial de Comondú en el Ramo Civil y Familiar"
+ },
+ {
+  "codigo": "COMONDU_200",
+  "municipio": "rbComondu",
+  "municipio_nombre": "Comondú",
+  "valor": "200",
+  "grupo": "Juzgados Mixtos de Primera Instancia",
+  "juzgado": "Juzgado Segundo Mixto de Primera Instancia del Partido Judicial de Comondú en el Ramo Penal"
+ },
+ {
+  "codigo": "COMONDU_34",
+  "municipio": "rbComondu",
+  "municipio_nombre": "Comondú",
+  "valor": "34",
+  "grupo": "Penal Acusatorio",
+  "juzgado": "Juzgado de Sistema Penal Acusatorio Comondú"
+ },
+ {
+  "codigo": "LORETO_74",
+  "municipio": "rbLoreto",
+  "municipio_nombre": "Loreto",
+  "valor": "74",
+  "grupo": "Laboral",
+  "juzgado": "Tribunal Laboral del Partido Judicial de Loreto, con residencia en Loreto, Baja California Sur"
+ },
+ {
+  "codigo": "LORETO_22",
+  "municipio": "rbLoreto",
+  "municipio_nombre": "Loreto",
+  "valor": "22",
+  "grupo": "Juzgados Mixtos de Primera Instancia",
+  "juzgado": "Juzgado Mixto de Primera Instancia del Partido Judicial de Loreto en el Ramo Civil y Familiar"
+ },
+ {
+  "codigo": "LORETO_220",
+  "municipio": "rbLoreto",
+  "municipio_nombre": "Loreto",
+  "valor": "220",
+  "grupo": "Juzgados Mixtos de Primera Instancia",
+  "juzgado": "Juzgado Mixto de Primera Instancia del Partido Judicial de Loreto en el Ramo Penal"
+ },
+ {
+  "codigo": "LORETO_35",
+  "municipio": "rbLoreto",
+  "municipio_nombre": "Loreto",
+  "valor": "35",
+  "grupo": "Penal Acusatorio",
+  "juzgado": "Juzgado de Sistema Penal Acusatorio Loreto"
+ },
+ {
+  "codigo": "MULEGE_75",
+  "municipio": "rbMulege",
+  "municipio_nombre": "Mulegé",
+  "valor": "75",
+  "grupo": "Laboral",
+  "juzgado": "Tribunal Laboral del Partido Judicial de Mulegé, con residencia en Santa Rosalía, Baja California Sur"
+ },
+ {
+  "codigo": "MULEGE_23",
+  "municipio": "rbMulege",
+  "municipio_nombre": "Mulegé",
+  "valor": "23",
+  "grupo": "Juzgados Mixtos de Primera Instancia",
+  "juzgado": "Juzgado Mixto de Primera Instancia de Santa Rosalía del Partido Judicial de Mulegé en el Ramo Civil y Familiar"
+ },
+ {
+  "codigo": "MULEGE_230",
+  "municipio": "rbMulege",
+  "municipio_nombre": "Mulegé",
+  "valor": "230",
+  "grupo": "Juzgados Mixtos de Primera Instancia",
+  "juzgado": "Juzgado Mixto de Primera Instancia de Santa Rosalía del Partido Judicial de Mulegé en el Ramo Penal"
+ },
+ {
+  "codigo": "MULEGE_24",
+  "municipio": "rbMulege",
+  "municipio_nombre": "Mulegé",
+  "valor": "24",
+  "grupo": "Juzgados Mixtos de Primera Instancia",
+  "juzgado": "Juzgado Mixto de Primera Instancia de Guerrero Negro del Partido Judicial de Mulegé en el Ramo Civil y Familiar"
+ },
+ {
+  "codigo": "MULEGE_240",
+  "municipio": "rbMulege",
+  "municipio_nombre": "Mulegé",
+  "valor": "240",
+  "grupo": "Juzgados Mixtos de Primera Instancia",
+  "juzgado": "Juzgado Mixto de Primera Instancia de Guerrero Negro del Partido Judicial de Mulegé en el Ramo Penal"
+ },
+ {
+  "codigo": "MULEGE_36",
+  "municipio": "rbMulege",
+  "municipio_nombre": "Mulegé",
+  "valor": "36",
+  "grupo": "Penal Acusatorio",
+  "juzgado": "Juzgado de Sistema Penal Acusatorio Santa Rosalía"
+ },
+ {
+  "codigo": "MULEGE_37",
+  "municipio": "rbMulege",
+  "municipio_nombre": "Mulegé",
+  "valor": "37",
+  "grupo": "Penal Acusatorio",
+  "juzgado": "Juzgado de Sistema Penal Acusatorio Guerrero Negro"
+ }
+]

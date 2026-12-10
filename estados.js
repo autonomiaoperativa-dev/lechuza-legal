@@ -18,6 +18,7 @@ import * as tlaxcala from './tlaxcala.js';
 import * as puebla from './puebla.js';
 import * as veracruz from './veracruz.js';
 import * as guerrero from './guerrero.js';
+import * as bcs from './bcs.js';
 
 const enlace = (url, texto) => `<a href="${url}" target="_blank" rel="noopener">${texto}</a>`;
 
@@ -46,6 +47,7 @@ export const EXTRA = [
   { m: veracruz }, // datos de pantalla en veracruz.js (META)
   { m: guerrero }, // datos de pantalla en guerrero.js (META)
   { m: chihuahua }, // datos de pantalla en chihuahua.js (META)
+  { m: bcs }, // datos de pantalla en bcs.js (META)
   { m: yucatan }, // datos de pantalla en yucatan.js (META)
   { m: sonora }, // datos de pantalla en sonora.js (META)
 ].map((x) => ({ ...x, ...(x.m.META || {}) }));
