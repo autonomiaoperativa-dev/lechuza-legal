@@ -1,0 +1,338 @@
+[
+ {
+  "codigo": "3",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 1,
+  "distrito_nombre": "ACAYUCAN"
+ },
+ {
+  "codigo": "446",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA DE PROCESO Y PROCEDIMIENTO PENAL ORAL",
+  "distrito": 6,
+  "distrito_nombre": "CHICONTEPEC"
+ },
+ {
+  "codigo": "4",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA",
+  "distrito": 6,
+  "distrito_nombre": "CHICONTEPEC"
+ },
+ {
+  "codigo": "6",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 2,
+  "distrito_nombre": "COATEPEC"
+ },
+ {
+  "codigo": "7",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 3,
+  "distrito_nombre": "COATZACOALCOS"
+ },
+ {
+  "codigo": "387",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 3,
+  "distrito_nombre": "COATZACOALCOS"
+ },
+ {
+  "codigo": "9",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA EN MATERIAL PENAL TRADICIONAL",
+  "distrito": 3,
+  "distrito_nombre": "COATZACOALCOS"
+ },
+ {
+  "codigo": "13",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA CIVIL, CON RESIDENCIA EN MINATITLAN",
+  "distrito": 3,
+  "distrito_nombre": "COATZACOALCOS"
+ },
+ {
+  "codigo": "389",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 3,
+  "distrito_nombre": "COATZACOALCOS"
+ },
+ {
+  "codigo": "11",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 3,
+  "distrito_nombre": "COATZACOALCOS"
+ },
+ {
+  "codigo": "390",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR, CON RESIDENCIA  MINATITLAN",
+  "distrito": 3,
+  "distrito_nombre": "COATZACOALCOS"
+ },
+ {
+  "codigo": "20",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 4,
+  "distrito_nombre": "CÓRDOBA"
+ },
+ {
+  "codigo": "391",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 4,
+  "distrito_nombre": "CÓRDOBA"
+ },
+ {
+  "codigo": "24",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 5,
+  "distrito_nombre": "COSAMALOAPAN"
+ },
+ {
+  "codigo": "447",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE PROCESO Y PROCEDIMIENTO PENAL ORAL",
+  "distrito": 5,
+  "distrito_nombre": "COSAMALOAPAN"
+ },
+ {
+  "codigo": "21",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA CIVIL, CON RESIDENCIA EN TIERRA BLANCA",
+  "distrito": 5,
+  "distrito_nombre": "COSAMALOAPAN"
+ },
+ {
+  "codigo": "25",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA",
+  "distrito": 7,
+  "distrito_nombre": "HUATUSCO"
+ },
+ {
+  "codigo": "26",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA",
+  "distrito": 8,
+  "distrito_nombre": "HUAYACOCOTLA"
+ },
+ {
+  "codigo": "142",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 9,
+  "distrito_nombre": "JALACINGO"
+ },
+ {
+  "codigo": "30",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 10,
+  "distrito_nombre": "MISANTLA"
+ },
+ {
+  "codigo": "28",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA CIVIL, CON RESIDENCIA EN MARTINEZ DE  TORRE",
+  "distrito": 10,
+  "distrito_nombre": "MISANTLA"
+ },
+ {
+  "codigo": "34",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 11,
+  "distrito_nombre": "ORIZABA"
+ },
+ {
+  "codigo": "31",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 11,
+  "distrito_nombre": "ORIZABA"
+ },
+ {
+  "codigo": "35",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 11,
+  "distrito_nombre": "ORIZABA"
+ },
+ {
+  "codigo": "37",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA",
+  "distrito": 12,
+  "distrito_nombre": "OZULUAMA"
+ },
+ {
+  "codigo": "40",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL, CON COMPETENCIA EN MATERIA PENAL TRADICIONAL",
+  "distrito": 13,
+  "distrito_nombre": "PANUCO"
+ },
+ {
+  "codigo": "43",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 14,
+  "distrito_nombre": "PAPANTLA"
+ },
+ {
+  "codigo": "47",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 15,
+  "distrito_nombre": "POZA RICA"
+ },
+ {
+  "codigo": "44",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 15,
+  "distrito_nombre": "POZA RICA"
+ },
+ {
+  "codigo": "444",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA CIVIL, CON COMPETENCIA EN MATERIA PENAL TRADICIONAL",
+  "distrito": 15,
+  "distrito_nombre": "POZA RICA"
+ },
+ {
+  "codigo": "379",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 15,
+  "distrito_nombre": "POZA RICA"
+ },
+ {
+  "codigo": "381",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 15,
+  "distrito_nombre": "POZA RICA"
+ },
+ {
+  "codigo": "51",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 16,
+  "distrito_nombre": "SAN ÁNDRES TUXTLA"
+ },
+ {
+  "codigo": "443",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR, CON  RESIDENCIA EN ISLA",
+  "distrito": 16,
+  "distrito_nombre": "SAN ÁNDRES TUXTLA"
+ },
+ {
+  "codigo": "50",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA EN MATERIA PENAL TRADICIONAL",
+  "distrito": 16,
+  "distrito_nombre": "SAN ÁNDRES TUXTLA"
+ },
+ {
+  "codigo": "52",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA",
+  "distrito": 17,
+  "distrito_nombre": "TANTOYUCA"
+ },
+ {
+  "codigo": "55",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 18,
+  "distrito_nombre": "TUXPAN"
+ },
+ {
+  "codigo": "409",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 18,
+  "distrito_nombre": "TUXPAN"
+ },
+ {
+  "codigo": "411",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ"
+ },
+ {
+  "codigo": "63",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ"
+ },
+ {
+  "codigo": "372",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ"
+ },
+ {
+  "codigo": "60",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA EN MATERIA PENAL TRADICIONAL, C RESIDENCIA EN MEDELLÍN DE BRAVO",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ"
+ },
+ {
+  "codigo": "418",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA MERCANTIL, CON RESIDENCIA EN CIUD JUDICIAL CARDEL",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ"
+ },
+ {
+  "codigo": "57",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ"
+ },
+ {
+  "codigo": "373",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ"
+ },
+ {
+  "codigo": "65",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ"
+ },
+ {
+  "codigo": "410",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 19,
+  "distrito_nombre": "VERACRUZ"
+ },
+ {
+  "codigo": "413",
+  "juzgado": "JUZGADO CUARTO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA"
+ },
+ {
+  "codigo": "72",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA"
+ },
+ {
+  "codigo": "371",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA"
+ },
+ {
+  "codigo": "70",
+  "juzgado": "JUZGADO PRIMERO DE PRIMERA INSTANCIA EN MATERIA PENAL TRADICIONAL, CON COMPETENCIA EN MATERIA FAMILIAR, CON RESIDENCIA EN CIUDAD JUDICIAL NAOLINCO",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA"
+ },
+ {
+  "codigo": "68",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA"
+ },
+ {
+  "codigo": "370",
+  "juzgado": "JUZGADO SEGUNDO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA"
+ },
+ {
+  "codigo": "417",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA CIVIL",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA"
+ },
+ {
+  "codigo": "412",
+  "juzgado": "JUZGADO TERCERO DE PRIMERA INSTANCIA DE JUSTICIA FAMILIAR",
+  "distrito": 20,
+  "distrito_nombre": "XALAPA"
+ },
+ {
+  "codigo": "77",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA",
+  "distrito": 21,
+  "distrito_nombre": "ZONGOLICA"
+ }
+]
