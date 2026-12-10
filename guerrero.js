@@ -27,7 +27,7 @@ export async function catalogo() {
   if (CATALOGO) return CATALOGO;
   const lista = await leerCatalogo('guerrero_juzgados.json');
   POR_CODIGO = new Map(lista.map((j) => [PREFIJO + j.codigo, j]));
-  CATALOGO = lista.map((j) => ({ materia_id: 1400, materia: MATERIA[j.ramo] || 'Guerrero · Otros', juzgado: bonito(j.juzgado.replace(/^[-s]+/, ''), ACENTOS), codigo: PREFIJO + j.codigo, estado: ESTADO }))
+  CATALOGO = lista.map((j) => ({ materia_id: 1400, materia: MATERIA[j.ramo] || 'Guerrero · Otros', juzgado: bonito(j.juzgado.replace(/^[-\s]+/, ''), ACENTOS), codigo: PREFIJO + j.codigo, estado: ESTADO }))
     .sort((a, b) => ORDEN.indexOf(a.materia) - ORDEN.indexOf(b.materia) || a.juzgado.localeCompare(b.juzgado, 'es'));
   return CATALOGO;
 }
