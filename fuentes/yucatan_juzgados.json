@@ -1,0 +1,170 @@
+[
+ {
+  "codigo": "211",
+  "juzgado": "JUZGADO QUINTO CIVIL"
+ },
+ {
+  "codigo": "101",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR"
+ },
+ {
+  "codigo": "201",
+  "juzgado": "JUZGADO PRIMERO MERCANTIL"
+ },
+ {
+  "codigo": "202",
+  "juzgado": "JUZGADO SEGUNDO MERCANTIL"
+ },
+ {
+  "codigo": "203",
+  "juzgado": "JUZGADO TERCERO MERCANTIL"
+ },
+ {
+  "codigo": "210",
+  "juzgado": "JUZGADO CUARTO MERCANTIL"
+ },
+ {
+  "codigo": "205",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "206",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "207",
+  "juzgado": "JUZGADO TERCERO CIVIL"
+ },
+ {
+  "codigo": "209",
+  "juzgado": "JUZGADO CUARTO CIVIL"
+ },
+ {
+  "codigo": "116",
+  "juzgado": "JUZGADO DECIMOSEGUNDO DE ORALIDAD FAMILIAR 1° DJE"
+ },
+ {
+  "codigo": "117",
+  "juzgado": "JUZGADO DECIMOTERCERO DE ORALIDAD FAMILIAR 1° DJE"
+ },
+ {
+  "codigo": "111",
+  "juzgado": "JUZGADO OCTAVO DE ORALIDAD FAMILIAR 1° DJE (matutino y vespertino)"
+ },
+ {
+  "codigo": "112",
+  "juzgado": "JUZGADO NOVENO DE ORALIDAD FAMILIAR 1° DJE (matutino y vespertino)"
+ },
+ {
+  "codigo": "113",
+  "juzgado": "JUZGADO DÉCIMO DE ORALIDAD FAMILIAR 1° DJE (matutino y vespertino)"
+ },
+ {
+  "codigo": "606",
+  "juzgado": "JUZG 2° MIXTO DE LO CIVIL Y MERC. 1° DJE UMÁN-YUC"
+ },
+ {
+  "codigo": "115",
+  "juzgado": "JUZGADO DECIMOPRIMERO DE ORALIDAD FAMILIAR 1° DJE"
+ },
+ {
+  "codigo": "607",
+  "juzgado": "JUZG 4° MIXTO DE LO CIVIL Y MERC. 1° DJE KANASÍN"
+ },
+ {
+  "codigo": "208",
+  "juzgado": "JUZGADO PRIMERO DE ORALIDAD EN MATERIA MERCANTIL 1"
+ },
+ {
+  "codigo": "105",
+  "juzgado": "JUZGADO PRIMERO DE ORALIDAD FAMILIAR 1 DJE"
+ },
+ {
+  "codigo": "106",
+  "juzgado": "JUZGADO SEGUNDO DE ORALIDAD FAMILIAR 1 DJE"
+ },
+ {
+  "codigo": "107",
+  "juzgado": "JUZGADO TERCERO DE ORALIDAD FAMILIAR 1DJE"
+ },
+ {
+  "codigo": "108",
+  "juzgado": "JUZGADO CUARTO DE ORALIDAD FAMILIAR 1DJE"
+ },
+ {
+  "codigo": "109",
+  "juzgado": "JUZGADO QUINTO DE ORALIDAD FAMILIAR 1DJE"
+ },
+ {
+  "codigo": "110",
+  "juzgado": "JUZGADO SEXTO DE ORALIDAD FAMILIAR 1DJE"
+ },
+ {
+  "codigo": "114",
+  "juzgado": "JUZGADO SEPTIMO DE ORALIDAD FAMILIAR DEL 1 DJE"
+ },
+ {
+  "codigo": "602",
+  "juzgado": "JUZG.1° FAM. PROCED. ESCRIT Y ORALES 1°DJE-UMÁN"
+ },
+ {
+  "codigo": "302",
+  "juzgado": "JUZG. 2° MIXTO CIVIL, FAM Y MERC. 3°DJE-TIZ. YUC."
+ },
+ {
+  "codigo": "402",
+  "juzgado": "JUZG. 2º MIXTO CIV., FAM Y MERC. 2º DJE -TICUL."
+ },
+ {
+  "codigo": "603",
+  "juzgado": "JUZG.3º MIXTO CIVIL, FAM Y MERC. 1º DJE-MOTUL.YUC"
+ },
+ {
+  "codigo": "605",
+  "juzgado": "JUZG. 5º MIXTO CIVIL, FAM.Y MERC. 1ºDJE-IZAMAL,YUC"
+ },
+ {
+  "codigo": "601",
+  "juzgado": "JUZG. 1° MIXTO CIVIL, FAM Y MERC. 1° DJE-PROGRESO"
+ },
+ {
+  "codigo": "604",
+  "juzgado": "JUZG.2° FAM. PROC. ESCRIT Y ORALES 1°DJE-KANASÍN"
+ },
+ {
+  "codigo": "401",
+  "juzgado": "JUZGADO 1º MIXTO CIV., FAM Y MERC 2ºDJE-TEKAX,"
+ },
+ {
+  "codigo": "301",
+  "juzgado": "JUZG. 1° MIXTO CIV., FAM. Y MERC.3°DJE-VALLADOLID"
+ },
+ {
+  "codigo": "015",
+  "juzgado": "SALA COLEGIADA CIVIL Y FAMILIAR DEL TSJ"
+ },
+ {
+  "codigo": "016",
+  "juzgado": "PRIMERA SALA COLEGIADA PENAL Y CIVIL DEL TSJ"
+ },
+ {
+  "codigo": "017",
+  "juzgado": "SALA COLEGIADA MERCANTIL, EXTINCIÓN DE DOMINIO Y L"
+ },
+ {
+  "codigo": "191",
+  "juzgado": "TRIBUNAL PRIMERO LABORAL DEL PODER JUDICIAL DEL ESTADO"
+ },
+ {
+  "codigo": "218",
+  "juzgado": "TRIBUNAL TERCERO LABORAL DEL PODER JUDICIAL DEL ES"
+ },
+ {
+  "codigo": "199",
+  "juzgado": "TRIBUNAL SEGUNDO LABORAL DEL PODER JUDICIAL DEL ES"
+ },
+ {
+  "codigo": "195",
+  "juzgado": "SEGUNDA SALA COLEGIADA PENAL Y CIVIL DEL TSJ"
+ }
+]
