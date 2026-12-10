@@ -28,7 +28,7 @@ const vivo = (lock) => {
 };
 // Terminó de verdad: la última vuelta cubrió hasta la fecha objetivo y ya casi no quedaba nada pendiente
 // (lo poco que queda son juzgados que el sitio oficial siempre rechaza).
-const terminada = (e) => e && !e.corriendo && e.desde <= conf.desde_objetivo && e.hechas >= e.pendientes_al_inicio &&
+const terminada = (e, d) => e && !e.corriendo && e.desde <= (d.desde || conf.desde_objetivo) && e.hechas >= e.pendientes_al_inicio &&
   e.pendientes_al_inicio <= Math.max(100, 0.02 * (e.total_rango || 0));
 
 // Estados con descargador genérico: solo traen "modulo" (aguascalientes, durango...)
@@ -36,7 +36,7 @@ for (const d of conf.descargas) {
   if (!d.modulo) continue;
   d.nombre ||= d.modulo;
   d.bat ||= 'DESCARGAR ESTADO.bat';
-  d.arg = d.modulo;
+  d.arg = d.desde ? `${d.modulo} ${d.desde}` : d.modulo;
   d.estado ||= `indexar_estado_${d.modulo}.json`;
   d.lock ||= `indexar-${d.modulo}.lock`;
 }
@@ -47,7 +47,7 @@ for (const d of conf.descargas) {
   const pid = vivo(d.lock);
   if (pid) { corriendo++; continue; }
   const e = leer(d.estado);
-  if (terminada(e)) {
+  if (terminada(e, d)) {
     memoria.listas[d.nombre] = new Date().toISOString();
     log(`${d.nombre}: descarga de 10 años terminada; ya no se vuelve a abrir (la actualización diaria la mantiene al día).`);
     continue;

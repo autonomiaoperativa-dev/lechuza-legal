@@ -62,7 +62,7 @@ export function normExpediente(s) {
   return m ? `${parseInt(m[1], 10)}/${m[2]}` : null;
 }
 
-async function pdfATexto(buf) {
+export async function pdfATexto(buf) {
   const doc = await pdfjs.getDocument({ data: new Uint8Array(buf), useSystemFonts: true, isEvalSupported: false, verbosity: 0 }).promise;
   let texto = '';
   for (let p = 1; p <= doc.numPages; p++) {

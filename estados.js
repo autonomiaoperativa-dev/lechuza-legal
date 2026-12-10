@@ -8,6 +8,7 @@ import * as zacatecas from './zacatecas.js';
 import * as tamaulipas from './tamaulipas.js';
 import * as aguascalientes from './aguascalientes.js';
 import * as nayarit from './nayarit.js';
+import * as durango from './durango.js';
 
 const enlace = (url, texto) => `<a href="${url}" target="_blank" rel="noopener">${texto}</a>`;
 
@@ -28,6 +29,7 @@ export const EXTRA = [
   { m: jalisco, km: 296, inicial: 'JAL-C01', abierto: 'Jalisco · Guadalajara · Civiles', edictos: 'Periódico Oficial "El Estado de Jalisco"',
     fuente: `Fuente oficial: ${enlace('https://cjj.gob.mx/bulletin', 'Consejo de la Judicatura del Estado de Jalisco (Ciudad Judicial)')}: Guadalajara, resto del estado y penal oral. Los juzgados laborales no se incluyen (el sitio pide usuario y contraseña).` },
   { m: nayarit }, // datos de pantalla en nayarit.js (META)
+  { m: durango }, // datos de pantalla en durango.js (META)
 ].map((x) => ({ ...x, ...(x.m.META || {}) }));
 
 export const MODULOS = EXTRA.map((x) => x.m);
@@ -35,8 +37,8 @@ export const fuenteDe = (codigo) => MODULOS.find((F) => F.es(codigo));
 export const estadoDeCodigo = (codigo) => fuenteDe(String(codigo || ''))?.ESTADO || 'SLP';
 export const prefijos = () => MODULOS.flatMap((F) => Object.values(F.GRUPOS).map((g) => g.prefijo));
 // Códigos válidos: SLP (sin guion) o prefijo de un estado registrado + clave del juzgado
-export const codigoValido = (c) => typeof c === 'string' && /^[A-Z0-9-]{1,16}$/.test(c) &&
-  (/^[A-Z0-9]{1,6}$/.test(c) || prefijos().some((p) => c.startsWith(p) && /^[A-Z0-9_]{1,10}$/.test(c.slice(p.length))));
+export const codigoValido = (c) => typeof c === 'string' && /^[A-Z0-9-]{1,28}$/.test(c) &&
+  (/^[A-Z0-9]{1,6}$/.test(c) || prefijos().some((p) => c.startsWith(p) && /^[A-Z0-9_]{1,22}$/.test(c.slice(p.length))));
 export const urlLista = (codigo, fecha, pdfUrlSlp) => { const F = fuenteDe(codigo); return F ? (F.urlLista ? F.urlLista(codigo, fecha) : F.PAGINA) : pdfUrlSlp(codigo, fecha); };
 export const nombreDe = (clave) => (clave === 'SLP' ? SLP.nombre_largo : (EXTRA.find((x) => x.m.ESTADO === clave)?.m.ESTADO || clave));
 

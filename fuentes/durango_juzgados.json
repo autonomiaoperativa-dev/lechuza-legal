@@ -1,0 +1,248 @@
+[
+ {
+  "codigo": "aux1",
+  "nombre": "Auxiliar Primero",
+  "sede": "durango",
+  "grupo": "Auxiliares"
+ },
+ {
+  "codigo": "aux2",
+  "nombre": "Auxiliar Segundo",
+  "sede": "durango",
+  "grupo": "Auxiliares"
+ },
+ {
+  "codigo": "civ2",
+  "nombre": "Civil Segundo",
+  "sede": "durango",
+  "grupo": "Civiles"
+ },
+ {
+  "codigo": "civ3",
+  "nombre": "Civil Tercero",
+  "sede": "durango",
+  "grupo": "Civiles"
+ },
+ {
+  "codigo": "civ4",
+  "nombre": "Civil Cuarto",
+  "sede": "durango",
+  "grupo": "Civiles"
+ },
+ {
+  "codigo": "fam1",
+  "nombre": "Familiar Primero",
+  "sede": "durango",
+  "grupo": "Familiares"
+ },
+ {
+  "codigo": "fam2",
+  "nombre": "Familiar Segundo",
+  "sede": "durango",
+  "grupo": "Familiares"
+ },
+ {
+  "codigo": "fam3",
+  "nombre": "Familiar Tercero",
+  "sede": "durango",
+  "grupo": "Familiares"
+ },
+ {
+  "codigo": "fam4",
+  "nombre": "Familiar Cuarto",
+  "sede": "durango",
+  "grupo": "Familiares"
+ },
+ {
+  "codigo": "fam5",
+  "nombre": "Familiar Quinto",
+  "sede": "durango",
+  "grupo": "Familiares"
+ },
+ {
+  "codigo": "mer1",
+  "nombre": "Mercantil Primero",
+  "sede": "durango",
+  "grupo": "Mercantiles"
+ },
+ {
+  "codigo": "mer2",
+  "nombre": "Mercantil Segundo",
+  "sede": "durango",
+  "grupo": "Mercantiles"
+ },
+ {
+  "codigo": "mer3",
+  "nombre": "Mercantil Tercero",
+  "sede": "durango",
+  "grupo": "Mercantiles"
+ },
+ {
+  "codigo": "merOral",
+  "nombre": "Oral Mercantil",
+  "sede": "durango",
+  "grupo": "Mercantiles"
+ },
+ {
+  "codigo": "seccc",
+  "nombre": "Secretaría Civil Colegiada",
+  "sede": "durango",
+  "grupo": "Secretaría Civil"
+ },
+ {
+  "codigo": "seccu",
+  "nombre": "Secretaría Civil Unitaria",
+  "sede": "durango",
+  "grupo": "Secretaría Civil"
+ },
+ {
+  "codigo": "cjmf1",
+  "nombre": "CJM Familiar 1",
+  "sede": "durango",
+  "grupo": "CJM"
+ },
+ {
+  "codigo": "cjmf2",
+  "nombre": "CJM Familiar 2",
+  "sede": "durango",
+  "grupo": "CJM"
+ },
+ {
+  "codigo": "tribl",
+  "nombre": "Tribunal de Justicia Laboral",
+  "sede": "durango",
+  "grupo": "Laboral"
+ },
+ {
+  "codigo": "triblAdj",
+  "nombre": "Tribunal de Justicia Laboral Adjunto",
+  "sede": "durango",
+  "grupo": "Laboral"
+ },
+ {
+  "codigo": "Civ1GP",
+  "nombre": "Civil Primero Gómez Palacio",
+  "sede": "gomez-lerdo",
+  "grupo": "Civiles — Gómez Palacio"
+ },
+ {
+  "codigo": "Civ2GP",
+  "nombre": "Civil Segundo Gómez Palacio",
+  "sede": "gomez-lerdo",
+  "grupo": "Civiles — Gómez Palacio"
+ },
+ {
+  "codigo": "Fam1GP",
+  "nombre": "Familiar Primero Gómez Palacio",
+  "sede": "gomez-lerdo",
+  "grupo": "Familiares — Gómez Palacio"
+ },
+ {
+  "codigo": "Fam2GP",
+  "nombre": "Familiar Segundo Gómez Palacio",
+  "sede": "gomez-lerdo",
+  "grupo": "Familiares — Gómez Palacio"
+ },
+ {
+  "codigo": "AuxMixtoGP",
+  "nombre": "Civil y Mercantil",
+  "sede": "gomez-lerdo",
+  "grupo": "Tercero Familiar y Auxiliar"
+ },
+ {
+  "codigo": "Fam3GP",
+  "nombre": "Familiar",
+  "sede": "gomez-lerdo",
+  "grupo": "Tercero Familiar y Auxiliar"
+ },
+ {
+  "codigo": "secccGP",
+  "nombre": "Secretaría Civil Colegiada",
+  "sede": "gomez-lerdo",
+  "grupo": "Secretaría Civil — Gómez Palacio"
+ },
+ {
+  "codigo": "seccuGP",
+  "nombre": "Secretaría Civil Unitaria",
+  "sede": "gomez-lerdo",
+  "grupo": "Secretaría Civil — Gómez Palacio"
+ },
+ {
+  "codigo": "triblG",
+  "nombre": "Tribunal de Justicia Laboral",
+  "sede": "gomez-lerdo",
+  "grupo": "Laboral — Gómez Palacio"
+ },
+ {
+  "codigo": "Mixto1Lerdo",
+  "nombre": "Civil Primero Lerdo",
+  "sede": "gomez-lerdo",
+  "grupo": "Civiles — Lerdo"
+ },
+ {
+  "codigo": "Mixto2Lerdo",
+  "nombre": "Civil Segundo Lerdo",
+  "sede": "gomez-lerdo",
+  "grupo": "Civiles — Lerdo"
+ },
+ {
+  "codigo": "canatlan",
+  "nombre": "Canatlán",
+  "sede": "foraneos",
+  "grupo": "Juzgados foráneos"
+ },
+ {
+  "codigo": "nombrededios",
+  "nombre": "Nombre de Dios",
+  "sede": "foraneos",
+  "grupo": "Juzgados foráneos"
+ },
+ {
+  "codigo": "nazas",
+  "nombre": "Nazas",
+  "sede": "foraneos",
+  "grupo": "Juzgados foráneos"
+ },
+ {
+  "codigo": "topia",
+  "nombre": "Topia",
+  "sede": "foraneos",
+  "grupo": "Juzgados foráneos"
+ },
+ {
+  "codigo": "cuencame",
+  "nombre": "Cuencamé",
+  "sede": "foraneos",
+  "grupo": "Juzgados foráneos"
+ },
+ {
+  "codigo": "sanjuandelrio",
+  "nombre": "San Juan del Río",
+  "sede": "foraneos",
+  "grupo": "Juzgados foráneos"
+ },
+ {
+  "codigo": "elsalto",
+  "nombre": "El Salto Pueblo Nuevo",
+  "sede": "foraneos",
+  "grupo": "Juzgados foráneos"
+ },
+ {
+  "codigo": "santamariadeloro",
+  "nombre": "Santa María del Oro",
+  "sede": "foraneos",
+  "grupo": "Juzgados foráneos"
+ },
+ {
+  "codigo": "victoria",
+  "nombre": "Guadalupe Victoria",
+  "sede": "foraneos",
+  "grupo": "Juzgados foráneos"
+ },
+ {
+  "codigo": "santiago",
+  "nombre": "Santiago Papasquiaro",
+  "sede": "foraneos",
+  "grupo": "Juzgados foráneos"
+ }
+]

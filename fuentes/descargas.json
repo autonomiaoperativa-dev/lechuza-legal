@@ -7,6 +7,7 @@
     { "nombre": "zacatecas", "bat": "DESCARGAR TODO ZACATECAS.bat", "estado": "indexar_estado_zacatecas.json", "lock": "indexar-zacatecas.lock" },
     { "nombre": "tamaulipas", "bat": "DESCARGAR TODO TAMAULIPAS.bat", "estado": "indexar_estado_tamaulipas.json", "lock": "indexar-tamaulipas.lock" },
     { "nombre": "jalisco", "bat": "DESCARGAR TODO JALISCO.bat", "estado": "indexar_estado_jalisco.json", "lock": "indexar-jalisco.lock" },
-    { "modulo": "nayarit", "km": 410 }
+    { "modulo": "nayarit", "km": 410 },
+    { "modulo": "durango", "km": 429, "desde": "2026-10-01", "_nota": "el sitio solo guarda unas semanas" }
   ]
 }
