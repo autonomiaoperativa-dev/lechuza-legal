@@ -7,6 +7,7 @@
     { "nombre": "zacatecas", "bat": "DESCARGAR TODO ZACATECAS.bat", "estado": "indexar_estado_zacatecas.json", "lock": "indexar-zacatecas.lock" },
     { "nombre": "tamaulipas", "bat": "DESCARGAR TODO TAMAULIPAS.bat", "estado": "indexar_estado_tamaulipas.json", "lock": "indexar-tamaulipas.lock" },
     { "nombre": "jalisco", "bat": "DESCARGAR TODO JALISCO.bat", "estado": "indexar_estado_jalisco.json", "lock": "indexar-jalisco.lock" },
+    { "modulo": "morelos", "km": 404, "desde": "2019-01-21", "_nota": "el boletín digital empieza en 2019" },
     { "modulo": "nayarit", "km": 410 },
     { "modulo": "durango", "km": 429, "desde": "2026-10-01", "_nota": "el sitio solo guarda unas semanas" },
     { "modulo": "colima", "km": 431, "desde": "2019-06-01", "_nota": "antes de 2020 el sitio no tiene listas" },

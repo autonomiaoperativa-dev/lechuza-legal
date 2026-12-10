@@ -1,0 +1,488 @@
+[
+ {
+  "codigo": "4",
+  "juzgado": "JUZGADO CUARTO FAMILIAR",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "10",
+  "juzgado": "JUZGADO DÉCIMO FAMILIAR",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "39",
+  "juzgado": "JUZGADO ESPECIALIZADO EN ORALIDAD MERCANTIL",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "9",
+  "juzgado": "JUZGADO NOVENO FAMILIAR",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "8",
+  "juzgado": "JUZGADO OCTAVO FAMILIAR",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "1",
+  "juzgado": "JUZGADO PRIMERO CIVIL",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "11",
+  "juzgado": "JUZGADO PRIMERO MENOR EN MATERIA CIVIL Y MERCANTIL",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "5",
+  "juzgado": "JUZGADO QUINTO FAMILIAR",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "2",
+  "juzgado": "JUZGADO SEGUNDO CIVIL",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "12",
+  "juzgado": "JUZGADO SEGUNDO MENOR EN MATERIA CIVIL Y MERCANTIL",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "7",
+  "juzgado": "JUZGADO SÉPTIMO FAMILIAR",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "6",
+  "juzgado": "JUZGADO SEXTO FAMILIAR",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "3",
+  "juzgado": "JUZGADO TERCERO CIVIL",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "13",
+  "juzgado": "JUZGADO ÚNICO EN MATERIA PENAL TRADICIONAL DE PRIMERA INSTANCIA",
+  "area": 1,
+  "area_nombre": "Cuernavaca (1° Distrito)"
+ },
+ {
+  "codigo": "14",
+  "juzgado": "JUZGADO CIVIL DE PRIMERA INSTANCIA DEL SEGUNDO DISTRITO JUDICIAL",
+  "area": 2,
+  "area_nombre": "Tetecala (2° Distrito)"
+ },
+ {
+  "codigo": "15",
+  "juzgado": "JUZGADO CIVIL DE PRIMERA INSTANCIA DEL TERCER DISTRITO JUDICIAL",
+  "area": 3,
+  "area_nombre": "Puente de Ixtla (3° Distrito)"
+ },
+ {
+  "codigo": "16",
+  "juzgado": "JUZGADO MENOR MIXTO DE LA SEGUNDA DEMARCACIÓN",
+  "area": 3,
+  "area_nombre": "Puente de Ixtla (3° Distrito)"
+ },
+ {
+  "codigo": "17",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR",
+  "area": 4,
+  "area_nombre": "Jojutla (4° Distrito)"
+ },
+ {
+  "codigo": "18",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR",
+  "area": 4,
+  "area_nombre": "Jojutla (4° Distrito)"
+ },
+ {
+  "codigo": "19",
+  "juzgado": "JUZGADO TERCERO CIVIL",
+  "area": 4,
+  "area_nombre": "Jojutla (4° Distrito)"
+ },
+ {
+  "codigo": "20",
+  "juzgado": "JUZGADO PRIMERO CIVIL",
+  "area": 5,
+  "area_nombre": "Yautepec (5° Distrito)"
+ },
+ {
+  "codigo": "21",
+  "juzgado": "JUZGADO SEGUNDO CIVIL",
+  "area": 5,
+  "area_nombre": "Yautepec (5° Distrito)"
+ },
+ {
+  "codigo": "26",
+  "juzgado": "JUZGADO MENOR MIXTO DE LA TERCERA DEMARCACIÓN",
+  "area": 6,
+  "area_nombre": "Cuautla (6° Distrito)"
+ },
+ {
+  "codigo": "25",
+  "juzgado": "JUZGADO PENAL",
+  "area": 6,
+  "area_nombre": "Cuautla (6° Distrito)"
+ },
+ {
+  "codigo": "22",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR",
+  "area": 6,
+  "area_nombre": "Cuautla (6° Distrito)"
+ },
+ {
+  "codigo": "23",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR",
+  "area": 6,
+  "area_nombre": "Cuautla (6° Distrito)"
+ },
+ {
+  "codigo": "24",
+  "juzgado": "JUZGADO TERCERO CIVIL",
+  "area": 6,
+  "area_nombre": "Cuautla (6° Distrito)"
+ },
+ {
+  "codigo": "27",
+  "juzgado": "JUZGADO CIVIL",
+  "area": 7,
+  "area_nombre": "Jonacatepec (7° Distrito)"
+ },
+ {
+  "codigo": "28",
+  "juzgado": "JUZGADO PRIMERO CIVIL",
+  "area": 8,
+  "area_nombre": "Xochitepec (8° Distrito)"
+ },
+ {
+  "codigo": "116",
+  "juzgado": "JUZGADO SEGUNDO CIVIL",
+  "area": 8,
+  "area_nombre": "Xochitepec (8° Distrito)"
+ },
+ {
+  "codigo": "32",
+  "juzgado": "JUZGADO MENOR MIXTO DE LA CUARTA DEMARCACIÓN",
+  "area": 9,
+  "area_nombre": "Jiutepec (9° Distrito)"
+ },
+ {
+  "codigo": "31",
+  "juzgado": "JUZGADO MIXTO EN MATERIA CIVIL Y FAMILIAR",
+  "area": 9,
+  "area_nombre": "Jiutepec (9° Distrito)"
+ },
+ {
+  "codigo": "29",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR",
+  "area": 9,
+  "area_nombre": "Jiutepec (9° Distrito)"
+ },
+ {
+  "codigo": "30",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR",
+  "area": 9,
+  "area_nombre": "Jiutepec (9° Distrito)"
+ },
+ {
+  "codigo": "33",
+  "juzgado": "PRIMERA SALA",
+  "area": 10,
+  "area_nombre": "Salas"
+ },
+ {
+  "codigo": "38",
+  "juzgado": "PRIMERA SALA DEL TERCER CIRCUITO",
+  "area": 10,
+  "area_nombre": "Salas"
+ },
+ {
+  "codigo": "36",
+  "juzgado": "SALA AUXILIAR",
+  "area": 10,
+  "area_nombre": "Salas"
+ },
+ {
+  "codigo": "37",
+  "juzgado": "SALA DEL SEGUNDO CIRCUITO",
+  "area": 10,
+  "area_nombre": "Salas"
+ },
+ {
+  "codigo": "34",
+  "juzgado": "SEGUNDA SALA",
+  "area": 10,
+  "area_nombre": "Salas"
+ },
+ {
+  "codigo": "119",
+  "juzgado": "SEGUNDA SALA DEL TERCER CIRCUITO",
+  "area": 10,
+  "area_nombre": "Salas"
+ },
+ {
+  "codigo": "35",
+  "juzgado": "TERCERA SALA",
+  "area": 10,
+  "area_nombre": "Salas"
+ },
+ {
+  "codigo": "90",
+  "juzgado": "AMACUZAC",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "96",
+  "juzgado": "ATLATLAHUCAN",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "106",
+  "juzgado": "AXOCHIAPAN",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "118",
+  "juzgado": "COATETELCO",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "86",
+  "juzgado": "COATLÁN DEL RÍO",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "101",
+  "juzgado": "CUAUTLA",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "83",
+  "juzgado": "CUERNAVACA",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "114",
+  "juzgado": "EMILIANO ZAPATA",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "84",
+  "juzgado": "HUTZILAC",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "107",
+  "juzgado": "JANTETELCO",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "115",
+  "juzgado": "JIUTEPEC",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "92",
+  "juzgado": "JOJUTLA",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "108",
+  "juzgado": "JONACATEPEC",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "87",
+  "juzgado": "MAZATEPEC",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "88",
+  "juzgado": "MIACATLÁN",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "102",
+  "juzgado": "OCUITUCO",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "91",
+  "juzgado": "PUENTE DE IXTLA",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "112",
+  "juzgado": "TEMIXCO",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "109",
+  "juzgado": "TEMOAC",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "110",
+  "juzgado": "TEPALCINGO",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "85",
+  "juzgado": "TEPOZTLAN",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "89",
+  "juzgado": "TETECALA",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "103",
+  "juzgado": "TETELA DEL VOLCÁN",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "97",
+  "juzgado": "TLALNEPANTLA",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "93",
+  "juzgado": "TLALTIZAPAN",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "94",
+  "juzgado": "TLAQUILTENANGO",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "98",
+  "juzgado": "TLAYACAPAN",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "99",
+  "juzgado": "TOTOLAPAN",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "104",
+  "juzgado": "VILLA DE AYALA",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "113",
+  "juzgado": "XOCHITEPEC",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "117",
+  "juzgado": "XOXOCOTLA",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "100",
+  "juzgado": "YAUTEPEC",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "105",
+  "juzgado": "YECAPIXTLA",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "95",
+  "juzgado": "ZACATEPEC",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "111",
+  "juzgado": "ZACUALPAN DE AMILPAS",
+  "area": 11,
+  "area_nombre": "Juzgados de Paz"
+ },
+ {
+  "codigo": "40",
+  "juzgado": "PRIMER TRIBUNAL LABORAL DEL PRIMER DISTRITO JUDICIAL CON SEDE EN CUERNAVACA",
+  "area": 19,
+  "area_nombre": "Boletín Laboral"
+ },
+ {
+  "codigo": "41",
+  "juzgado": "SEGUNDO TRIBUNAL LABORAL DEL PRIMER DISTRITO JUDICIAL CON SEDE EN CUERNAVACA",
+  "area": 19,
+  "area_nombre": "Boletín Laboral"
+ },
+ {
+  "codigo": "120",
+  "juzgado": "TERCER TRIBUNAL LABORAL DEL PRIMER DISTRITO JUDICIAL CON SEDE EN CUERNAVACA",
+  "area": 19,
+  "area_nombre": "Boletín Laboral"
+ },
+ {
+  "codigo": "42",
+  "juzgado": "TRIBUNAL LABORAL DEL SEGUNDO DISTRITO JUDICIAL CON SEDE EN CUAUTLA",
+  "area": 19,
+  "area_nombre": "Boletín Laboral"
+ },
+ {
+  "codigo": "43",
+  "juzgado": "TRIBUNAL LABORAL DEL TERCER DISTRITO JUDICIAL CON SEDE EN JOJUTLA",
+  "area": 19,
+  "area_nombre": "Boletín Laboral"
+ }
+]

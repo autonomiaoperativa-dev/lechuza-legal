@@ -13,6 +13,7 @@ import * as colima from './colima.js';
 import * as chihuahua from './chihuahua.js';
 import * as sonora from './sonora.js';
 import * as yucatan from './yucatan.js';
+import * as morelos from './morelos.js';
 
 const enlace = (url, texto) => `<a href="${url}" target="_blank" rel="noopener">${texto}</a>`;
 
@@ -32,6 +33,7 @@ export const EXTRA = [
     fuente: `Fuente oficial: ${enlace('https://www.tribunalelectronico.gob.mx/TE/acceso-libre/listas-acuerdos/seleccione-municipio', 'Poder Judicial del Estado de Tamaulipas (Tribunal Electrónico)')}: 203 juzgados y salas de todo el estado. Las listas penales no publican nombres, solo el número.` },
   { m: jalisco, km: 296, inicial: 'JAL-C01', abierto: 'Jalisco · Guadalajara · Civiles', edictos: 'Periódico Oficial "El Estado de Jalisco"',
     fuente: `Fuente oficial: ${enlace('https://cjj.gob.mx/bulletin', 'Consejo de la Judicatura del Estado de Jalisco (Ciudad Judicial)')}: Guadalajara, resto del estado y penal oral. Los juzgados laborales no se incluyen (el sitio pide usuario y contraseña).` },
+  { m: morelos }, // datos de pantalla en morelos.js (META)
   { m: nayarit }, // datos de pantalla en nayarit.js (META)
   { m: durango }, // datos de pantalla en durango.js (META)
   { m: colima }, // datos de pantalla en colima.js (META)
