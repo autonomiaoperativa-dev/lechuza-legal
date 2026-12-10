@@ -1,0 +1,394 @@
+[
+ {
+  "codigo": "1G4",
+  "area": 1,
+  "grupo": 4,
+  "materia": "CIVIL",
+  "juzgado": "JUZGADO PRIMERO MERCANTIL"
+ },
+ {
+  "codigo": "2G5",
+  "area": 2,
+  "grupo": 5,
+  "materia": "CIVIL",
+  "juzgado": "JUZGADO SEGUNDO MERCANTIL"
+ },
+ {
+  "codigo": "3G6",
+  "area": 3,
+  "grupo": 6,
+  "materia": "CIVIL",
+  "juzgado": "JUZGADO TERCERO MERCANTIL"
+ },
+ {
+  "codigo": "4G7",
+  "area": 4,
+  "grupo": 7,
+  "materia": "CIVIL",
+  "juzgado": "JUZGADO CUARTO MERCANTIL"
+ },
+ {
+  "codigo": "5G3",
+  "area": 5,
+  "grupo": 3,
+  "materia": "CIVIL",
+  "juzgado": "JUZGADO QUINTO MERCANTIL"
+ },
+ {
+  "codigo": "6G16",
+  "area": 6,
+  "grupo": 16,
+  "materia": "CIVIL",
+  "juzgado": "JUZGADO SEXTO MERCANTIL"
+ },
+ {
+  "codigo": "7G17",
+  "area": 7,
+  "grupo": 17,
+  "materia": "CIVIL",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "8G18",
+  "area": 8,
+  "grupo": 18,
+  "materia": "CIVIL",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "34G30",
+  "area": 34,
+  "grupo": 30,
+  "materia": "CIVIL",
+  "juzgado": "JUZGADO TERCERO CIVIL"
+ },
+ {
+  "codigo": "9G9",
+  "area": 9,
+  "grupo": 9,
+  "materia": "FAMILIAR",
+  "juzgado": "JUZGADO PRIMERO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "10G8",
+  "area": 10,
+  "grupo": 8,
+  "materia": "FAMILIAR",
+  "juzgado": "JUZGADO SEGUNDO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "22G23",
+  "area": 22,
+  "grupo": 23,
+  "materia": "FAMILIAR",
+  "juzgado": "JUZGADO TERCERO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "35G31",
+  "area": 35,
+  "grupo": 31,
+  "materia": "FAMILIAR",
+  "juzgado": "JUZGADO CUARTO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "58G50",
+  "area": 58,
+  "grupo": 50,
+  "materia": "FAMILIAR",
+  "juzgado": "JUZGADO QUINTO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "65G56",
+  "area": 65,
+  "grupo": 56,
+  "materia": "FAMILIAR",
+  "juzgado": "JUZGADO SEXTO DE LO FAMILIAR"
+ },
+ {
+  "codigo": "11G34",
+  "area": 11,
+  "grupo": 34,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO PRIMERO PENAL"
+ },
+ {
+  "codigo": "12G19",
+  "area": 12,
+  "grupo": 19,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO SEGUNDO PENAL"
+ },
+ {
+  "codigo": "13G10",
+  "area": 13,
+  "grupo": 10,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO TERCERO PENAL"
+ },
+ {
+  "codigo": "14G11",
+  "area": 14,
+  "grupo": 11,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO CUARTO PENAL"
+ },
+ {
+  "codigo": "15G12",
+  "area": 15,
+  "grupo": 12,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO QUINTO PENAL"
+ },
+ {
+  "codigo": "16G20",
+  "area": 16,
+  "grupo": 20,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO SEXTO PENAL"
+ },
+ {
+  "codigo": "28G26",
+  "area": 28,
+  "grupo": 26,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO DE PREPARACION"
+ },
+ {
+  "codigo": "31G29",
+  "area": 31,
+  "grupo": 29,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO ESPECIALIZADO"
+ },
+ {
+  "codigo": "45G38",
+  "area": 45,
+  "grupo": 38,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO DE EJECUCION DE PENAS Y MEDIDAS DE SEGURIDAD (TRADICIONAL I)"
+ },
+ {
+  "codigo": "62G53",
+  "area": 62,
+  "grupo": 53,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO DE EJECUCION DE PENAS Y MEDIDAS DE SEGURIDAD (TRADICIONAL II)"
+ },
+ {
+  "codigo": "66G59",
+  "area": 66,
+  "grupo": 59,
+  "materia": "ORAL PENAL",
+  "juzgado": "JUZGADO DE EJECUCION DE PENAS Y MEDIDAS DE SEGURIDAD (oral penal)"
+ },
+ {
+  "codigo": "66G58",
+  "area": 66,
+  "grupo": 58,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO DE EJECUCION DE PENAS Y MEDIDAS DE SEGURIDAD (penal)"
+ },
+ {
+  "codigo": "19G36",
+  "area": 19,
+  "grupo": 36,
+  "materia": "PENAL",
+  "juzgado": "SUPREMO TRIBUNAL DE JUSTICIA (ADOLESCENTES)"
+ },
+ {
+  "codigo": "26G13",
+  "area": 26,
+  "grupo": 13,
+  "materia": "CIVIL-FAMILIAR-LABORAL",
+  "juzgado": "SALA CIVIL (civil-familiar-laboral)"
+ },
+ {
+  "codigo": "26G42",
+  "area": 26,
+  "grupo": 42,
+  "materia": "PENAL",
+  "juzgado": "SALA CIVIL (penal)"
+ },
+ {
+  "codigo": "27G37",
+  "area": 27,
+  "grupo": 37,
+  "materia": "CIVIL-FAMILIAR",
+  "juzgado": "SALA PENAL (civil-familiar)"
+ },
+ {
+  "codigo": "27G33",
+  "area": 27,
+  "grupo": 33,
+  "materia": "PENAL",
+  "juzgado": "SALA PENAL (penal)"
+ },
+ {
+  "codigo": "38G68",
+  "area": 38,
+  "grupo": 68,
+  "materia": "CIVIL-FAMILIAR-PENAL-LABORAL",
+  "juzgado": "SECRETARIA GENERAL DE ACUERDOS"
+ },
+ {
+  "codigo": "46G39",
+  "area": 46,
+  "grupo": 39,
+  "materia": "PENAL",
+  "juzgado": "SUPREMO TRIBUNAL DE JUSTICIA (EJECUCIÓN DE PENAS Y MEDIDAS DE SEGURIDAD)"
+ },
+ {
+  "codigo": "64G57",
+  "area": 64,
+  "grupo": 57,
+  "materia": "PENAL",
+  "juzgado": "SEGUNDA INSTANCIA SISTEMA PENAL ACUSATORIO"
+ },
+ {
+  "codigo": "69G62",
+  "area": 69,
+  "grupo": 62,
+  "materia": "PENAL",
+  "juzgado": "SALA DE ADOLESCENTES Y EJECUCIÓN"
+ },
+ {
+  "codigo": "72G67",
+  "area": 72,
+  "grupo": 67,
+  "materia": "FAMILIAR",
+  "juzgado": "SALA FAMILIAR"
+ },
+ {
+  "codigo": "17G1",
+  "area": 17,
+  "grupo": 1,
+  "materia": "CIVIL-FAMILIAR",
+  "juzgado": "JUZGADO MIXTO DE 1a. INSTANCIA DEL MUNICIPIO DE PABELLON (civil-familiar)"
+ },
+ {
+  "codigo": "17G2",
+  "area": 17,
+  "grupo": 2,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO MIXTO DE 1a. INSTANCIA DEL MUNICIPIO DE PABELLON (penal)"
+ },
+ {
+  "codigo": "18G21",
+  "area": 18,
+  "grupo": 21,
+  "materia": "CIVIL-FAMILIAR",
+  "juzgado": "JUZGADO MIXTO DE 1a. INSTANCIA DEL MUNICIPIO DE CALVILLO (civil-familiar)"
+ },
+ {
+  "codigo": "18G22",
+  "area": 18,
+  "grupo": 22,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO MIXTO DE 1a. INSTANCIA DEL MUNICIPIO DE CALVILLO (penal)"
+ },
+ {
+  "codigo": "24G24",
+  "area": 24,
+  "grupo": 24,
+  "materia": "CIVIL-FAMILIAR",
+  "juzgado": "JUZGADO MIXTO DE 1a. INSTANCIA DEL MUNICIPIO DE RINCON DE ROMOS (civil-familiar)"
+ },
+ {
+  "codigo": "24G25",
+  "area": 24,
+  "grupo": 25,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO MIXTO DE 1a. INSTANCIA DEL MUNICIPIO DE RINCON DE ROMOS (penal)"
+ },
+ {
+  "codigo": "29G27",
+  "area": 29,
+  "grupo": 27,
+  "materia": "CIVIL-FAMILIAR",
+  "juzgado": "JUZGADO MIXTO DE 1a. INSTANCIA DE JESUS MARIA (civil-familiar)"
+ },
+ {
+  "codigo": "29G28",
+  "area": 29,
+  "grupo": 28,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO MIXTO DE 1a. INSTANCIA DE JESUS MARIA (penal)"
+ },
+ {
+  "codigo": "50G44",
+  "area": 50,
+  "grupo": 44,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO ORALIDAD PABELLÓN"
+ },
+ {
+  "codigo": "53G45",
+  "area": 53,
+  "grupo": 45,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO ORALIDAD JESUS MARÍA"
+ },
+ {
+  "codigo": "54G46",
+  "area": 54,
+  "grupo": 46,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO ORALIDAD RINCON DE ROMOS"
+ },
+ {
+  "codigo": "55G47",
+  "area": 55,
+  "grupo": 47,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO ORALIDAD CALVILLO"
+ },
+ {
+  "codigo": "56G48",
+  "area": 56,
+  "grupo": 48,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO ORALIDAD PENAL AGUASCALIENTES"
+ },
+ {
+  "codigo": "59G49",
+  "area": 59,
+  "grupo": 49,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO ORALIDAD ADOLESCENTES"
+ },
+ {
+  "codigo": "61G52",
+  "area": 61,
+  "grupo": 52,
+  "materia": "PENAL",
+  "juzgado": "UNIDAD DE GESTIÓN ORAL"
+ },
+ {
+  "codigo": "63G55",
+  "area": 63,
+  "grupo": 55,
+  "materia": "PENAL",
+  "juzgado": "JUZGADO DE EJECUCION DE PENAS Y MEDIDAS DE SEGURIDAD (ACUSATORIO III)"
+ },
+ {
+  "codigo": "33G40",
+  "area": 33,
+  "grupo": 40,
+  "materia": "LABORAL",
+  "juzgado": "TRIBUNAL LABORAL"
+ },
+ {
+  "codigo": "67G60",
+  "area": 67,
+  "grupo": 60,
+  "materia": "LABORAL",
+  "juzgado": "TRIBUNAL LABORAL (1RO LABORAL)"
+ },
+ {
+  "codigo": "68G61",
+  "area": 68,
+  "grupo": 61,
+  "materia": "LABORAL",
+  "juzgado": "TRIBUNAL LABORAL (2DO LABORAL)"
+ }
+]

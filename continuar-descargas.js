@@ -31,6 +31,15 @@ const vivo = (lock) => {
 const terminada = (e) => e && !e.corriendo && e.desde <= conf.desde_objetivo && e.hechas >= e.pendientes_al_inicio &&
   e.pendientes_al_inicio <= Math.max(100, 0.02 * (e.total_rango || 0));
 
+// Estados con descargador genérico: solo traen "modulo" (aguascalientes, durango...)
+for (const d of conf.descargas) {
+  if (!d.modulo) continue;
+  d.nombre ||= d.modulo;
+  d.bat ||= 'DESCARGAR ESTADO.bat';
+  d.arg = d.modulo;
+  d.estado ||= `indexar_estado_${d.modulo}.json`;
+  d.lock ||= `indexar-${d.modulo}.lock`;
+}
 let corriendo = 0;
 const porAbrir = [];
 for (const d of conf.descargas) {
@@ -50,7 +59,7 @@ for (const { d, motivo } of porAbrir) {
   if (!fs.existsSync(path.join(APP, d.bat))) { log(`${d.nombre}: no existe ${d.bat}`); continue; }
   log(`${d.nombre}: ${motivo}; la abro otra vez (${d.bat}).`);
   if (!PRUEBA) {
-    spawn('cmd.exe', ['/c', 'start', `"Lechuza Legal - ${d.nombre}"`, '/min', `"${path.join(APP, d.bat)}"`],
+    spawn('cmd.exe', ['/c', 'start', `"Lechuza Legal - ${d.nombre}"`, '/min', `"${path.join(APP, d.bat)}"`, ...(d.arg ? [d.arg] : [])],
       { cwd: APP, detached: true, stdio: 'ignore', windowsVerbatimArguments: true, windowsHide: true }).unref();
   }
   corriendo++;

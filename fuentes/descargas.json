@@ -1,8 +1,9 @@
 {
-  "_nota": "Descargas grandes (10 años) que el vigilante (continuar-descargas.js) mantiene vivas, en orden de cercanía a SLP. Para agregar un estado: una línea más.",
+  "_nota": "Descargas grandes (10 años) que el vigilante (continuar-descargas.js) mantiene vivas, en orden de cercanía a SLP. Los estados con descargador genérico solo llevan \"modulo\" (y actualizar-estados.js los actualiza cada día). Para agregar un estado: una línea más.",
   "desde_objetivo": "2016-11-18",
-  "a_la_vez": 4,
+  "a_la_vez": 5,
   "descargas": [
+    { "modulo": "aguascalientes" },
     { "nombre": "zacatecas", "bat": "DESCARGAR TODO ZACATECAS.bat", "estado": "indexar_estado_zacatecas.json", "lock": "indexar-zacatecas.lock" },
     { "nombre": "tamaulipas", "bat": "DESCARGAR TODO TAMAULIPAS.bat", "estado": "indexar_estado_tamaulipas.json", "lock": "indexar-tamaulipas.lock" },
     { "nombre": "jalisco", "bat": "DESCARGAR TODO JALISCO.bat", "estado": "indexar_estado_jalisco.json", "lock": "indexar-jalisco.lock" }

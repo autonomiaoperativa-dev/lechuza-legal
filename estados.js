@@ -6,6 +6,7 @@
 import * as jalisco from './jalisco.js';
 import * as zacatecas from './zacatecas.js';
 import * as tamaulipas from './tamaulipas.js';
+import * as aguascalientes from './aguascalientes.js';
 
 const enlace = (url, texto) => `<a href="${url}" target="_blank" rel="noopener">${texto}</a>`;
 
@@ -18,6 +19,7 @@ export const SLP = {
 
 // Orden = cercanía a San Luis Potosí (km en línea recta entre capitales)
 export const EXTRA = [
+  { m: aguascalientes }, // datos de pantalla en aguascalientes.js (META)
   { m: zacatecas, km: 178, inicial: 'ZAC-1CZ', abierto: 'Zacatecas · Capital · Civiles', edictos: 'Periódico Oficial del Gobierno del Estado de Zacatecas',
     fuente: `Fuente oficial: ${enlace('https://www.tsjzac.gob.mx/consulta_acuerdos.html', 'Poder Judicial del Estado de Zacatecas')}: 64 juzgados de todo el estado. Solo publica el nombre de quien presentó el escrito (promovente), no actor y demandado: la búsqueda por número de expediente es la más completa.` },
   { m: tamaulipas, km: 258, inicial: 'TAM-049C', abierto: 'Tamaulipas · Civiles', edictos: 'Periódico Oficial del Estado de Tamaulipas',
