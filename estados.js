@@ -15,6 +15,7 @@ import * as sonora from './sonora.js';
 import * as yucatan from './yucatan.js';
 import * as morelos from './morelos.js';
 import * as tlaxcala from './tlaxcala.js';
+import * as puebla from './puebla.js';
 
 const enlace = (url, texto) => `<a href="${url}" target="_blank" rel="noopener">${texto}</a>`;
 
@@ -39,6 +40,7 @@ export const EXTRA = [
   { m: tlaxcala }, // datos de pantalla en tlaxcala.js (META)
   { m: durango }, // datos de pantalla en durango.js (META)
   { m: colima }, // datos de pantalla en colima.js (META)
+  { m: puebla }, // datos de pantalla en puebla.js (META)
   { m: chihuahua }, // datos de pantalla en chihuahua.js (META)
   { m: yucatan }, // datos de pantalla en yucatan.js (META)
   { m: sonora }, // datos de pantalla en sonora.js (META)

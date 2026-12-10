@@ -12,6 +12,7 @@
     { "modulo": "tlaxcala", "km": 426, "desde": "2020-01-01", "_nota": "la historia en línea empieza alrededor de 2020" },
     { "modulo": "durango", "km": 429, "desde": "2026-10-01", "_nota": "el sitio solo guarda unas semanas" },
     { "modulo": "colima", "km": 431, "desde": "2019-06-01", "_nota": "antes de 2020 el sitio no tiene listas" },
+    { "modulo": "puebla", "km": 451, "desde": "2026-01-02", "_nota": "PDF de más de 1 MB y partes tapadas: solo el último año" },
     { "modulo": "chihuahua", "km": 884 },
     { "modulo": "yucatan", "km": 1185 },
     { "modulo": "sonora", "km": 1260 }

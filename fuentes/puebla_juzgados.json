@@ -1,0 +1,332 @@
+[
+ {
+  "codigo": "01",
+  "valor": "JUZGADO PRIMERO ESPECIALIZADO EN MATERIA CIVIL",
+  "juzgado": "JUZGADO PRIMERO ESPECIALIZADO EN MATERIA CIVIL"
+ },
+ {
+  "codigo": "02",
+  "valor": "JUZGADO SEGUNDO ESPECIALIZADO EN MATERIA CIVIL",
+  "juzgado": "JUZGADO SEGUNDO ESPECIALIZADO EN MATERIA CIVIL"
+ },
+ {
+  "codigo": "03",
+  "valor": "JUZGADO TERCERO ESPECIALIZADO EN MATERIA CIVIL",
+  "juzgado": "JUZGADO TERCERO ESPECIALIZADO EN MATERIA CIVIL"
+ },
+ {
+  "codigo": "04",
+  "valor": "JUZGADO CUARTO ESPECIALIZADO EN MATERIA CIVIL",
+  "juzgado": "JUZGADO CUARTO ESPECIALIZADO EN MATERIA CIVIL"
+ },
+ {
+  "codigo": "05",
+  "valor": "JUZGADO QUINTO ESPECIALIZADO EN MATERIA CIVIL",
+  "juzgado": "JUZGADO QUINTO ESPECIALIZADO EN MATERIA CIVIL"
+ },
+ {
+  "codigo": "06",
+  "valor": "JUZGADO SEXTO ESPECIALIZADO EN MATERIA MERCANTIL",
+  "juzgado": "JUZGADO SEXTO ESPECIALIZADO EN MATERIA MERCANTIL"
+ },
+ {
+  "codigo": "07",
+  "valor": "JUZGADO SEPTIMO ESPECIALIZADO EN MATERIA MERCANTIL",
+  "juzgado": "JUZGADO SEPTIMO ESPECIALIZADO EN MATERIA MERCANTIL"
+ },
+ {
+  "codigo": "08",
+  "valor": "JUZGADO OCTAVO ESPECIALIZADO EN MATERIA MERCANTIL",
+  "juzgado": "JUZGADO OCTAVO ESPECIALIZADO EN MATERIA MERCANTIL"
+ },
+ {
+  "codigo": "09",
+  "valor": "JUZGADO NOVENO ESPECIALIZADO EN MATERIA MERCANTIL",
+  "juzgado": "JUZGADO NOVENO ESPECIALIZADO EN MATERIA MERCANTIL"
+ },
+ {
+  "codigo": "10",
+  "valor": "JUZGADO DECIMO ESPECIALIZADO EN MATERIA MERCANTIL",
+  "juzgado": "JUZGADO DECIMO ESPECIALIZADO EN MATERIA MERCANTIL"
+ },
+ {
+  "codigo": "11",
+  "valor": "JUZGADO DECIMO PRIMERO ESPECIALIZADO EN MATERIA MERCANTIL",
+  "juzgado": "JUZGADO DECIMO PRIMERO ESPECIALIZADO EN MATERIA MERCANTIL"
+ },
+ {
+  "codigo": "12",
+  "valor": "JUZGADO DECIMO SEGUNDO ESPECIALIZADO EN ASUNTOS FINANCIEROS",
+  "juzgado": "JUZGADO DECIMO SEGUNDO ESPECIALIZADO EN ASUNTOS FINANCIEROS"
+ },
+ {
+  "codigo": "13",
+  "valor": "JUZGADO ESPECIALIZADO EN ASUNTOS FINANCIEROS",
+  "juzgado": "JUZGADO ESPECIALIZADO EN ASUNTOS FINANCIEROS"
+ },
+ {
+  "codigo": "14",
+  "valor": "JUZGADO PRIMERO FAMILIAR CAPITAL",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR CAPITAL"
+ },
+ {
+  "codigo": "15",
+  "valor": "JUZGADO SEGUNDO FAMILIAR CAPITAL",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR CAPITAL"
+ },
+ {
+  "codigo": "16",
+  "valor": "JUZGADO TERCERO FAMILIAR CAPITAL",
+  "juzgado": "JUZGADO TERCERO FAMILIAR CAPITAL"
+ },
+ {
+  "codigo": "17",
+  "valor": "JUZGADO CUARTO FAMILIAR CAPITAL",
+  "juzgado": "JUZGADO CUARTO FAMILIAR CAPITAL"
+ },
+ {
+  "codigo": "18",
+  "valor": "JUZGADO QUINTO FAMILIAR CAPITAL",
+  "juzgado": "JUZGADO QUINTO FAMILIAR CAPITAL"
+ },
+ {
+  "codigo": "19",
+  "valor": "JUZGADO SEXTO FAMILIAR CAPITAL",
+  "juzgado": "JUZGADO SEXTO FAMILIAR CAPITAL"
+ },
+ {
+  "codigo": "20",
+  "valor": "JUZGADO DE MECANISMOS DE PROTECCION",
+  "juzgado": "JUZGADO ESPECIALIZADO EN MATERIA DE MECANISMOS DE PROTECCIÓN"
+ },
+ {
+  "codigo": "21",
+  "valor": "PRIMERA SALA EN MATERIA CIVIL",
+  "juzgado": "PRIMERA SALA EN MATERIA CIVIL"
+ },
+ {
+  "codigo": "22",
+  "valor": "SEGUNDA SALA EN MATERIA CIVIL",
+  "juzgado": "SEGUNDA SALA EN MATERIA CIVIL"
+ },
+ {
+  "codigo": "23",
+  "valor": "TERCERA SALA EN MATERIA CIVIL",
+  "juzgado": "TERCERA SALA EN MATERIA CIVIL"
+ },
+ {
+  "codigo": "24",
+  "valor": "CUARTA SALA EN MATERIA CIVIL",
+  "juzgado": "CUARTA SALA EN MATERIA CIVIL"
+ },
+ {
+  "codigo": "25",
+  "valor": "QUINTA SALA EN MATERIA CIVIL",
+  "juzgado": "QUINTA SALA EN MATERIA CIVIL"
+ },
+ {
+  "codigo": "26",
+  "valor": "SALA ESPECIALIZADA EN MATERIA CONSTITUCIONAL (SALA CIVIL)",
+  "juzgado": "SALA ESPECIALIZADA EN MATERIA CONSTITUCIONAL (SALA CIVIL)"
+ },
+ {
+  "codigo": "27",
+  "valor": "JUZGADO DE EXHORTOS DE LA ZONA METROPOLITANA",
+  "juzgado": "JUZGADO DE EXHORTOS DE LA ZONA METROPOLITANA"
+ },
+ {
+  "codigo": "28",
+  "valor": "JUZGADO CIVIL/PENAL DE ACATLAN",
+  "juzgado": "JUZGADO CIVIL/PENAL DE ACATLÁN"
+ },
+ {
+  "codigo": "29",
+  "valor": "JUZGADO CIVIL DE ATLIXCO",
+  "juzgado": "JUZGADO CIVIL DE ATLIXCO"
+ },
+ {
+  "codigo": "30",
+  "valor": "JUZGADO FAMILIAR DE ATLIXCO",
+  "juzgado": "JUZGADO FAMILIAR DE ATLIXCO"
+ },
+ {
+  "codigo": "31",
+  "valor": "JUZGADO CIVIL/PENAL DE CHIGNAHUAPAN",
+  "juzgado": "JUZGADO CIVIL/PENAL DE CHIGNAHUAPAN"
+ },
+ {
+  "codigo": "32",
+  "valor": "JUZGADO CIVIL/PENAL DE CIUDAD SERDAN",
+  "juzgado": "JUZGADO CIVIL/PENAL DE CIUDAD SERDAN"
+ },
+ {
+  "codigo": "33",
+  "valor": "JUZGADO CIVIL/PENAL DE CHIAHUTLA",
+  "juzgado": "JUZGADO CIVIL/PENAL DE CHIAHUTLA"
+ },
+ {
+  "codigo": "34",
+  "valor": "JUZGADO PRIMERO CIVIL DE CHOLULA",
+  "juzgado": "JUZGADO PRIMERO CIVIL DE CHOLULA"
+ },
+ {
+  "codigo": "35",
+  "valor": "JUZGADO SEGUNDO CIVIL DE CHOLULA",
+  "juzgado": "JUZGADO SEGUNDO CIVIL DE CHOLULA"
+ },
+ {
+  "codigo": "36",
+  "valor": "JUZGADO PRIMERO FAMILIAR DE CHOLULA",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR DE CHOLULA"
+ },
+ {
+  "codigo": "37",
+  "valor": "JUZGADO SEGUNDO FAMILIAR DE CHOLULA",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR DE CHOLULA"
+ },
+ {
+  "codigo": "38",
+  "valor": "JUZGADO CIVIL/PENAL HUAUCHINANGO",
+  "juzgado": "JUZGADO CIVIL/PENAL HUAUCHINANGO"
+ },
+ {
+  "codigo": "39",
+  "valor": "JUZGADO PRIMERO CIVIL DE HUEJOTZINGO",
+  "juzgado": "JUZGADO PRIMERO CIVIL DE HUEJOTZINGO"
+ },
+ {
+  "codigo": "40",
+  "valor": "JUZGADO SEGUNDO CIVIL DE HUEJOTZINGO",
+  "juzgado": "JUZGADO SEGUNDO CIVIL DE HUEJOTZINGO"
+ },
+ {
+  "codigo": "41",
+  "valor": "JUZGADO FAMILIAR DE HUEJOTZINGO",
+  "juzgado": "JUZGADO FAMILIAR DE HUEJOTZINGO"
+ },
+ {
+  "codigo": "42",
+  "valor": "JUZGADO CIVIL/PENAL IZUCAR DE MATAMOROS",
+  "juzgado": "JUZGADO CIVIL/PENAL IZÚCAR DE MATAMOROS"
+ },
+ {
+  "codigo": "43",
+  "valor": "JUZGADO CIVIL/PENAL DE LIBRES",
+  "juzgado": "JUZGADO CIVIL/PENAL DE LIBRES"
+ },
+ {
+  "codigo": "44",
+  "valor": "JUZGADO CIVIL/PENAL DE TECAMACHALCO",
+  "juzgado": "JUZGADO CIVIL/PENAL DE TECAMACHALCO"
+ },
+ {
+  "codigo": "45",
+  "valor": "JUZGADO CIVIL DE TEPEACA",
+  "juzgado": "JUZGADO CIVIL DE TEPEACA"
+ },
+ {
+  "codigo": "46",
+  "valor": "JUZGADO CIVIL/PENAL DE TECALI",
+  "juzgado": "JUZGADO CIVIL/PENAL DE TECALI"
+ },
+ {
+  "codigo": "47",
+  "valor": "JUZGADO PRIMERO CIVIL DE TEHUACAN",
+  "juzgado": "JUZGADO PRIMERO CIVIL DE TEHUACAN"
+ },
+ {
+  "codigo": "48",
+  "valor": "JUZGADO SEGUNDO CIVIL DE TEHUACAN",
+  "juzgado": "JUZGADO SEGUNDO CIVIL DE TEHUACAN"
+ },
+ {
+  "codigo": "49",
+  "valor": "JUZGADO FAMILIAR DE TEHUACAN",
+  "juzgado": "JUZGADO FAMILIAR DE TEHUACAN"
+ },
+ {
+  "codigo": "50",
+  "valor": "JUZGADO CIVIL/PENAL DE TEPEXI",
+  "juzgado": "JUZGADO CIVIL/PENAL DE TEPEXI"
+ },
+ {
+  "codigo": "51",
+  "valor": "JUZGADO CIVIL/PENAL TETELA DE OCAMPO",
+  "juzgado": "JUZGADO CIVIL/PENAL TETELA DE OCAMPO"
+ },
+ {
+  "codigo": "52",
+  "valor": "JUZGADO CIVIL/PENAL TEZIUTLAN",
+  "juzgado": "JUZGADO CIVIL/PENAL TEZIUTLÁN"
+ },
+ {
+  "codigo": "53",
+  "valor": "JUZGADO CIVIL/PENAL DE TLATLAUQUITEPEC",
+  "juzgado": "JUZGADO CIVIL/PENAL DE TLATLAUQUITEPEC"
+ },
+ {
+  "codigo": "54",
+  "valor": "JUZGADO CIVIL/PENAL DE XICOTEPEC DE JUAREZ",
+  "juzgado": "JUZGADO CIVIL/PENAL DE XICOTEPEC DE JUAREZ"
+ },
+ {
+  "codigo": "55",
+  "valor": "JUZGADO CIVIL/PENAL DE ZACAPOAXTLA",
+  "juzgado": "JUZGADO CIVIL/PENAL DE ZACAPOAXTLA"
+ },
+ {
+  "codigo": "56",
+  "valor": "JUZGADO CIVIL/PENAL ZACATLAN",
+  "juzgado": "JUZGADO CIVIL/PENAL ZACATLÁN"
+ },
+ {
+  "codigo": "57",
+  "valor": "SALA CONSTITUCIONAL PONENCIA I",
+  "juzgado": "SALA CONSTITUCIONAL PONENCIA I"
+ },
+ {
+  "codigo": "58",
+  "valor": "SALA CONSTITUCIONAL PONENCIA II",
+  "juzgado": "SALA CONSTITUCIONAL PONENCIA II"
+ },
+ {
+  "codigo": "59",
+  "valor": "SALA CONSTITUCIONAL PONENCIA III",
+  "juzgado": "SALA CONSTITUCIONAL PONENCIA III"
+ },
+ {
+  "codigo": "60",
+  "valor": "SALA CONSTITUCIONAL PONENCIA IV",
+  "juzgado": "SALA CONSTITUCIONAL PONENCIA IV"
+ },
+ {
+  "codigo": "61",
+  "valor": "SALA CONSTITUCIONAL PONENCIA V",
+  "juzgado": "SALA CONSTITUCIONAL PONENCIA V"
+ },
+ {
+  "codigo": "62",
+  "valor": "PRIMER TRIBUNAL LABORAL DEL ESTADO CON SEDE,EN PUEBLA",
+  "juzgado": "PRIMER TRIBUNAL LABORAL DEL ESTADO CON SEDE,EN PUEBLA"
+ },
+ {
+  "codigo": "63",
+  "valor": "SEGUNDO TRIBUNAL LABORAL DEL ESTADO CON SEDE, EN PUEBLA",
+  "juzgado": "SEGUNDO TRIBUNAL LABORAL DEL ESTADO CON SEDE, EN PUEBLA"
+ },
+ {
+  "codigo": "64",
+  "valor": "TERCER TRIBUNAL LABORAL DEL ESTADO CON SEDE,EN PUEBLA",
+  "juzgado": "TERCER TRIBUNAL LABORAL DEL ESTADO CON SEDE,EN PUEBLA"
+ },
+ {
+  "codigo": "65",
+  "valor": "CUARTO TRIBUNAL LABORAL DEL ESTADO CON SEDE,EN PUEBLA",
+  "juzgado": "CUARTO TRIBUNAL LABORAL DEL ESTADO CON SEDE,EN PUEBLA"
+ },
+ {
+  "codigo": "66",
+  "valor": "TRIBUNAL LABORAL DEL ESTADO CON SEDE, EN TEHUACAN",
+  "juzgado": "TRIBUNAL LABORAL DEL ESTADO CON SEDE, EN TEHUACAN"
+ }
+]
