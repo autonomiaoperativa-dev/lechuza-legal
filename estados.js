@@ -14,6 +14,7 @@ import * as chihuahua from './chihuahua.js';
 import * as sonora from './sonora.js';
 import * as yucatan from './yucatan.js';
 import * as morelos from './morelos.js';
+import * as tlaxcala from './tlaxcala.js';
 
 const enlace = (url, texto) => `<a href="${url}" target="_blank" rel="noopener">${texto}</a>`;
 
@@ -35,6 +36,7 @@ export const EXTRA = [
     fuente: `Fuente oficial: ${enlace('https://cjj.gob.mx/bulletin', 'Consejo de la Judicatura del Estado de Jalisco (Ciudad Judicial)')}: Guadalajara, resto del estado y penal oral. Los juzgados laborales no se incluyen (el sitio pide usuario y contraseña).` },
   { m: morelos }, // datos de pantalla en morelos.js (META)
   { m: nayarit }, // datos de pantalla en nayarit.js (META)
+  { m: tlaxcala }, // datos de pantalla en tlaxcala.js (META)
   { m: durango }, // datos de pantalla en durango.js (META)
   { m: colima }, // datos de pantalla en colima.js (META)
   { m: chihuahua }, // datos de pantalla en chihuahua.js (META)
@@ -47,7 +49,7 @@ export const fuenteDe = (codigo) => MODULOS.find((F) => F.es(codigo));
 export const estadoDeCodigo = (codigo) => fuenteDe(String(codigo || ''))?.ESTADO || 'SLP';
 export const prefijos = () => MODULOS.flatMap((F) => Object.values(F.GRUPOS).map((g) => g.prefijo));
 // Códigos válidos: SLP (sin guion) o prefijo de un estado registrado + clave del juzgado
-export const codigoValido = (c) => typeof c === 'string' && /^[A-Z0-9-]{1,28}$/.test(c) &&
+export const codigoValido = (c) => typeof c === 'string' && /^[A-Z0-9_-]{1,28}$/.test(c) &&
   (/^[A-Z0-9]{1,6}$/.test(c) || prefijos().some((p) => c.startsWith(p) && /^[A-Z0-9_]{1,22}$/.test(c.slice(p.length))));
 export const urlLista = (codigo, fecha, pdfUrlSlp) => { const F = fuenteDe(codigo); return F ? (F.urlLista ? F.urlLista(codigo, fecha) : F.PAGINA) : pdfUrlSlp(codigo, fecha); };
 export const nombreDe = (clave) => (clave === 'SLP' ? SLP.nombre_largo : (EXTRA.find((x) => x.m.ESTADO === clave)?.m.ESTADO || clave));

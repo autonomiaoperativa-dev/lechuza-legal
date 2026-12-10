@@ -1,0 +1,274 @@
+[
+ {
+  "codigo": "FAMILIAR1",
+  "pagina": "familiar1.php",
+  "listado": "listado_fam1.php",
+  "campo": "buscarExpediente",
+  "juzgado": "1° FAMILIAR",
+  "distrito": "Cuauhtémoc"
+ },
+ {
+  "codigo": "FAMILIAR2",
+  "pagina": "familiar2.php",
+  "listado": "listado_fam2.php",
+  "campo": "buscarExpediente",
+  "juzgado": "2° FAMILIAR",
+  "distrito": "Cuauhtémoc"
+ },
+ {
+  "codigo": "FAMILIAR3",
+  "pagina": "familiar3.php",
+  "listado": "listado_fam3.php",
+  "campo": "buscarExpediente",
+  "juzgado": "3° FAMILIAR",
+  "distrito": "Cuauhtémoc"
+ },
+ {
+  "codigo": "FAMILIAR4",
+  "pagina": "familiar4.php",
+  "listado": "listado_fam4.php",
+  "campo": "buscarExpediente",
+  "juzgado": "4° FAMILIAR",
+  "distrito": "Cuauhtémoc"
+ },
+ {
+  "codigo": "CIVIL1",
+  "pagina": "civil1.php",
+  "listado": "listado_civ1.php",
+  "campo": "buscarExpediente",
+  "juzgado": "1° CIVIL",
+  "distrito": "Cuauhtémoc"
+ },
+ {
+  "codigo": "CIVIL2",
+  "pagina": "civil2.php",
+  "listado": "listado_civ2.php",
+  "campo": "buscarExpediente",
+  "juzgado": "2° CIVIL",
+  "distrito": "Cuauhtémoc"
+ },
+ {
+  "codigo": "CIVIL3",
+  "pagina": "civil3.php",
+  "listado": "listado_civ3.php",
+  "campo": "buscarExpediente",
+  "juzgado": "3° CIVIL",
+  "distrito": "Cuauhtémoc"
+ },
+ {
+  "codigo": "CIVIL4",
+  "pagina": "civil4.php",
+  "listado": "listado_civ4.php",
+  "campo": "buscarExpediente",
+  "juzgado": "4° CIVIL",
+  "distrito": "Cuauhtémoc"
+ },
+ {
+  "codigo": "MERCANTIL",
+  "pagina": "mercantil.php",
+  "listado": "listado_mercantil.php",
+  "campo": "buscarExpediente",
+  "juzgado": "MERCANTIL Y DE ORALIDAD",
+  "distrito": "Cuauhtémoc"
+ },
+ {
+  "codigo": "LABORAL",
+  "pagina": "laboral.php",
+  "listado": "listado_laboral.php",
+  "campo": "buscarExpediente",
+  "juzgado": "1° LABORAL",
+  "distrito": "Cuauhtémoc"
+ },
+ {
+  "codigo": "CIVILZARAGOZA",
+  "pagina": "civilzaragoza.php",
+  "listado": "listado_civilzaragoza.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO DE LO CIVIL",
+  "distrito": "Zaragoza"
+ },
+ {
+  "codigo": "FAMILIARZARAGOZA",
+  "pagina": "familiarzaragoza.php",
+  "listado": "listado_familiarzaragoza.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO DE LO FAMILIAR",
+  "distrito": "Zaragoza"
+ },
+ {
+  "codigo": "CIVILJUAREZ",
+  "pagina": "civiljuarez.php",
+  "listado": "listado_civiljuarez.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO DE LO CIVIL",
+  "distrito": "Juárez"
+ },
+ {
+  "codigo": "FAMILIARJUAREZ",
+  "pagina": "familiarjuarez.php",
+  "listado": "listado_familiarjuarez.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO DE LO FAMILIAR",
+  "distrito": "Juárez"
+ },
+ {
+  "codigo": "CIVILMORELO",
+  "pagina": "civilMorelo.php",
+  "listado": "listado_CivilMorelo.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO DE LO CIVIL",
+  "distrito": "Morelos"
+ },
+ {
+  "codigo": "FAMILIARMORELOS",
+  "pagina": "familiarMorelos.php",
+  "listado": "listado_FamiliarMorelos.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO DE LO FAMILIAR",
+  "distrito": "Morelos"
+ },
+ {
+  "codigo": "CIVIL_OCAMPO",
+  "pagina": "civil_ocampo.php",
+  "listado": "listado_civil_ocampo.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO DE LO CIVIL",
+  "distrito": "Ocampo"
+ },
+ {
+  "codigo": "FAMILIAR_OCAMPO",
+  "pagina": "familiar_ocampo.php",
+  "listado": "listado_familiar_ocampo.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO DE LO FAMILIAR",
+  "distrito": "Ocampo"
+ },
+ {
+  "codigo": "CFXICOHTENCATL",
+  "pagina": "cfxicohtencatl.php",
+  "listado": "listado_cfxicohtencatl.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO PRIMERO DE LO CIVIL Y FAMILIAR",
+  "distrito": "Xicohténcatl"
+ },
+ {
+  "codigo": "SEGUNDO_XICOHTENCALT",
+  "pagina": "segundo_xicohtencalt.php",
+  "listado": "listado_segundo_xicohtencalt.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO SEGUNDO DE LO CIVIL Y FAMILIAR",
+  "distrito": "Xicohténcatl"
+ },
+ {
+  "codigo": "PENALGURIDI",
+  "pagina": "penalguridi.php",
+  "listado": "listado_penalguridi.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO PENAL",
+  "distrito": "Guridi y Alcocer"
+ },
+ {
+  "codigo": "CONTROLGURIDI",
+  "pagina": "controlguridi.php",
+  "listado": "listado_controlguridi.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO DE CONTROL Y DE JUICIO O.",
+  "distrito": "Guridi y Alcocer"
+ },
+ {
+  "codigo": "PENALSANCHEZ",
+  "pagina": "penalsanchez.php",
+  "listado": "listado_penalsanchez.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO PENAL",
+  "distrito": "Sánchez Piedras"
+ },
+ {
+  "codigo": "CONTROLSANCHEZ",
+  "pagina": "controlsanchez.php",
+  "listado": "listado_controlsanchez.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO DE CONTROL Y DE JUICIO O.",
+  "distrito": "Sánchez Piedras"
+ },
+ {
+  "codigo": "CFOCAMPO",
+  "pagina": "cfocampo.php",
+  "listado": "listado_cfocampo.php",
+  "campo": "buscarExpediente",
+  "juzgado": "DISTRITO JUDICIAL DE OCAMPO (EXTINTO)",
+  "distrito": "Ocampo"
+ },
+ {
+  "codigo": "CIVILMORELOS",
+  "pagina": "civilmorelos.php",
+  "listado": "listado_civilmorelos.php",
+  "campo": "buscarExpediente",
+  "juzgado": "DISTRITO JUDICIAL DE MORELOS (EXTINTO)",
+  "distrito": "Morelos"
+ },
+ {
+  "codigo": "ASUNTOS_MUJERES",
+  "pagina": "asuntos_mujeres.php",
+  "listado": "listado_asuntos_mujeres.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO FAMILIAR ESPECIALIZADO EN ASUNTOS URGENTES PARA MUJERES, QUE VIVEN EN SITUACIÓN DE VIOLENCIA",
+  "distrito": "Cuauhtémoc"
+ },
+ {
+  "codigo": "EJECUCION",
+  "pagina": "ejecucion.php",
+  "listado": "listado_ejecucion.php",
+  "campo": "buscarExpediente",
+  "juzgado": "JUZGADO DE EJECUCION ESPECIALIZADO",
+  "distrito": "Cuauhtémoc"
+ },
+ {
+  "codigo": "SALACIVIL1",
+  "pagina": "salacivil1.php",
+  "listado": "listado_salacivil1.php",
+  "campo": "buscarToca",
+  "juzgado": "Sala Civil-Familiar, SALA-PONENCIA I",
+  "distrito": "Tribunal Superior"
+ },
+ {
+  "codigo": "SALACIVIL2",
+  "pagina": "salacivil2.php",
+  "listado": "listado_salacivil2.php",
+  "campo": "buscarToca",
+  "juzgado": "Sala Civil-Familiar, SALA-PONENCIA II",
+  "distrito": "Tribunal Superior"
+ },
+ {
+  "codigo": "SALACIVIL3",
+  "pagina": "salacivil3.php",
+  "listado": "listado_salacivil3.php",
+  "campo": "buscarToca",
+  "juzgado": "Sala Civil-Familiar, SALA-PONENCIA III",
+  "distrito": "Tribunal Superior"
+ },
+ {
+  "codigo": "SALAPENAL1",
+  "pagina": "salapenal1.php",
+  "listado": "listado_salapenal1.php",
+  "campo": "buscarExpediente",
+  "juzgado": "Sala Penal, SALA-PONENCIA I",
+  "distrito": "Tribunal Superior"
+ },
+ {
+  "codigo": "SALAPENAL2",
+  "pagina": "salapenal2.php",
+  "listado": "listado_salapenal2.php",
+  "campo": "buscarExpediente",
+  "juzgado": "Sala Penal, SALA-PONENCIA II",
+  "distrito": "Tribunal Superior"
+ },
+ {
+  "codigo": "SALAPENAL3",
+  "pagina": "salapenal3.php",
+  "listado": "listado_salapenal3.php",
+  "campo": "buscarExpediente",
+  "juzgado": "Sala Penal, SALA-PONENCIA III",
+  "distrito": "Tribunal Superior"
+ }
+]
