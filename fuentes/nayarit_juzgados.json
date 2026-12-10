@@ -1,0 +1,427 @@
+[
+ {
+  "codigo": "39",
+  "juzgado": "ACAPONETA PENAL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "79",
+  "juzgado": "CENTRO DE JUSTICIA PARA LA MUJER DE BAHIA DE BANDERAS",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "64",
+  "juzgado": "CENTRO REGIONAL DE JUSTICIA PENAL ORAL -  BAHÍA DE BANDERAS",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "65",
+  "juzgado": "CENTRO REGIONAL DE JUSTICIA PENAL ORAL -  IXTLAN DEL RIO",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "66",
+  "juzgado": "CENTRO REGIONAL DE JUSTICIA PENAL ORAL -  SAN PEDRO LAGUNILLAS",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "68",
+  "juzgado": "CENTRO REGIONAL DE JUSTICIA PENAL ORAL -  SANTIAGO",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "67",
+  "juzgado": "CENTRO REGIONAL DE JUSTICIA PENAL ORAL -  TECUALA",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "56",
+  "juzgado": "CENTRO REGIONAL DE JUSTICIA PENAL ORAL - TEPIC",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "74",
+  "juzgado": "CONSEJO DE LA JUDICATURA",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "58",
+  "juzgado": "CUARTO DE PRIMERA INSTANCIA DEL RAMO FAMILIAR",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "13",
+  "juzgado": "CUARTO DE PRIMERA INSTANCIA DEL RAMO PENAL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "43",
+  "juzgado": "FUERA DEL ESTADO",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "130",
+  "juzgado": "JUZGADO CIVIL DE BUCERIAS NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "131",
+  "juzgado": "JUZGADO CIVIL DE LAS VARAS NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "128",
+  "juzgado": "JUZGADO CIVIL DE SANTIAGO IXC. NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "73",
+  "juzgado": "JUZGADO DE EJECUCION DE SANCIONES (ORALIDAD)",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "75",
+  "juzgado": "JUZGADO DE EJECUCION PARA ADOLESCENTES, NIÑOS Y NIÑAS EN ESTATADO DE NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "132",
+  "juzgado": "JUZGADO DE PENSIONES ALIMENTICIAS",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "17",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA DEL PRIMERO CIVIL DE BUCERIAS DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "82",
+  "juzgado": "JUZGADO ESPECIALIZADO EN SUCESIONES",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "80",
+  "juzgado": "JUZGADO FAMILIAR EN LÍNEA",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "81",
+  "juzgado": "JUZGADO INTEGRAL DE FAMILIA",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "19",
+  "juzgado": "JUZGADO MIXTO DE COMPOSTELA DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "27",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE  ROSAMORADA DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "28",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE  RUIZ DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "14",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE ACAPONETA DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "15",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE AHUACATLAN DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "16",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE AMATLAN DE CAÑAS DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "20",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE HUAJICORI DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "21",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE IXTLAN DEL RIO DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "22",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE JALA DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "23",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE JESUS MARIA DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "29",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE SAN BLAS DEL ESTADO  NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "30",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE SAN PEDRO LAGUNILLAS DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "31",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE SANTA MARIA DEL ORO  NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "36",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE TUXPAN DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "37",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE VILLA HIDALGO DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "44",
+  "juzgado": "JUZGADO MIXTO DE PRIMERA INSTANCIA DE XALISCO DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "60",
+  "juzgado": "JUZGADO MIXTO DE TECUALA NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "129",
+  "juzgado": "JUZGADO MIXTO DE VALLE DE BANDERAS NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "41",
+  "juzgado": "JUZGADO PARA ADOLESCENTES",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "45",
+  "juzgado": "JUZGADO PENAL DE LAS VARAS NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "18",
+  "juzgado": "JUZGADO PENAL DE PRIMERA INSTANCIA DE BUCERIAS DEL ESTADO DE NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "46",
+  "juzgado": "JUZGADO PENAL DE SANTIAGO IXC. NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "42",
+  "juzgado": "JUZGADO PRIMERO DE EJECUCION DE SANCIONES, ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "47",
+  "juzgado": "JUZGADO PRIMERO DE ORALIDAD MERCANTIL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "32",
+  "juzgado": "JUZGADO PRIMERO MIXTO DE PRIMERA INSTANCIA  DE SANTIAGO IXC. DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "72",
+  "juzgado": "JUZGADO QUINTO FAMILIAR",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "40",
+  "juzgado": "JUZGADO SEGUNDO CIVIL DE PRIMERA INSTANCIA  DE BUCERIAS DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "62",
+  "juzgado": "JUZGADO SEGUNDO DE ORALIDAD MERCANTIL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "33",
+  "juzgado": "JUZGADO SEGUNDO MIXTO DE PRIMERA INSTANCIA  DE SANTIAGO IXC. DEL ESTADO NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "69",
+  "juzgado": "JUZGADO TERCERO CIVIL DE BUCERIAS",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "57",
+  "juzgado": "LAS VARAS MIXTO DE PRIMERA INSTANCIA",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "59",
+  "juzgado": "LAS VARAS MIXTO DE PRIMERA INSTANCIA",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "24",
+  "juzgado": "LAS VARAS PRIMERO MIXTO",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "25",
+  "juzgado": "LAS VARAS SEGUNDO MIXTO",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "63",
+  "juzgado": "ORALIDAD PARA ADOLESCENTES",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "1",
+  "juzgado": "PRIMERO DE PRIMERA INSTANCIA DEL RAMO CIVIL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "4",
+  "juzgado": "PRIMERO DE PRIMERA INSTANCIA DEL RAMO FAMILIAR",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "7",
+  "juzgado": "PRIMERO DE PRIMERA INSTANCIA DEL RAMO MERCANTIL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "10",
+  "juzgado": "PRIMERO DE PRIMERA INSTANCIA DEL RAMO PENAL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "26",
+  "juzgado": "PUENTE DE CAMOTLAN",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "78",
+  "juzgado": "SALA DE ORALIDAD DEL CENTRO DE JUSTICA PARA MUJER DE TEPIC",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "61",
+  "juzgado": "SALA PENAL DEL TRIBUNAL SUPERIOR DE JUSTICIA DEL ESTADO DE NAYARIT",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "2",
+  "juzgado": "SEGUNDO DE PRIMERA INSTANCIA DEL RAMO CIVIL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "5",
+  "juzgado": "SEGUNDO DE PRIMERA INSTANCIA DEL RAMO FAMILIAR",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "8",
+  "juzgado": "SEGUNDO DE PRIMERA INSTANCIA DEL RAMO MERCANTIL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "11",
+  "juzgado": "SEGUNDO DE PRIMERA INSTANCIA DEL RAMO PENAL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "34",
+  "juzgado": "TECUALA CIVIL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "35",
+  "juzgado": "TECUALA PENAL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "3",
+  "juzgado": "TERCERO DE PRIMERA INSTANCIA DEL RAMO CIVIL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "6",
+  "juzgado": "TERCERO DE PRIMERA INSTANCIA DEL RAMO FAMILIAR",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "9",
+  "juzgado": "TERCERO DE PRIMERA INSTANCIA DEL RAMO MERCANTIL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "12",
+  "juzgado": "TERCERO DE PRIMERA INSTANCIA DEL RAMO PENAL",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "76",
+  "juzgado": "TRIBUNAL LABORAL REGION 1 - TEPIC",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "77",
+  "juzgado": "TRIBUNAL LABORAL REGION 2 - BAHIA",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "38",
+  "juzgado": "XALISCO",
+  "instancia": "PRIMERA INSTANCIA"
+ },
+ {
+  "codigo": "54",
+  "juzgado": "PLENO DEL TSJNAY",
+  "instancia": "SEGUNDA INSTANCIA"
+ },
+ {
+  "codigo": "48",
+  "juzgado": "PRIMERA SALA UNITARIA",
+  "instancia": "SEGUNDA INSTANCIA"
+ },
+ {
+  "codigo": "52",
+  "juzgado": "SALA CIVIL",
+  "instancia": "SEGUNDA INSTANCIA"
+ },
+ {
+  "codigo": "51",
+  "juzgado": "SALA DE JURISDICCION MIXTA",
+  "instancia": "SEGUNDA INSTANCIA"
+ },
+ {
+  "codigo": "55",
+  "juzgado": "SALA FAMILIAR",
+  "instancia": "SEGUNDA INSTANCIA"
+ },
+ {
+  "codigo": "53",
+  "juzgado": "SALA PENAL",
+  "instancia": "SEGUNDA INSTANCIA"
+ },
+ {
+  "codigo": "49",
+  "juzgado": "SEGUNDA SALA UNITARIA",
+  "instancia": "SEGUNDA INSTANCIA"
+ },
+ {
+  "codigo": "50",
+  "juzgado": "TERCERA SALA UNITARIA",
+  "instancia": "SEGUNDA INSTANCIA"
+ }
+]
