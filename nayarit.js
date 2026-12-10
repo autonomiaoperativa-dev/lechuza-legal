@@ -14,6 +14,7 @@ export const PAGINA = 'https://tribunalvirtual-tsjnay.gob.mx/boletin';
 export const ESTADO = 'Nayarit';
 export const DESCRIPCION = 'Boletín judicial del Tribunal Superior de Justicia del Estado de Nayarit';
 export const PREFIJO = 'NAY-';
+export const TRABAJADORES = 2;
 export const GRUPOS = { nay: { prefijo: PREFIJO, nombre: 'todo el estado' } };
 export const es = (codigo) => String(codigo || '').startsWith(PREFIJO);
 export { limiteGuardado };
@@ -49,15 +50,16 @@ export async function catalogo() {
 }
 export const nombre = (codigo) => (CATALOGO || []).find((j) => j.codigo === codigo)?.juzgado || codigo;
 
-const conTurno = crearFila(2, 300);
+const conTurno = crearFila(1, 1500); // el sitio responde 429 si se le pregunta rápido
 const H = { 'User-Agent': UA, Accept: 'application/json', 'X-Requested-With': 'XMLHttpRequest' };
 const celda = (tr, cls) => limpio((tr.match(new RegExp(`class="[^"]*${cls}[^"]*"[^>]*>([\\s\\S]*?)</td>`)) || [])[1]?.replace(/<[^>]+>/g, ' ')
   .replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;/g, ' '));
 async function pagina(fecha, n) {
   let error = '';
-  for (let intento = 1; intento <= 3; intento++) {
+  for (let intento = 1; intento <= 5; intento++) {
     try {
       const r = await conTurno(() => fetch(`${API}?filtrar_por=fecha_acuerdo&fecha_acuerdo=${fecha}&page=${n}`, { headers: H, signal: AbortSignal.timeout(60000) }));
+      if (r.status === 429) { error = "el boletín de Nayarit pidió esperar (429)"; await new Promise((s) => setTimeout(s, 60000 * intento)); continue; }
       if (!r.ok) { error = `HTTP ${r.status}`; } else {
         const j = await r.json();
         if (j && typeof j.html === 'string') return j;

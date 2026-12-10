@@ -128,6 +128,9 @@ async function buscarSeguro(req, res) {
         faltantes = faltantes.filter(([j, d]) => !(mudos.includes(j) && d <= hoy && d < F.limiteGuardado()));
         avisos.push(`Sin información en el sitio oficial de ${F.ESTADO} para: ${mudos.map((j) => F.nombre(j)).join('; ')}. El sitio responde con error para ${mudos.length === 1 ? 'ese juzgado' : 'esos juzgados'}; solo se consultaron los últimos días.`);
       }
+      // Pocas listas (hasta 200) se consultan en vivo en el sitio oficial; solo las búsquedas grandes esperan a la descarga.
+      const anteriores = faltantes.filter(([j, d]) => j.startsWith(g.prefijo) && d < desdeArchivo).length;
+      if (anteriores <= 200) continue;
       const antes = faltantes.length;
       faltantes = faltantes.filter(([j, d]) => !(j.startsWith(g.prefijo) && d < desdeArchivo));
       const omitidas = antes - faltantes.length;
