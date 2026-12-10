@@ -1,0 +1,1292 @@
+[
+ {
+  "codigo": "APATZ_126722",
+  "distrito": "apatzingan",
+  "distrito_nombre": "Apatzingán",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "APATZ_35E192",
+  "distrito": "apatzingan",
+  "distrito_nombre": "Apatzingán",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "APATZ_9578DF",
+  "distrito": "apatzingan",
+  "distrito_nombre": "Apatzingán",
+  "juzgado": "JUZGADO TERCERO CIVIL"
+ },
+ {
+  "codigo": "APATZ_D9E93E",
+  "distrito": "apatzingan",
+  "distrito_nombre": "Apatzingán",
+  "juzgado": "JUZGADO PRIMERO PENAL"
+ },
+ {
+  "codigo": "APATZ_160EFF",
+  "distrito": "apatzingan",
+  "distrito_nombre": "Apatzingán",
+  "juzgado": "JUZGADO SEGUNDO PENAL"
+ },
+ {
+  "codigo": "APATZ_AC8D63",
+  "distrito": "apatzingan",
+  "distrito_nombre": "Apatzingán",
+  "juzgado": "JUZGADO MENOR MIXTO"
+ },
+ {
+  "codigo": "APATZ_0E266E",
+  "distrito": "apatzingan",
+  "distrito_nombre": "Apatzingán",
+  "juzgado": "JUZGADO MENOR MIXTO - CIVIL"
+ },
+ {
+  "codigo": "APATZ_E78A50",
+  "distrito": "apatzingan",
+  "distrito_nombre": "Apatzingán",
+  "juzgado": "JUZGADO MENOR MIXTO - PENAL"
+ },
+ {
+  "codigo": "APATZ_FC9DF3",
+  "distrito": "apatzingan",
+  "distrito_nombre": "Apatzingán",
+  "juzgado": "JUZGADO DE EJECUCIÓN DE SANCIONES PENALES"
+ },
+ {
+  "codigo": "APATZ_B7A598",
+  "distrito": "apatzingan",
+  "distrito_nombre": "Apatzingán",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "APATZ_A16768",
+  "distrito": "apatzingan",
+  "distrito_nombre": "Apatzingán",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "ARIOD_B7A598",
+  "distrito": "ario de rosales",
+  "distrito_nombre": "Ario de Rosales",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "ARIOD_A16768",
+  "distrito": "ario de rosales",
+  "distrito_nombre": "Ario de Rosales",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "ARIOD_6C23D6",
+  "distrito": "ario de rosales",
+  "distrito_nombre": "Ario de Rosales",
+  "juzgado": "JUZGADO MENOR"
+ },
+ {
+  "codigo": "ARIOD_0E266E",
+  "distrito": "ario de rosales",
+  "distrito_nombre": "Ario de Rosales",
+  "juzgado": "JUZGADO MENOR MIXTO - CIVIL"
+ },
+ {
+  "codigo": "ARIOD_E78A50",
+  "distrito": "ario de rosales",
+  "distrito_nombre": "Ario de Rosales",
+  "juzgado": "JUZGADO MENOR MIXTO - PENAL"
+ },
+ {
+  "codigo": "ARTEA_6C23D6",
+  "distrito": "arteaga",
+  "distrito_nombre": "Arteaga",
+  "juzgado": "JUZGADO MENOR"
+ },
+ {
+  "codigo": "ARTEA_5CF98F",
+  "distrito": "arteaga",
+  "distrito_nombre": "Arteaga",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "ARTEA_25DAF8",
+  "distrito": "arteaga",
+  "distrito_nombre": "Arteaga",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "ARTEA_B7A598",
+  "distrito": "arteaga",
+  "distrito_nombre": "Arteaga",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "ARTEA_A16768",
+  "distrito": "arteaga",
+  "distrito_nombre": "Arteaga",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "CIUDA_126722",
+  "distrito": "ciudad hidalgo",
+  "distrito_nombre": "Ciudad Hidalgo",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "CIUDA_35E192",
+  "distrito": "ciudad hidalgo",
+  "distrito_nombre": "Ciudad Hidalgo",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "CIUDA_951F4F",
+  "distrito": "ciudad hidalgo",
+  "distrito_nombre": "Ciudad Hidalgo",
+  "juzgado": "JUZGADO PENAL"
+ },
+ {
+  "codigo": "CIUDA_5CF98F",
+  "distrito": "ciudad hidalgo",
+  "distrito_nombre": "Ciudad Hidalgo",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "CIUDA_25DAF8",
+  "distrito": "ciudad hidalgo",
+  "distrito_nombre": "Ciudad Hidalgo",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "CIUDA_B7A598",
+  "distrito": "ciudad hidalgo",
+  "distrito_nombre": "Ciudad Hidalgo",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "CIUDA_A16768",
+  "distrito": "ciudad hidalgo",
+  "distrito_nombre": "Ciudad Hidalgo",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "COAHU_B7A598",
+  "distrito": "coahuayana",
+  "distrito_nombre": "Coahuayana",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "COAHU_A16768",
+  "distrito": "coahuayana",
+  "distrito_nombre": "Coahuayana",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "COAHU_6C23D6",
+  "distrito": "coahuayana",
+  "distrito_nombre": "Coahuayana",
+  "juzgado": "JUZGADO MENOR"
+ },
+ {
+  "codigo": "COAHU_0E266E",
+  "distrito": "coahuayana",
+  "distrito_nombre": "Coahuayana",
+  "juzgado": "JUZGADO MENOR MIXTO - CIVIL"
+ },
+ {
+  "codigo": "COAHU_E78A50",
+  "distrito": "coahuayana",
+  "distrito_nombre": "Coahuayana",
+  "juzgado": "JUZGADO MENOR MIXTO - PENAL"
+ },
+ {
+  "codigo": "COAHU_11316D",
+  "distrito": "coahuayana",
+  "distrito_nombre": "Coahuayana",
+  "juzgado": "JUZGADO COMUNAL - CIVIL"
+ },
+ {
+  "codigo": "COAHU_32E7DC",
+  "distrito": "coahuayana",
+  "distrito_nombre": "Coahuayana",
+  "juzgado": "JUZGADO COMUNAL - PENAL"
+ },
+ {
+  "codigo": "COALC_B7A598",
+  "distrito": "coalcoman",
+  "distrito_nombre": "Coalcomán",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "COALC_A16768",
+  "distrito": "coalcoman",
+  "distrito_nombre": "Coalcomán",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "COALC_6C23D6",
+  "distrito": "coalcoman",
+  "distrito_nombre": "Coalcomán",
+  "juzgado": "JUZGADO MENOR"
+ },
+ {
+  "codigo": "HUETA_B7A598",
+  "distrito": "Huetamo",
+  "distrito_nombre": "Huetamo",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "HUETA_A16768",
+  "distrito": "Huetamo",
+  "distrito_nombre": "Huetamo",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "HUETA_5CF98F",
+  "distrito": "Huetamo",
+  "distrito_nombre": "Huetamo",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "HUETA_25DAF8",
+  "distrito": "Huetamo",
+  "distrito_nombre": "Huetamo",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "JIQUI_9195FD",
+  "distrito": "Jiquilpan",
+  "distrito_nombre": "Jiquilpan",
+  "juzgado": "JUZGADO CIVIL"
+ },
+ {
+  "codigo": "JIQUI_951F4F",
+  "distrito": "Jiquilpan",
+  "distrito_nombre": "Jiquilpan",
+  "juzgado": "JUZGADO PENAL"
+ },
+ {
+  "codigo": "JIQUI_5CF98F",
+  "distrito": "Jiquilpan",
+  "distrito_nombre": "Jiquilpan",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "JIQUI_25DAF8",
+  "distrito": "Jiquilpan",
+  "distrito_nombre": "Jiquilpan",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "JIQUI_B7A598",
+  "distrito": "Jiquilpan",
+  "distrito_nombre": "Jiquilpan",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "JIQUI_A16768",
+  "distrito": "Jiquilpan",
+  "distrito_nombre": "Jiquilpan",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "LAPIE_126722",
+  "distrito": "la piedad",
+  "distrito_nombre": "La Piedad",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "LAPIE_35E192",
+  "distrito": "la piedad",
+  "distrito_nombre": "La Piedad",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "LAPIE_951F4F",
+  "distrito": "la piedad",
+  "distrito_nombre": "La Piedad",
+  "juzgado": "JUZGADO PENAL"
+ },
+ {
+  "codigo": "LAPIE_B7A598",
+  "distrito": "la piedad",
+  "distrito_nombre": "La Piedad",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "LAPIE_A16768",
+  "distrito": "la piedad",
+  "distrito_nombre": "La Piedad",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "LAPIE_5CF98F",
+  "distrito": "la piedad",
+  "distrito_nombre": "La Piedad",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "LAPIE_25DAF8",
+  "distrito": "la piedad",
+  "distrito_nombre": "La Piedad",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "LAZAR_126722",
+  "distrito": "lazaro cardenas",
+  "distrito_nombre": "Lázaro Cárdenas",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "LAZAR_35E192",
+  "distrito": "lazaro cardenas",
+  "distrito_nombre": "Lázaro Cárdenas",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "LAZAR_9578DF",
+  "distrito": "lazaro cardenas",
+  "distrito_nombre": "Lázaro Cárdenas",
+  "juzgado": "JUZGADO TERCERO CIVIL"
+ },
+ {
+  "codigo": "LAZAR_951F4F",
+  "distrito": "lazaro cardenas",
+  "distrito_nombre": "Lázaro Cárdenas",
+  "juzgado": "JUZGADO PENAL"
+ },
+ {
+  "codigo": "LAZAR_160EFF",
+  "distrito": "lazaro cardenas",
+  "distrito_nombre": "Lázaro Cárdenas",
+  "juzgado": "JUZGADO SEGUNDO PENAL"
+ },
+ {
+  "codigo": "LAZAR_25DAF8",
+  "distrito": "lazaro cardenas",
+  "distrito_nombre": "Lázaro Cárdenas",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "LAZAR_AC8D63",
+  "distrito": "lazaro cardenas",
+  "distrito_nombre": "Lázaro Cárdenas",
+  "juzgado": "JUZGADO MENOR - MIXTO"
+ },
+ {
+  "codigo": "LAZAR_5CF98F",
+  "distrito": "lazaro cardenas",
+  "distrito_nombre": "Lázaro Cárdenas",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "LAZAR_FC9DF3",
+  "distrito": "lazaro cardenas",
+  "distrito_nombre": "Lázaro Cárdenas",
+  "juzgado": "JUZGADO DE EJECUCIÓN DE SANCIONES PENALES"
+ },
+ {
+  "codigo": "LAZAR_A16768",
+  "distrito": "lazaro cardenas",
+  "distrito_nombre": "Lázaro Cárdenas",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "LAZAR_B7A598",
+  "distrito": "lazaro cardenas",
+  "distrito_nombre": "Lázaro Cárdenas",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "LOSRE_126722",
+  "distrito": "los reyes",
+  "distrito_nombre": "Los Reyes",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "LOSRE_35E192",
+  "distrito": "los reyes",
+  "distrito_nombre": "Los Reyes",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "LOSRE_951F4F",
+  "distrito": "los reyes",
+  "distrito_nombre": "Los Reyes",
+  "juzgado": "JUZGADO PENAL"
+ },
+ {
+  "codigo": "LOSRE_5CF98F",
+  "distrito": "los reyes",
+  "distrito_nombre": "Los Reyes",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "LOSRE_25DAF8",
+  "distrito": "los reyes",
+  "distrito_nombre": "Los Reyes",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "LOSRE_B7A598",
+  "distrito": "los reyes",
+  "distrito_nombre": "Los Reyes",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "LOSRE_A16768",
+  "distrito": "los reyes",
+  "distrito_nombre": "Los Reyes",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "MARAV_126722",
+  "distrito": "maravatio",
+  "distrito_nombre": "Maravatío",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "MARAV_35E192",
+  "distrito": "maravatio",
+  "distrito_nombre": "Maravatío",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "MARAV_951F4F",
+  "distrito": "maravatio",
+  "distrito_nombre": "Maravatío",
+  "juzgado": "JUZGADO PENAL"
+ },
+ {
+  "codigo": "MARAV_5CF98F",
+  "distrito": "maravatio",
+  "distrito_nombre": "Maravatío",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "MARAV_25DAF8",
+  "distrito": "maravatio",
+  "distrito_nombre": "Maravatío",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "MARAV_B7A598",
+  "distrito": "maravatio",
+  "distrito_nombre": "Maravatío",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "MARAV_A16768",
+  "distrito": "maravatio",
+  "distrito_nombre": "Maravatío",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "MOREL_97FFAB",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO CIVIL EN LINEA"
+ },
+ {
+  "codigo": "MOREL_126722",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "MOREL_35E192",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "MOREL_9578DF",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO TERCERO CIVIL"
+ },
+ {
+  "codigo": "MOREL_883A02",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO CUARTO CIVIL"
+ },
+ {
+  "codigo": "MOREL_3FCA60",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO QUINTO CIVIL"
+ },
+ {
+  "codigo": "MOREL_370C12",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEXTO CIVIL"
+ },
+ {
+  "codigo": "MOREL_D76B4B",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEPTIMO CIVIL"
+ },
+ {
+  "codigo": "MOREL_0850DD",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO OCTAVO CIVIL"
+ },
+ {
+  "codigo": "MOREL_D9E93E",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO PRIMERO PENAL"
+ },
+ {
+  "codigo": "MOREL_160EFF",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEGUNDO PENAL"
+ },
+ {
+  "codigo": "MOREL_FA4E04",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO TERCERO PENAL"
+ },
+ {
+  "codigo": "MOREL_C08B2A",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO CUARTO PENAL"
+ },
+ {
+  "codigo": "MOREL_4A488E",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO QUINTO PENAL"
+ },
+ {
+  "codigo": "MOREL_145931",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEXTO PENAL"
+ },
+ {
+  "codigo": "MOREL_B7993C",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEPTIMO PENAL"
+ },
+ {
+  "codigo": "MOREL_B7176E",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO OCTAVO PENAL"
+ },
+ {
+  "codigo": "MOREL_A4BB74",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_F508D2",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_6489CE",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_2E5C16",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO TERCERO FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_9CECC3",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO CUARTO FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_123C35",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO QUINTO FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_AACC53",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEXTO FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_CFB3FC",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SÉPTIMO FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_F3897C",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO PRIMERO MENOR CIVIL"
+ },
+ {
+  "codigo": "MOREL_CCD2BB",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEGUNDO MENOR CIVIL"
+ },
+ {
+  "codigo": "MOREL_513BF0",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO TERCERO MENOR CIVIL"
+ },
+ {
+  "codigo": "MOREL_7748BB",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO CUARTO MENOR CIVIL"
+ },
+ {
+  "codigo": "MOREL_0E266E",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO MENOR MIXTO - CIVIL"
+ },
+ {
+  "codigo": "MOREL_E78A50",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO MENOR MIXTO - PENAL"
+ },
+ {
+  "codigo": "MOREL_7916F7",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEGUNDO MENOR PENAL"
+ },
+ {
+  "codigo": "MOREL_606ECF",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO TERCERO MENOR PENAL"
+ },
+ {
+  "codigo": "MOREL_7DBAD6",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO DE LA CAUSA ADOLESCENTES"
+ },
+ {
+  "codigo": "MOREL_C484AA",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO DE APELACION ADOLESCENTES"
+ },
+ {
+  "codigo": "MOREL_FC9DF3",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO DE EJECUCIÓN DE SANCIONES PENALES"
+ },
+ {
+  "codigo": "MOREL_14252D",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEGUNDO DE LA CAUSA ADOLESCENTES"
+ },
+ {
+  "codigo": "MOREL_F8A0F4",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO OCTAVO FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_992113",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO QUINTO MENOR CIVIL"
+ },
+ {
+  "codigo": "MOREL_E9A3DD",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO PRIMERO ORAL FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_235A45",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEGUNDO ORAL FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_540838",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO TERCERO ORAL FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_A59B9F",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO CUARTO ORAL FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_396D62",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO QUINTO ORAL FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_75C01D",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SEXTO ORAL FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_2C756F",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO SÉPTIMO ORAL FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_1D7C56",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO OCTAVO ORAL FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_139539",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO NOVENO ORAL FAMILIAR"
+ },
+ {
+  "codigo": "MOREL_34D61A",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO AUXILIAR EN MATERIA ORAL FAMILIAR ESPECIALIZADO EN ATENCIÓN DE VIOLENCIA FAMILIAR Y VIOLENCIA CONTRA LA MUJER POR RAZÓN DE GÉNERO MORELIA"
+ },
+ {
+  "codigo": "MOREL_02BA2E",
+  "distrito": "morelia",
+  "distrito_nombre": "Morelia",
+  "juzgado": "JUZGADO AUXILIAR EN MATERIA CIVIL, FAMILIAR Y MERCANTIL REGIÓN MORELIA"
+ },
+ {
+  "codigo": "PATZC_126722",
+  "distrito": "patzcuaro",
+  "distrito_nombre": "Pátzcuaro",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "PATZC_35E192",
+  "distrito": "patzcuaro",
+  "distrito_nombre": "Pátzcuaro",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "PATZC_951F4F",
+  "distrito": "patzcuaro",
+  "distrito_nombre": "Pátzcuaro",
+  "juzgado": "JUZGADO PENAL"
+ },
+ {
+  "codigo": "PATZC_B7A598",
+  "distrito": "patzcuaro",
+  "distrito_nombre": "Pátzcuaro",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "PATZC_A16768",
+  "distrito": "patzcuaro",
+  "distrito_nombre": "Pátzcuaro",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "PATZC_5CF98F",
+  "distrito": "patzcuaro",
+  "distrito_nombre": "Pátzcuaro",
+  "juzgado": "JUZGADO MENOR CIVIL"
+ },
+ {
+  "codigo": "PATZC_25DAF8",
+  "distrito": "patzcuaro",
+  "distrito_nombre": "Pátzcuaro",
+  "juzgado": "JUZGADO MENOR PENAL"
+ },
+ {
+  "codigo": "PURUA_9195FD",
+  "distrito": "puruandiro",
+  "distrito_nombre": "Puruándiro",
+  "juzgado": "JUZGADO CIVIL"
+ },
+ {
+  "codigo": "PURUA_951F4F",
+  "distrito": "puruandiro",
+  "distrito_nombre": "Puruándiro",
+  "juzgado": "JUZGADO PENAL"
+ },
+ {
+  "codigo": "PURUA_B7A598",
+  "distrito": "puruandiro",
+  "distrito_nombre": "Puruándiro",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "PURUA_A16768",
+  "distrito": "puruandiro",
+  "distrito_nombre": "Puruándiro",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "PURUA_5CF98F",
+  "distrito": "puruandiro",
+  "distrito_nombre": "Puruándiro",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "PURUA_25DAF8",
+  "distrito": "puruandiro",
+  "distrito_nombre": "Puruándiro",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "SAHUA_9195FD",
+  "distrito": "sahuayo",
+  "distrito_nombre": "Sahuayo",
+  "juzgado": "JUZGADO CIVIL"
+ },
+ {
+  "codigo": "SAHUA_951F4F",
+  "distrito": "sahuayo",
+  "distrito_nombre": "Sahuayo",
+  "juzgado": "JUZGADO PENAL"
+ },
+ {
+  "codigo": "SAHUA_B7A598",
+  "distrito": "sahuayo",
+  "distrito_nombre": "Sahuayo",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "SAHUA_A16768",
+  "distrito": "sahuayo",
+  "distrito_nombre": "Sahuayo",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "SAHUA_5CF98F",
+  "distrito": "sahuayo",
+  "distrito_nombre": "Sahuayo",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "SAHUA_25DAF8",
+  "distrito": "sahuayo",
+  "distrito_nombre": "Sahuayo",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "TACAM_9195FD",
+  "distrito": "tacambaro",
+  "distrito_nombre": "Tacámbaro",
+  "juzgado": "JUZGADO CIVIL"
+ },
+ {
+  "codigo": "TACAM_951F4F",
+  "distrito": "tacambaro",
+  "distrito_nombre": "Tacámbaro",
+  "juzgado": "JUZGADO PENAL"
+ },
+ {
+  "codigo": "TACAM_B7A598",
+  "distrito": "tacambaro",
+  "distrito_nombre": "Tacámbaro",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "TACAM_A16768",
+  "distrito": "tacambaro",
+  "distrito_nombre": "Tacámbaro",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "TACAM_5CF98F",
+  "distrito": "tacambaro",
+  "distrito_nombre": "Tacámbaro",
+  "juzgado": "JUZGADO MENOR CIVIL"
+ },
+ {
+  "codigo": "TACAM_25DAF8",
+  "distrito": "tacambaro",
+  "distrito_nombre": "Tacámbaro",
+  "juzgado": "JUZGADO MENOR PENAL"
+ },
+ {
+  "codigo": "TANHU_B7A598",
+  "distrito": "tanhuato",
+  "distrito_nombre": "Tanhuato",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "TANHU_A16768",
+  "distrito": "tanhuato",
+  "distrito_nombre": "Tanhuato",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "TANHU_5CF98F",
+  "distrito": "tanhuato",
+  "distrito_nombre": "Tanhuato",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "TANHU_25DAF8",
+  "distrito": "tanhuato",
+  "distrito_nombre": "Tanhuato",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "URUAP_126722",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "URUAP_35E192",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "URUAP_9578DF",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO TERCERO CIVIL"
+ },
+ {
+  "codigo": "URUAP_D9E93E",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO PRIMERO PENAL"
+ },
+ {
+  "codigo": "URUAP_160EFF",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO SEGUNDO PENAL"
+ },
+ {
+  "codigo": "URUAP_FA4E04",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO TERCERO PENAL"
+ },
+ {
+  "codigo": "URUAP_C08B2A",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO CUARTO PENAL"
+ },
+ {
+  "codigo": "URUAP_0E266E",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO MENOR MIXTO - CIVIL"
+ },
+ {
+  "codigo": "URUAP_E78A50",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO MENOR MIXTO - PENAL"
+ },
+ {
+  "codigo": "URUAP_EBD72B",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO PRIMERO MENOR MIXTO"
+ },
+ {
+  "codigo": "URUAP_3089EA",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO SEGUNDO MENOR MIXTO - PENAL"
+ },
+ {
+  "codigo": "URUAP_82E4A8",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO SEGUNDO MENOR MIXTO - CIVIL"
+ },
+ {
+  "codigo": "URUAP_7DBAD6",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO DE LA CAUSA ADOLESCENTES"
+ },
+ {
+  "codigo": "URUAP_FC9DF3",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO DE EJECUCIÓN DE SANCIONES PENALES"
+ },
+ {
+  "codigo": "URUAP_F508D2",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR"
+ },
+ {
+  "codigo": "URUAP_6489CE",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR"
+ },
+ {
+  "codigo": "URUAP_2E5C16",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO TERCERO FAMILIAR"
+ },
+ {
+  "codigo": "URUAP_11316D",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO COMUNAL - CIVIL"
+ },
+ {
+  "codigo": "URUAP_32E7DC",
+  "distrito": "uruapan",
+  "distrito_nombre": "Uruapan",
+  "juzgado": "JUZGADO COMUNAL - PENAL"
+ },
+ {
+  "codigo": "ZACAP_9195FD",
+  "distrito": "zacapu",
+  "distrito_nombre": "Zacapu",
+  "juzgado": "JUZGADO CIVIL"
+ },
+ {
+  "codigo": "ZACAP_951F4F",
+  "distrito": "zacapu",
+  "distrito_nombre": "Zacapu",
+  "juzgado": "JUZGADO PENAL"
+ },
+ {
+  "codigo": "ZACAP_5CF98F",
+  "distrito": "zacapu",
+  "distrito_nombre": "Zacapu",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "ZACAP_25DAF8",
+  "distrito": "zacapu",
+  "distrito_nombre": "Zacapu",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "ZACAP_A16768",
+  "distrito": "zacapu",
+  "distrito_nombre": "Zacapu",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "ZACAP_B7A598",
+  "distrito": "zacapu",
+  "distrito_nombre": "Zacapu",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "ZAMOR_126722",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "ZAMOR_35E192",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "ZAMOR_9578DF",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO TERCERO CIVIL"
+ },
+ {
+  "codigo": "ZAMOR_F508D2",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR"
+ },
+ {
+  "codigo": "ZAMOR_6489CE",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR"
+ },
+ {
+  "codigo": "ZAMOR_2E5C16",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO TERCERO FAMILIAR"
+ },
+ {
+  "codigo": "ZAMOR_D9E93E",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO PRIMERO PENAL"
+ },
+ {
+  "codigo": "ZAMOR_160EFF",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO SEGUNDO PENAL"
+ },
+ {
+  "codigo": "ZAMOR_FA4E04",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO TERCERO PENAL"
+ },
+ {
+  "codigo": "ZAMOR_2A3C01",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO PRIMERO MENOR MIXTO-CIVIL"
+ },
+ {
+  "codigo": "ZAMOR_82E4A8",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO SEGUNDO MENOR MIXTO-CIVIL"
+ },
+ {
+  "codigo": "ZAMOR_9D1AEC",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO PRIMERO MENOR MIXTO-PENAL"
+ },
+ {
+  "codigo": "ZAMOR_FC9DF3",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO DE EJECUCIÓN DE SANCIONES PENALES"
+ },
+ {
+  "codigo": "ZAMOR_3089EA",
+  "distrito": "zamora",
+  "distrito_nombre": "Zamora",
+  "juzgado": "JUZGADO SEGUNDO MENOR MIXTO-PENAL"
+ },
+ {
+  "codigo": "ZINAP_B7A598",
+  "distrito": "zinapecuaro",
+  "distrito_nombre": "Zinapécuaro",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ },
+ {
+  "codigo": "ZINAP_A16768",
+  "distrito": "zinapecuaro",
+  "distrito_nombre": "Zinapécuaro",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "ZINAP_5CF98F",
+  "distrito": "zinapecuaro",
+  "distrito_nombre": "Zinapécuaro",
+  "juzgado": "JUZGADO MENOR - CIVIL"
+ },
+ {
+  "codigo": "ZINAP_25DAF8",
+  "distrito": "zinapecuaro",
+  "distrito_nombre": "Zinapécuaro",
+  "juzgado": "JUZGADO MENOR - PENAL"
+ },
+ {
+  "codigo": "ZITAC_126722",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO PRIMERO CIVIL"
+ },
+ {
+  "codigo": "ZITAC_35E192",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO SEGUNDO CIVIL"
+ },
+ {
+  "codigo": "ZITAC_951F4F",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO PENAL"
+ },
+ {
+  "codigo": "ZITAC_160EFF",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO SEGUNDO PENAL"
+ },
+ {
+  "codigo": "ZITAC_6C23D6",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO MENOR"
+ },
+ {
+  "codigo": "ZITAC_5CF98F",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO MENOR CIVIL"
+ },
+ {
+  "codigo": "ZITAC_25DAF8",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO MENOR PENAL"
+ },
+ {
+  "codigo": "ZITAC_FC9DF3",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO DE EJECUCIÓN DE SANCIONES PENALES"
+ },
+ {
+  "codigo": "ZITAC_A4BB74",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO FAMILIAR"
+ },
+ {
+  "codigo": "ZITAC_F508D2",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR"
+ },
+ {
+  "codigo": "ZITAC_6489CE",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR"
+ },
+ {
+  "codigo": "ZITAC_A16768",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO MIXTO - PENAL"
+ },
+ {
+  "codigo": "ZITAC_B7A598",
+  "distrito": "zitacuaro",
+  "distrito_nombre": "Zitácuaro",
+  "juzgado": "JUZGADO MIXTO - CIVIL"
+ }
+]
