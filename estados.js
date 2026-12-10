@@ -10,6 +10,7 @@ import * as aguascalientes from './aguascalientes.js';
 import * as nayarit from './nayarit.js';
 import * as durango from './durango.js';
 import * as colima from './colima.js';
+import * as chihuahua from './chihuahua.js';
 
 const enlace = (url, texto) => `<a href="${url}" target="_blank" rel="noopener">${texto}</a>`;
 
@@ -32,6 +33,7 @@ export const EXTRA = [
   { m: nayarit }, // datos de pantalla en nayarit.js (META)
   { m: durango }, // datos de pantalla en durango.js (META)
   { m: colima }, // datos de pantalla en colima.js (META)
+  { m: chihuahua }, // datos de pantalla en chihuahua.js (META)
 ].map((x) => ({ ...x, ...(x.m.META || {}) }));
 
 export const MODULOS = EXTRA.map((x) => x.m);

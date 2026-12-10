@@ -1,7 +1,7 @@
 {
   "_nota": "Descargas grandes (10 años) que el vigilante (continuar-descargas.js) mantiene vivas, en orden de cercanía a SLP. Los estados con descargador genérico solo llevan \"modulo\" (y actualizar-estados.js los actualiza cada día). Para agregar un estado: una línea más.",
   "desde_objetivo": "2016-11-18",
-  "a_la_vez": 7,
+  "a_la_vez": 10,
   "descargas": [
     { "modulo": "aguascalientes" },
     { "nombre": "zacatecas", "bat": "DESCARGAR TODO ZACATECAS.bat", "estado": "indexar_estado_zacatecas.json", "lock": "indexar-zacatecas.lock" },
@@ -9,6 +9,7 @@
     { "nombre": "jalisco", "bat": "DESCARGAR TODO JALISCO.bat", "estado": "indexar_estado_jalisco.json", "lock": "indexar-jalisco.lock" },
     { "modulo": "nayarit", "km": 410 },
     { "modulo": "durango", "km": 429, "desde": "2026-10-01", "_nota": "el sitio solo guarda unas semanas" },
-    { "modulo": "colima", "km": 431, "desde": "2019-06-01", "_nota": "antes de 2020 el sitio no tiene listas" }
+    { "modulo": "colima", "km": 431, "desde": "2019-06-01", "_nota": "antes de 2020 el sitio no tiene listas" },
+    { "modulo": "chihuahua", "km": 884 }
   ]
 }

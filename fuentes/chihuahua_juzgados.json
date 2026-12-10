@@ -1,0 +1,1418 @@
+[
+ {
+  "codigo": "30121000101",
+  "juzgado": "JUZGADO MIXTO EN MATERIAS CIVIL Y FAMILIAR DE SISTEMA TRADICIONAL Y FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "30121000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO CIVIL",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "30121000103",
+  "juzgado": "JUZGADO PRIMERO CIVIL POR AUDIENCIAS",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "30121000104",
+  "juzgado": "JUZGADO SEGUNDO CIVIL POR AUDIENCIAS",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "40121000101",
+  "juzgado": "JUZGADO PRIMERO DE LO PENAL DELICIAS, CHIHUAHUA",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "40121000102",
+  "juzgado": "JUZGADO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "40121000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO ABRAHAM GNLZ",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "40121000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO ABRAHAM GONZALEZ",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "40121000112",
+  "juzgado": "JUZGADO DE ADOLESCENTES INFRACTORES, DISTRITO ABRAHAM GNLZ",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "40121000120",
+  "juzgado": "TRIBUNAL DE JUICIO ORAL Y DE GARANTIA (ABRAHAM GONZALEZ)",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "50121000101",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "50121000102",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "50121000103",
+  "juzgado": "JUZGADO MIXTO EN MATERIAS CIV. Y FAM. DE SISTEMA TRADICIONAL Y FAMILIAR POR AUDIENCIAS.",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "90000000000",
+  "juzgado": "TRIBUNALES EXTERNOS",
+  "distrito_id": 1,
+  "distrito": "1"
+ },
+ {
+  "codigo": "40227000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO ANDRÉS DEL RÍO",
+  "distrito_id": 2,
+  "distrito": "2"
+ },
+ {
+  "codigo": "40227000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO ANDRÉS DEL RÍO",
+  "distrito_id": 2,
+  "distrito": "2"
+ },
+ {
+  "codigo": "40227000112",
+  "juzgado": "JUZGADO DE ADOLESCENTES INFRACTORES, DISTRITO ANDRÉS DEL RÍO",
+  "distrito_id": 2,
+  "distrito": "2"
+ },
+ {
+  "codigo": "40227000113",
+  "juzgado": "TRIBUNAL DE JUICIOS ORALES Y DE GARANTIA ANDRÉS DEL RÍO",
+  "distrito_id": 2,
+  "distrito": "2"
+ },
+ {
+  "codigo": "60227000101",
+  "juzgado": "JUZGADO MIXTO POR SISTEMA",
+  "distrito_id": 2,
+  "distrito": "2"
+ },
+ {
+  "codigo": "40320000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO ARTEAGA",
+  "distrito_id": 3,
+  "distrito": "3"
+ },
+ {
+  "codigo": "40320000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO ARTEAGA",
+  "distrito_id": 3,
+  "distrito": "3"
+ },
+ {
+  "codigo": "40320000112",
+  "juzgado": "JUZGADO DE ADOLESCENTES INFRACTORES, DISTRITO ARTEAGA",
+  "distrito_id": 3,
+  "distrito": "3"
+ },
+ {
+  "codigo": "40320000113",
+  "juzgado": "TRIBUNAL DE JUICIOS ORALES Y DE GARANTIA (ARTEAGA)",
+  "distrito_id": 3,
+  "distrito": "3"
+ },
+ {
+  "codigo": "60320000101",
+  "juzgado": "JUZGADO DE EJECUCION DE PENAS Y MIXTO",
+  "distrito_id": 3,
+  "distrito": "3"
+ },
+ {
+  "codigo": "60320000102",
+  "juzgado": "JUZGADO DE EJECUCION DE PENAS CON SISTEMA TRADICIONAL Y MIXTOS (ARTEAGA)",
+  "distrito_id": 3,
+  "distrito": "3"
+ },
+ {
+  "codigo": "30417000101",
+  "juzgado": "JUZGADO PRIMERO DE LO CIVIL",
+  "distrito_id": 4,
+  "distrito": "4"
+ },
+ {
+  "codigo": "30417000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO CIVIL",
+  "distrito_id": 4,
+  "distrito": "4"
+ },
+ {
+  "codigo": "30417000103",
+  "juzgado": "JUZGADO CIVIL POR AUDIENCIAS",
+  "distrito_id": 4,
+  "distrito": "4"
+ },
+ {
+  "codigo": "30417000104",
+  "juzgado": "JUZGADO SEGUNDO CIVIL POR AUDIENCIAS",
+  "distrito_id": 4,
+  "distrito": "4"
+ },
+ {
+  "codigo": "40417000101",
+  "juzgado": "JUZGADO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 4,
+  "distrito": "4"
+ },
+ {
+  "codigo": "40417000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO PENAL CUAUHTEMOC, CHIHUAHUA",
+  "distrito_id": 4,
+  "distrito": "4"
+ },
+ {
+  "codigo": "40417000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO BENITO JUAREZ",
+  "distrito_id": 4,
+  "distrito": "4"
+ },
+ {
+  "codigo": "40417000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO BENITO JUAREZ",
+  "distrito_id": 4,
+  "distrito": "4"
+ },
+ {
+  "codigo": "40417000112",
+  "juzgado": "JUZGADO DE ADOLESCENTES INFRACTORES, DISTRITO BENITO JUAREZ",
+  "distrito_id": 4,
+  "distrito": "4"
+ },
+ {
+  "codigo": "50417000101",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 4,
+  "distrito": "4"
+ },
+ {
+  "codigo": "50417000102",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 4,
+  "distrito": "4"
+ },
+ {
+  "codigo": "90417000161",
+  "juzgado": "TRIBUNAL DE JUICIOS ORALES Y DE GARANTIA (BENITO JU-REZ)",
+  "distrito_id": 4,
+  "distrito": "4"
+ },
+ {
+  "codigo": "10537000109",
+  "juzgado": "PRIMERA SALA CIVIL REGIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "10537000110",
+  "juzgado": "SEGUNDA SALA CIVIL REGIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "10537000112",
+  "juzgado": "TERCERA SALA CIVIL REGIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "10537000111",
+  "juzgado": "SALA FAMILIAR REGIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "20537000108",
+  "juzgado": "PRIMERA SALA PENAL REGIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "20537000109",
+  "juzgado": "SEGUNDA SALA PENAL REGIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "20537000110",
+  "juzgado": "TERCERA SALA PENAL REGIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "20537000111",
+  "juzgado": "CUARTA SALA PENAL REGIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "20537000112",
+  "juzgado": "QUINTA SALA PENAL REGIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000101",
+  "juzgado": "JUZGADO PRIMERO DE LO CIVIL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO CIVIL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000103",
+  "juzgado": "JUZGADO TERCERO DE LO CIVIL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000104",
+  "juzgado": "JUZGADO CUARTO DE LO CIVIL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000105",
+  "juzgado": "JUZGADO QUINTO DE LO CIVIL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000106",
+  "juzgado": "JUZGADO SEXTO DE LO CIVIL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000107",
+  "juzgado": "JUZGADO SEPTIMO DE LO CIVIL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000108",
+  "juzgado": "JUZGADO OCTAVO DE LO CIVIL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000109",
+  "juzgado": "JUZGADO PRIMERO CIVIL POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000110",
+  "juzgado": "JUZGADO SEGUNDO CIVIL POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000111",
+  "juzgado": "JUZGADO TERCERO CIVIL POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000112",
+  "juzgado": "JUZGADO PRIMERO MERCANTIL POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000113",
+  "juzgado": "JUZGADO QUINTO CIVIL POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000114",
+  "juzgado": "JUZGADO SEXTO CIVIL POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000115",
+  "juzgado": "JUZGADO SEPTIMO CIVIL POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000116",
+  "juzgado": "JUZGADO OCTAVO CIVIL POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000117",
+  "juzgado": "JUZGADO SEGUNDO MERCANTIL POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30537000118",
+  "juzgado": "JUZGADO TERCERO MERCANTIL POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000101",
+  "juzgado": "JUZGADO PRIMERO DE LO PENAL JUAREZ, CHIHUAHUA",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000102",
+  "juzgado": "JUZGADO SEGUNDO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000103",
+  "juzgado": "JUZGADO TERCERO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000104",
+  "juzgado": "JUZGADO CUARTO DE LO PENAL JUAREZ, CHIHUAHUA",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000105",
+  "juzgado": "JUZGADO PRIMERO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000106",
+  "juzgado": "JUZGADO SEXTO DE LO PENAL JUAREZ, CHIHUAHUA",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000107",
+  "juzgado": "JUZGADO SÚPTIMO DE LO PENAL, JUAREZ, CHIHUAHUA",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000108",
+  "juzgado": "JUZGADO OCTAVO DE LO PENAL JUAREZ, CHIHUAHUA",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000110",
+  "juzgado": "JUZGADO DE GARANTIA, DISTRITO BRAVOS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO BRAVOS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000112",
+  "juzgado": "JUZGADO DE ADOLESCENTES INFRACTORES, DISTRITO BRAVOS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000114",
+  "juzgado": "TRIBUNAL DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000901",
+  "juzgado": "JUZGADO PRIMERO DE EJECUCIËN DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL DEL DISTRITO JUDICIAL BRAVOS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000902",
+  "juzgado": "JUZGADO SEGUNDO DE EJECUCIËN DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL DEL DISTRITO JUDICIAL BRAVOS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000903",
+  "juzgado": "JUZGADO TERCERO DE EJECUCIËN DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL DEL DISTRITO JUDICIAL BRAVOS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000101",
+  "juzgado": "JUZGADO FAMILIAR TRADICIONAL",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO FAMILIAR",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000103",
+  "juzgado": "JUZGADO TERCERO DE LO FAMILIAR",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000104",
+  "juzgado": "JUZGADO CUARTO DE LO FAMILIAR",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000105",
+  "juzgado": "JUZGADO QUINTO DE LO FAMILIAR",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000106",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000107",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000108",
+  "juzgado": "JUZGADO TERCERO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000109",
+  "juzgado": "JUZGADO CUARTO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000110",
+  "juzgado": "JUZGADO QUINTO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000111",
+  "juzgado": "JUZGADO SEXTO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000112",
+  "juzgado": "JUZGADO SEPTIMO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000113",
+  "juzgado": "JUZGADO OCTAVO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000114",
+  "juzgado": "JUZGADO NOVENO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000115",
+  "juzgado": "CENTRO AUXILIAR, JUZGADO FAMILIAR",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "50537000116",
+  "juzgado": "JUZGADO FAMILIAR COADYUVANTE",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "40537000115",
+  "juzgado": "TRIBUNAL MIXTO ESPECIALIZADO EN VIOLENCIA DE GÉNERO",
+  "distrito_id": 5,
+  "distrito": "5"
+ },
+ {
+  "codigo": "30611000101",
+  "juzgado": "JUZGADO PRIMERA INSTANCIA CIVIL",
+  "distrito_id": 6,
+  "distrito": "6"
+ },
+ {
+  "codigo": "30611000102",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA MIXTO EN MATÉRIA CIVIL Y FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 6,
+  "distrito": "6"
+ },
+ {
+  "codigo": "30611000103",
+  "juzgado": "JUZGADO DE PRIMERA INSTANCIA EN MATERIA CIVIL Y FAMILIAR DEL SISTEMA TRADICIONAL Y POR AUDIENCIAS",
+  "distrito_id": 6,
+  "distrito": "6"
+ },
+ {
+  "codigo": "40611000101",
+  "juzgado": "JUZGADO PRIMERO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 6,
+  "distrito": "6"
+ },
+ {
+  "codigo": "40611000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO PENAL CAMARGO, CHIHUAHUA",
+  "distrito_id": 6,
+  "distrito": "6"
+ },
+ {
+  "codigo": "40611000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO CAMARGO",
+  "distrito_id": 6,
+  "distrito": "6"
+ },
+ {
+  "codigo": "40611000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO CAMARGO",
+  "distrito_id": 6,
+  "distrito": "6"
+ },
+ {
+  "codigo": "40611000112",
+  "juzgado": "JUZGADO DE ADOLESCENTES INFRACTORES, DISTRITO CAMARGO",
+  "distrito_id": 6,
+  "distrito": "6"
+ },
+ {
+  "codigo": "40611000113",
+  "juzgado": "TRIBUNAL DE JUICIOS ORALES Y DE GARANTIA (CAMARGO)",
+  "distrito_id": 6,
+  "distrito": "6"
+ },
+ {
+  "codigo": "30750000101",
+  "juzgado": "JUZGADO PRIMERO CIVIL",
+  "distrito_id": 7,
+  "distrito": "7"
+ },
+ {
+  "codigo": "30750000102",
+  "juzgado": "JUZGADO SEGUNDO CIVIL",
+  "distrito_id": 7,
+  "distrito": "7"
+ },
+ {
+  "codigo": "30750000103",
+  "juzgado": "JUZGADO CIVIL POR AUDIENCIAS",
+  "distrito_id": 7,
+  "distrito": "7"
+ },
+ {
+  "codigo": "30750000104",
+  "juzgado": "JUZGADO DE MIXTO CIV FAM TRAD Y AUD",
+  "distrito_id": 7,
+  "distrito": "7"
+ },
+ {
+  "codigo": "40750000101",
+  "juzgado": "JUZGADO PRIMERO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 7,
+  "distrito": "7"
+ },
+ {
+  "codigo": "40750000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO PENAL NUEVO CASAS GRANDES, CHIHUAHUA",
+  "distrito_id": 7,
+  "distrito": "7"
+ },
+ {
+  "codigo": "40750000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO GALEANA",
+  "distrito_id": 7,
+  "distrito": "7"
+ },
+ {
+  "codigo": "40750000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO GALEANA",
+  "distrito_id": 7,
+  "distrito": "7"
+ },
+ {
+  "codigo": "40750000112",
+  "juzgado": "JUZGADO DE ADOLESCENTES INFRACTORES, DISTRITO GALEANA",
+  "distrito_id": 7,
+  "distrito": "7"
+ },
+ {
+  "codigo": "40750000113",
+  "juzgado": "TRIBUNAL DE JUICIOS ORALES Y DE GARANTIA (GALEANA)",
+  "distrito_id": 7,
+  "distrito": "7"
+ },
+ {
+  "codigo": "50750000101",
+  "juzgado": "JUZGADO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 7,
+  "distrito": "7"
+ },
+ {
+  "codigo": "30831000101",
+  "juzgado": "JUZGADO MIXTO POR SISTEMA",
+  "distrito_id": 8,
+  "distrito": "8"
+ },
+ {
+  "codigo": "40831000101",
+  "juzgado": "JUZGADO PRIMERO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 8,
+  "distrito": "8"
+ },
+ {
+  "codigo": "40831000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO PENAL GUERRERO, CHIHUAHUA",
+  "distrito_id": 8,
+  "distrito": "8"
+ },
+ {
+  "codigo": "40831000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO GUERRERO",
+  "distrito_id": 8,
+  "distrito": "8"
+ },
+ {
+  "codigo": "40831000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO GUERRERO",
+  "distrito_id": 8,
+  "distrito": "8"
+ },
+ {
+  "codigo": "40831000112",
+  "juzgado": "TRIBUNAL DE ADOLESCENTES INFRACTORES, DISTRITO GUERRERO",
+  "distrito_id": 8,
+  "distrito": "8"
+ },
+ {
+  "codigo": "40831000113",
+  "juzgado": "TRIBUNAL DE JUICIOS ORALES Y DE GARANTIA (GUERRERO)",
+  "distrito_id": 8,
+  "distrito": "8"
+ },
+ {
+  "codigo": "10932000101",
+  "juzgado": "SALA CIVIL REGIONAL HIDALGO",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "20932000101",
+  "juzgado": "SALA PENAL REGIONAL HIDALGO",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "30932000101",
+  "juzgado": "JUZG. CIVIL TRADICIONAL Y POR AUDIENCIAS PARRAL, CHIHUAHUA",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "30932000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO CIVIL",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "30932000103",
+  "juzgado": "JUZGADO PRIMERO CIVIL POR AUDIENCIAS",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "30932000104",
+  "juzgado": "JUZGADO SEGUNDO CIVIL POR AUDIENCIAS",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "30932000105",
+  "juzgado": "JUZGADO CIVIL TRADICIONAL Y POR AUDIENCIAS PARRAL, CHIHUAHUA",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "40932000101",
+  "juzgado": "JUZGADO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "40932000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO HIDALGO",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "40932000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO HIDALGO,PARRAL",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "40932000112",
+  "juzgado": "JUZGADO DE ADOLESCENTES INFRACTORES, DISTRITO HIDALGO",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "40932000113",
+  "juzgado": "TRIBUNAL DE JUICIO ORAL Y DE GARANTIA (HIDALGO)",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "50932000101",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "50932000102",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "40932000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO PENAL PARRAL, CHIHUAHUA",
+  "distrito_id": 9,
+  "distrito": "9"
+ },
+ {
+  "codigo": "31036000101",
+  "juzgado": "JUZGADO PRIMERA INSTANCIA CIVIL",
+  "distrito_id": 10,
+  "distrito": "10"
+ },
+ {
+  "codigo": "41036000101",
+  "juzgado": "JUZGADO PRIMERO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 10,
+  "distrito": "10"
+ },
+ {
+  "codigo": "41036000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO PENAL JIMENEZ, CHIHUAHUA",
+  "distrito_id": 10,
+  "distrito": "10"
+ },
+ {
+  "codigo": "41036000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO JIMENEZ",
+  "distrito_id": 10,
+  "distrito": "10"
+ },
+ {
+  "codigo": "41036000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO JIMENEZ",
+  "distrito_id": 10,
+  "distrito": "10"
+ },
+ {
+  "codigo": "41036000112",
+  "juzgado": "JUZGADO DE ADOLESCENTES INFRACTORES, DISTRITO JIMENEZ",
+  "distrito_id": 10,
+  "distrito": "10"
+ },
+ {
+  "codigo": "41036000113",
+  "juzgado": "TRIBUNAL DE JUICIOS ORALES Y DE GARANTIA (JIMENEZ)",
+  "distrito_id": 10,
+  "distrito": "10"
+ },
+ {
+  "codigo": "31152000101",
+  "juzgado": "JUZGADO PRIMERA INSTANCIA CIVIL",
+  "distrito_id": 11,
+  "distrito": "11"
+ },
+ {
+  "codigo": "41152000101",
+  "juzgado": "JUZGADO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 11,
+  "distrito": "11"
+ },
+ {
+  "codigo": "41152000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO OJINAGA",
+  "distrito_id": 11,
+  "distrito": "11"
+ },
+ {
+  "codigo": "41152000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO MANUEL OJINAGA",
+  "distrito_id": 11,
+  "distrito": "11"
+ },
+ {
+  "codigo": "41152000112",
+  "juzgado": "JUZGADO DE ADOLESCENTES INFRACTORES, DISTRITO OJINAGA",
+  "distrito_id": 11,
+  "distrito": "11"
+ },
+ {
+  "codigo": "41152000113",
+  "juzgado": "TRIBUNAL DE JUICIOS ORALES Y DE GARANTIA (MANUEL OJINAGA)",
+  "distrito_id": 11,
+  "distrito": "11"
+ },
+ {
+  "codigo": "61229000101",
+  "juzgado": "JUZGADO DE EJECUCION DE PENAS Y MIXTO",
+  "distrito_id": 12,
+  "distrito": "12"
+ },
+ {
+  "codigo": "41129000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO MINA",
+  "distrito_id": 12,
+  "distrito": "12"
+ },
+ {
+  "codigo": "41129000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO MINA",
+  "distrito_id": 12,
+  "distrito": "12"
+ },
+ {
+  "codigo": "41129000112",
+  "juzgado": "JUZGADO DE ADOLESCENTES INFRACTORES, DISTRITO MINA",
+  "distrito_id": 12,
+  "distrito": "12"
+ },
+ {
+  "codigo": "41229000101",
+  "juzgado": "JUZGADOS DE EJECUCION DE PENAS CON SISTEMA TRADICIONAL Y MIXTOS (MINA)",
+  "distrito_id": 12,
+  "distrito": "12"
+ },
+ {
+  "codigo": "41229000113",
+  "juzgado": "TRIBUNAL DE JUICIOS ORALES Y DE GARANTIA (MINA)",
+  "distrito_id": 12,
+  "distrito": "12"
+ },
+ {
+  "codigo": "31319000101",
+  "juzgado": "JUZGADO PRIMERO DE LO CIVIL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO CIVIL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000103",
+  "juzgado": "JUZGADO TERCERO DE LO CIVIL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000104",
+  "juzgado": "JUZGADO CUARTO DE LO CIVIL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000105",
+  "juzgado": "JUZGADO QUINTO DE LO CIVIL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000106",
+  "juzgado": "JUZGADO SEXTO DE LO CIVIL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000107",
+  "juzgado": "JUZGADO SEPTIMO DE LO CIVIL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000108",
+  "juzgado": "JUZGADO OCTAVO DE LO CIVIL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000109",
+  "juzgado": "JUZGADO PRIMERO MERCANTIL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000110",
+  "juzgado": "JUZGADO SEGUNDO MERCANTIL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000111",
+  "juzgado": "JUZGADO PRIMERO MERCANTIL POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000112",
+  "juzgado": "JUZGADO CUARTO CIVIL POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000113",
+  "juzgado": "JUZGADO QUINTO CIVIL POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000114",
+  "juzgado": "JUZGADO SEXTO CIVIL POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000115",
+  "juzgado": "JUZGADO TERCERO MERCANTIL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000116",
+  "juzgado": "JUZGADO CUARTO MERCANTIL Y ESPECIALIZADO EN EXTINCIÓN DE DOMINIO",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000117",
+  "juzgado": "JUZGADO NOVENO CIVIL POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000118",
+  "juzgado": "JUZGADO DECIMO CIVIL POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000243",
+  "juzgado": "JUZGADO DECIMO PRIMERO CIVIL POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000119",
+  "juzgado": "JUZGADO DECIMO SEGUNDO CIVIL POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "31319000120",
+  "juzgado": "JUZGADO DECIMO TERCERO CIVIL POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000101",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000102",
+  "juzgado": "JUZGADO SEGUNDO DE LO FAMILIAR",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000103",
+  "juzgado": "JUZGADO TERCERO DE LO FAMILIAR",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000104",
+  "juzgado": "JUZGADO CUARTO DE LO FAMILIAR",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000105",
+  "juzgado": "JUZGADO QUINTO DE LO FAMILIAR",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000106",
+  "juzgado": "JUZGADO PRIMERO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000107",
+  "juzgado": "JUZGADO SEGUNDO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000108",
+  "juzgado": "JUZGADO TERCERO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000109",
+  "juzgado": "JUZGADO CUARTO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000110",
+  "juzgado": "JUZGADO QUINTO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000111",
+  "juzgado": "JUZGADO SEXTO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000112",
+  "juzgado": "JUZGADO SEPTIMO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000113",
+  "juzgado": "JUZGADO OCTAVO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000114",
+  "juzgado": "JUZGADO NOVENO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000115",
+  "juzgado": "JUZGADO DECIMO FAMILIAR POR AUDIENCIAS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000116",
+  "juzgado": "CENTRO AUXILIAR, JUZGADO FAMILIAR",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000117",
+  "juzgado": "JUZGADO FAMILIAR TRADICIONAL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000118",
+  "juzgado": "JUZGADO FAMILIAR COADYUVANTE",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "51319000120",
+  "juzgado": "TRIB. ESP. EN MED. PROT. Y RECT.",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "41319000102",
+  "juzgado": "JUZGADO PRIMERO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "41319000103",
+  "juzgado": "JUZGADO SEGUNDO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "41319000104",
+  "juzgado": "JUZGADO TERCERO DE EJECUCION DE PENAS CON FUNCIONES DE SISTEMA TRADICIONAL",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "41319000101",
+  "juzgado": "JUZGADO PRIMERO DE LO PENAL AQUILES SERDAN, CHIHUAHUA",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "41319000105",
+  "juzgado": "JUZGADO QUINTO DE LO PENAL AQUILES SERDAN, CHIHUAHUA",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "41319000106",
+  "juzgado": "JUZGADO SEXTO DE LO PENAL AQUILES SERDAN, CHIHUAHUA",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "41319000107",
+  "juzgado": "JUZGADO SEPTIMO DE LO PENAL AQUILES SERDAN, CHIHUAHUA",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "41319000108",
+  "juzgado": "JUZGADO OCTAVO DE LO PENAL AQUILES SERDAN, CHIHUAHUA",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "41319000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO MORELOS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "41319000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO MORELOS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "41319000112",
+  "juzgado": "JUZ. DE ADOLESCENTES INFRACTORES MORELOS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "91319000297",
+  "juzgado": "JUZGADO MIXTO ESPECIALIZADO EN EXHORTOS",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "91319000298",
+  "juzgado": "TRIBUNAL DE TRATAMIENTO DE ADICCIONES",
+  "distrito_id": 13,
+  "distrito": "13"
+ },
+ {
+  "codigo": "41451000101",
+  "juzgado": "JUZGADOS DE EJECUCION DE PENAS CON SISTEMA TRADICIONAL Y MIXTOS (RAYON)",
+  "distrito_id": 14,
+  "distrito": "14"
+ },
+ {
+  "codigo": "41451000110",
+  "juzgado": "JUZGADO DE GARANTIAS, DISTRITO RAYON",
+  "distrito_id": 14,
+  "distrito": "14"
+ },
+ {
+  "codigo": "41451000111",
+  "juzgado": "TRIBUNAL ORAL, DISTRITO RAYON",
+  "distrito_id": 14,
+  "distrito": "14"
+ },
+ {
+  "codigo": "41451000112",
+  "juzgado": "JUZGADO DE ADOLESCENTES INFRACTORES, DISTRITO RAYON",
+  "distrito_id": 14,
+  "distrito": "14"
+ },
+ {
+  "codigo": "41451000113",
+  "juzgado": "TRIBUNAL DE JUICIOS ORALES Y DE GARANTIA (RAYON)",
+  "distrito_id": 14,
+  "distrito": "14"
+ },
+ {
+  "codigo": "11319000101",
+  "juzgado": "PRIMERA SALA DE LO CIVIL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "11319000112",
+  "juzgado": "SEGUNDA SALA CIVIL Y FAMILIAR",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "11319000103",
+  "juzgado": "TERCERA SALA DE LO CIVIL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "11319000104",
+  "juzgado": "CUARTA SALA DE LO CIVIL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "11319000105",
+  "juzgado": "QUINTA SALA CIVIL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "11319000106",
+  "juzgado": "SEXTA SALA DE LO CIVIL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "11319000107",
+  "juzgado": "SEPTIMA SALA DE LO CIVIL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "11319000108",
+  "juzgado": "OCTAVA SALA DE LO CIVIL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "11319000102",
+  "juzgado": "PRIMERA SALA DE LO FAMILIAR",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "11319000109",
+  "juzgado": "SEGUNDA SALA DE LO FAMILIAR",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "11319000111",
+  "juzgado": "TERCERA SALA DE LO FAMILIAR",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "11319000110",
+  "juzgado": "CUARTA SALA DE LO FAMILIAR",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "21319000101",
+  "juzgado": "PRIMERA SALA DE LO PENAL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "21319000102",
+  "juzgado": "SEGUNDA SALA DE LO PENAL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "21319000103",
+  "juzgado": "TERCERA SALA DE LO PENAL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "21319000104",
+  "juzgado": "CUARTA SALA DE LO PENAL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "21319000105",
+  "juzgado": "QUINTA SALA DE LO PENAL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "21319000106",
+  "juzgado": "SEXTA SALA DE LO PENAL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "21319000107",
+  "juzgado": "SEPTIMA SALA DE LO PENAL",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "21319000108",
+  "juzgado": "OCTAVA SALA PENAL Y UNITARIA ESPECIALIZADA EN JUSTICIA PARA ADOLESCENTES",
+  "distrito_id": 15,
+  "distrito": "15"
+ },
+ {
+  "codigo": "21319000109",
+  "juzgado": "NOVENA SALA PENAL",
+  "distrito_id": 15,
+  "distrito": "15"
+ }
+]
